@@ -9,7 +9,7 @@ tip: Start with a clean s and no vowel before it. Say speaker, not "ispeaker". D
 ---
 Arif buys a smart speaker for the family. He speaks to it slowly and clearly. "Play a sweet song, please." The speaker stays silent. He tries again, louder this time. "Sorry, I don't understand," it says.
 
-His small sister tries. Nothing. His mother tries. Still nothing. Arif stares at the little black box.
+His little sister tries. Nothing. His mother tries. Still nothing. Arif stares at the small black box.
 
 Then Grandpa walks in from the balcony. "Hey, box! Old songs!" he shouts. At once, the speaker starts to play his favourite song.
 

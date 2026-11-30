@@ -924,7 +924,7 @@ export const TEXTS = [
    "feel",
    "five"
   ],
-  "text": "Is your phone password one, two, three, four? Then it's time for a change. First, open Settings on your phone. Then find the part called Security. Next, tap Password. The phone asks for your old password first. After that, type a new one. Don't use your birthday or your phone number. Type it again to confirm. Finally, turn on fingerprint unlock, too. It's fast and safe. One last thing. Don't forget your new password! A lot of people feel very safe for five minutes. Then they forget it."
+  "text": "Is your phone password one, two, three, four? Then it's time for a change. First, open Settings on your phone. Then find your screen lock settings. Next, follow the steps to change your password. The phone asks for your old password first. After that, type a new one. Don't use your birthday or your phone number. Type it again to confirm. Finally, turn on fingerprint unlock, if your phone has it. It's fast and safe. One last thing. Don't forget your new password! A lot of people feel very safe for five minutes. Then they forget it."
  },
  {
   "id": "l1-how-to-clean-a-ceiling-fan",
@@ -1681,7 +1681,7 @@ export const TEXTS = [
    "saw",
    "brought"
   ],
-  "text": "In nineteen sixty nine, three men flew to the moon. They were Neil Armstrong, Buzz Aldrin and Michael Collins. The trip took a few days. Collins stayed in the spaceship above the moon. Armstrong and Aldrin went down in a small lander. Armstrong came out first. Slowly, he put his foot on the grey dust. Then he said some famous words. \"That's one small step for man, one giant leap for mankind.\" Millions of people saw it on TV. The men brought moon rocks back to Earth. The moon has no wind. So their footprints are probably still there."
+  "text": "More than fifty years ago, three men flew to the moon. They were Neil Armstrong, Buzz Aldrin and Michael Collins. The trip took a few days. Collins stayed in the spaceship above the moon. Armstrong and Aldrin went down in a small lander. Armstrong came out first. Slowly, he put his foot on the grey dust. Then he said some famous words. \"That's one small step for man, one giant leap for mankind.\" Millions of people saw it on TV. The men brought moon rocks back to Earth. The moon has no wind. So their footprints are probably still there."
  },
  {
   "id": "l1-the-fishing-pond",
@@ -1934,7 +1934,7 @@ export const TEXTS = [
    "stares",
    "starts"
   ],
-  "text": "Arif buys a smart speaker for the family. He speaks to it slowly and clearly. \"Play a sweet song, please.\" The speaker stays silent. He tries again, louder this time. \"Sorry, I don't understand,\" it says.\n\nHis small sister tries. Nothing. His mother tries. Still nothing. Arif stares at the little black box.\n\nThen Grandpa walks in from the balcony. \"Hey, box! Old songs!\" he shouts. At once, the speaker starts to play his favourite song.\n\nNow the speaker is like the rest of the family. It only listens to Grandpa."
+  "text": "Arif buys a smart speaker for the family. He speaks to it slowly and clearly. \"Play a sweet song, please.\" The speaker stays silent. He tries again, louder this time. \"Sorry, I don't understand,\" it says.\n\nHis little sister tries. Nothing. His mother tries. Still nothing. Arif stares at the small black box.\n\nThen Grandpa walks in from the balcony. \"Hey, box! Old songs!\" he shouts. At once, the speaker starts to play his favourite song.\n\nNow the speaker is like the rest of the family. It only listens to Grandpa."
  },
  {
   "id": "l1-the-talking-parrot",
@@ -2027,7 +2027,7 @@ export const TEXTS = [
   "level": 1,
   "kind": "speech",
   "target": "he / she + verb with -s",
-  "tip": "Don't drop the -s after he or she: she joins, she knows, she speaks, he shows. It sounds like s or z.",
+  "tip": "Don't drop the -s after he or she: she joins, she knows, she speaks, she makes. It sounds like s or z.",
   "practice": [
    "joins",
    "comes",
@@ -2035,12 +2035,10 @@ export const TEXTS = [
    "builds",
    "knows",
    "speaks",
-   "sits",
-   "shows",
    "says",
    "makes"
   ],
-  "text": "Good morning, everyone. Please say hello to Tania. She joins our team today. She comes from Sylhet, but she lives in Dhaka now. Tania builds mobile apps, and she knows a lot about design. She speaks three languages. This week, she sits next to Rafi. He shows her our code and our tools. Please help her and invite her to lunch. One more thing. Tania says she makes the best tea in town. Today, we'll find out if that's true. Welcome to the team, Tania. The kettle is in the kitchen!"
+  "text": "Good morning, everyone. Please say hello to Tania. She joins our team today. She comes from Sylhet, but she lives in Dhaka now. Tania builds mobile apps, and she knows a lot about design. She speaks three languages. This week, she'll sit next to Rafi. He'll show her our code and our tools. Please help her and invite her to lunch. One more thing. Tania says she makes the best tea in town. Today, we'll find out if that's true. Welcome to the team, Tania. The kettle is in the kitchen!"
  },
  {
   "id": "l1-what-a-database-does",
@@ -2058,7 +2056,7 @@ export const TEXTS = [
    "a new row",
    "the app"
   ],
-  "text": "Every app needs to remember things. So where does an app keep them? It keeps them in a database. Many databases store data in tables, with rows and columns. Think of an online shop. The shop has a table for its customers. Each row is one customer. It has a name, an email and a phone number. There's also a table for orders. Now imagine you buy a shirt. The app adds a new row to that table. Later, the app searches the database and finds your order. That's how the shop remembers what you bought."
+  "text": "Every app needs to remember things. So where does an app keep them? Often, it keeps them in a database. Many databases store data in tables, with rows and columns. Think of an online shop. The shop has a table for its customers. Each row is one customer. It has a name, an email and a phone number. There's also a table for orders. Now imagine you buy a shirt. The app adds a new row to that table. Later, the app searches the database and finds your order. That's how the shop remembers what you bought."
  },
  {
   "id": "l1-why-we-need-sleep",
@@ -2211,7 +2209,7 @@ export const TEXTS = [
    "then",
    "after that"
   ],
-  "text": "For a week, a strange light blinked every night on a dark roof. The neighbours were scared, because they thought it was a ghost. So a girl named Rina asked Uncle Babul for help. That night, he watched from his balcony. At midnight, the light came back, but Uncle Babul just laughed. \"It isn't a ghost. It's Morse code, and two boys on different roofs are chatting.\" Then he took his own torch and flashed a message back. After that, both lights went dark. \"What did you say?\" Rina asked. \"Your old teacher is watching. Go to sleep.\"",
+  "text": "For a week, a strange light blinked every night on a dark roof. The neighbours were scared, because they thought it was a ghost. So a girl named Rina asked Uncle Babul for help. That night, he watched the roof from his balcony. At midnight, the light came back, but Uncle Babul just laughed. \"It isn't a ghost. It's Morse code, and two boys on different roofs are chatting.\" Then he took his own torch and flashed a message back. After that, both lights went dark. \"What did you say?\" Rina asked. \"Your old teacher is watching. Go to sleep.\"",
   "series": "The detective of Old Dhaka",
   "part": 2
  },
@@ -2243,7 +2241,7 @@ export const TEXTS = [
   "level": 2,
   "kind": "series",
   "target": "he and she (not mixing them up)",
-  "tip": "Lina and her grandmother are she and her. Uncle Babul and the boy are he, his and him. Bangla uses one word for all of them, so check each one.",
+  "tip": "Lina and her grandmother are she and her. Uncle Babul and the boy are he, his and him. In Bangla, the same word means he or she, so check each one.",
   "practice": [
    "she",
    "he",
@@ -2251,7 +2249,7 @@ export const TEXTS = [
    "his",
    "him"
   ],
-  "text": "Every Friday, Lina's grandmother found a secret letter under her door. It had no name, just kind words: \"I love your songs.\" She was happy but a little worried, so Lina asked Uncle Babul for help. The letters were in pencil, on notebook paper. \"Does she sing by her window?\" he asked. \"Yes, she sings every morning.\" On Friday, he waited behind the gate. A little boy from next door crept up with a letter in his hand. He was too shy to knock. Then the door opened, and Grandmother smiled at him. \"Come in,\" she said. \"Let's sing together.\"",
+  "text": "Every Friday, Lina's grandmother found a secret letter under her door. It had no name, just kind words: \"I love your songs.\" She was happy but a little worried, so Lina asked Uncle Babul for help. The letters were in pencil, on notebook paper. \"Does she sing by her window?\" he asked. \"Yes, she sings every morning.\" On Friday morning, he waited behind the gate. A boy from next door crept up with a letter in his hand. He was too shy to knock. Then the door opened, and Grandmother smiled at him. \"Come in,\" she said. \"Let's sing together.\"",
   "series": "The detective of Old Dhaka",
   "part": 4
  },
@@ -2272,7 +2270,7 @@ export const TEXTS = [
    "laughed",
    "closed"
   ],
-  "text": "Uncle Babul found a pencil note under his door: \"Your hardest case. Find the missing teacher.\" A red bicycle waited by the tea stall with a second note. Then a mirror started flashing on a roof, and the flashes spelled school. At the school gate, a mango tree stood with an arrow pointing inside. He walked into his old classroom. \"I can see your shoes under the curtains,\" he said. The children jumped out and shouted, \"Surprise!\" The board said, \"We need a Saturday teacher.\" Uncle Babul laughed. \"So I'm the missing teacher! Case closed. Class starts at ten.\"",
+  "text": "Uncle Babul found a pencil note under his door: \"Your hardest case. Find the missing teacher.\" A red bicycle waited by the tea stall with another note. Then a mirror started flashing on a roof, and the flashes spelled school. At the school gate, a mango tree stood with an arrow pointing inside. He walked slowly into his old science classroom. \"I can see your shoes under the curtains,\" he said. The children jumped out and shouted, \"Surprise!\" The board said, \"We need a Saturday teacher.\" Uncle Babul laughed. \"So I'm the missing teacher! Case closed. Class starts at ten.\"",
   "series": "The detective of Old Dhaka",
   "part": 5
  },
@@ -2744,7 +2742,6 @@ export const TEXTS = [
   "target": "v and w (very, voice, wait, water)",
   "tip": "For v, your top teeth touch your lower lip: very, view, voice. For w, round your lips and keep your teeth away: wet, warm, wait.",
   "practice": [
-   "writing",
    "view",
    "water",
    "wonderful",
@@ -2795,7 +2792,7 @@ export const TEXTS = [
    "off",
    "for"
   ],
-  "text": "How does a plant find food? It can't go shopping, so it makes its own. Every leaf works like a tiny factory. First, the roots pull water from the soil. Then the leaves take in a gas called carbon dioxide from the air, through tiny holes. The green colour in the leaves catches energy from sunlight. With that energy, the plant turns the water and the gas into sugar. That sugar is its food, and it helps the plant grow flowers and fruit. As the leaf works, it also gives off oxygen. That's the gas we need for every breath."
+  "text": "How does a plant find food? It can't go shopping, so it makes its own. Every leaf works like a tiny factory. First, the roots pull water from the soil. Then the leaves take in a gas called carbon dioxide from the air, through tiny holes. A green substance in the leaves catches energy from sunlight. With that energy, the plant turns the water and the gas into sugar. That sugar is its food, and it helps the plant grow flowers and fruit. As the leaf works, it also gives off oxygen. That's the gas we need for every breath."
  },
  {
   "id": "l2-how-tea-travelled-the-world",
@@ -2839,7 +2836,7 @@ export const TEXTS = [
   "level": 2,
   "kind": "howto",
   "target": "questions: helper verb first",
-  "tip": "In each question, the helper verb comes first: does it ask, can you see, is there, are you wearing. Let your voice rise at the end.",
+  "tip": "Put the helper verb before the subject: does it ask, can you see, is there, are you wearing. In yes or no questions, let your voice rise at the end.",
   "practice": [
    "does it ask",
    "can you see",
@@ -3089,7 +3086,7 @@ export const TEXTS = [
   "level": 2,
   "kind": "diary",
   "target": "linking words (because, so, but, then, after that)",
-  "tip": "Because gives a reason, so gives a result, and but shows a change. Don't stop before these words; let them carry you into the next idea.",
+  "tip": "Because gives a reason, so gives a result, and but shows a change. A brief pause before these words is fine; keep them with the next idea.",
   "practice": [
    "because",
    "so",
@@ -3740,7 +3737,7 @@ export const TEXTS = [
    "filing",
    "phone"
   ],
-  "text": "At Tania's office, the printer worked fine for everyone except the boss. Each time he tried to print a file, it switched off. Five times, a repair man came and found nothing wrong. The staff joked that the printer was afraid of him.\n\nOne Friday, Tania decided to find the real reason. She hid behind a filing cabinet and watched. The boss came to the printer with his phone in his hand. He pulled out the printer's plug, plugged in his phone charger, and pressed print. Then he shouted across the office, \"Who broke the printer again?\""
+  "text": "At Tania's office, the printer worked fine for everyone except the boss. Each time he tried to print a file, it switched off. Five times, a repairman came and found nothing wrong. The staff joked that the printer was afraid of him.\n\nOne Friday, Tania decided to find the real reason. She hid behind a filing cabinet and watched. The boss came to the printer with his phone in his hand. He pulled out the printer's plug, plugged in his phone charger, and pressed print. Then he shouted across the office, \"Who broke the printer again?\""
  },
  {
   "id": "l2-the-surprise-party-plan",
@@ -4026,7 +4023,7 @@ export const TEXTS = [
   "level": 2,
   "kind": "funny",
   "target": "linking words (because, so, but, then, after that)",
-  "tip": "Don't stop before a linking word. Say it as part of the sentence: but most of his answers, so they drop. Say after that as one quick phrase.",
+  "tip": "You may pause briefly before a linking word, but keep it with the words after it: but most of his answers, so they drop. Say after that as one quick phrase.",
   "practice": [
    "but",
    "because",
@@ -4097,7 +4094,7 @@ export const TEXTS = [
   "level": 2,
   "kind": "history",
   "target": "linking words (because, so, but, then, after that)",
-  "tip": "Each linking word has a job: but shows a contrast, so a result, because a reason, and first and then the order of steps. Pause briefly after them.",
+  "tip": "But shows contrast, so gives a result, and because gives a reason. First and then show order. Keep each linking word with the idea it introduces; pause between ideas.",
   "practice": [
    "but",
    "so",
@@ -4121,7 +4118,7 @@ export const TEXTS = [
    "it wasn't",
    "a test fails"
   ],
-  "text": "A user taps Pay. Nothing happens. She taps again. Now she has paid twice. Why did this happen? Yesterday, a developer changed one small line of code. It looked safe. It wasn't. This is why software needs tests. A test is a small piece of code that checks other code. One test says: when a user taps Pay once, take the money once. Every time the code changes, the tests can run again automatically. If something breaks, a test fails. The developer fixes it before real users see it. Tests can't catch every bug, but they catch many."
+  "text": "A user taps Pay. Nothing happens. She taps again. Now she has paid twice. Why did this happen? Yesterday, a developer changed one small line of code. It looked safe. It wasn't. This is why software needs tests. A test is a small piece of code that checks other code. One test says: if a user taps Pay twice, take the money only once. Every time the code changes, the tests can run again automatically. If something breaks, a test fails. The developer fixes it before real users see it. Tests can't catch every bug, but they catch many."
  },
  {
   "id": "l3-the-night-train-1",
@@ -4340,6 +4337,24 @@ export const TEXTS = [
   "text": "A village near Sylhet held a birthday party this week for its banyan tree, which people believe is over a hundred years old. Its green leaves keep the whole village cool, so children sit beneath it to read, and farmers meet there to eat and talk. On Sunday, families who live nearby, and some who had to leave long ago, filled the field with sweets and a cake shaped like a leaf. The oldest man there climbed it as a boy. In his speech, he joked that the tree is still in better shape than he is."
  },
  {
+  "id": "l3-the-language-movement",
+  "title": "A day for mother languages",
+  "level": 3,
+  "kind": "history",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at commas and longer at full stops, but keep phrases like carrying flowers and their mother language whole, with no break inside.",
+  "practice": [
+   "people across Bangladesh",
+   "carrying flowers",
+   "their mother language",
+   "a United Nations agency",
+   "in many countries",
+   "big or small",
+   "the people who speak it"
+  ],
+  "text": "On one morning every February, people across Bangladesh walk barefoot to their local Shaheed Minar, carrying flowers and singing a slow, sad song. They're remembering those who, long ago, stood up for Bangla, their mother language. Much later, Bangladesh asked the world to share the day, and UNESCO, a United Nations agency, agreed. Since the start of this century, people in many countries have marked International Mother Language Day, with poems, songs and stories in their own languages. It's a simple idea: every language, big or small, carries the memories of the people who speak it."
+ },
+ {
   "id": "l3-email-a-gentle-payment-reminder",
   "title": "A gentle payment reminder",
   "level": 3,
@@ -4380,7 +4395,7 @@ export const TEXTS = [
   "level": 3,
   "kind": "speech",
   "target": "long, flowing sentences",
-  "tip": "Read each phrase as one smooth unit and pause only at the commas: smiling for photos, faster than any course can follow, be kind on the way up.",
+  "tip": "Say each phrase as one smooth unit, like faster than any course can follow or be kind on the way up. Pause briefly at commas and a little longer at full stops.",
   "practice": [
    "smiling for photos",
    "exciting for a week",
@@ -4682,7 +4697,7 @@ export const TEXTS = [
   "level": 3,
   "kind": "explainer",
   "target": "pausing at commas, not inside phrases",
-  "tip": "Read each phrase between commas as one smooth unit, and pause only at the commas: through the mobile tower, along cables under streets.",
+  "tip": "Say each phrase between commas as one smooth unit, like through the mobile tower or along cables under streets. Pause briefly at commas and longer at full stops.",
   "practice": [
    "like an address book",
    "through the mobile tower",
@@ -4701,13 +4716,13 @@ export const TEXTS = [
   "tip": "Pause briefly at each comma, but keep phrases like with a simple plan and in front of an honest friend together, with no stop inside.",
   "practice": [
    "with a simple plan",
-   "with big words and simple pictures",
+   "with very little text and simple pictures",
    "in front of an honest friend",
    "on the day itself",
    "arrive early",
    "test the screen"
   ],
-  "text": "A short presentation feels scary, but with a simple plan, anyone can give a good one. First, decide the one idea you want people to remember, and build everything around it. Then make a few slides, with big words and simple pictures, because people can't read and listen at once. Next, practise out loud three times, ideally in front of an honest friend. After that, on the day itself, arrive early, test the screen, and breathe slowly before you begin. Finally, when you finish, don't mumble \"so, yeah, that's it\"; simply stop, smile, and ask for questions."
+  "text": "A short presentation feels scary, but with a simple plan, anyone can give a good one. First, decide the one idea you want people to remember, and build everything around it. Then make a few slides, with very little text and simple pictures, because it's hard to read and listen at once. Next, practise out loud three times, ideally in front of an honest friend. After that, on the day itself, arrive early, test the screen, and breathe slowly before you begin. Finally, when you finish, don't mumble \"so, yeah, that's it\"; simply stop, smile, and ask for questions."
  },
  {
   "id": "l3-how-to-make-a-simple-budget",
@@ -5277,7 +5292,7 @@ export const TEXTS = [
   "level": 3,
   "kind": "news",
   "target": "long, flowing sentences",
-  "tip": "Read each long sentence in one smooth flow and breathe only at the commas: carrying hundreds of books, across the water, down to the bank.",
+  "tip": "Read each long sentence in one smooth flow. Breathe at full stops, and at commas if you need to, but never inside a phrase like carrying hundreds of books.",
   "practice": [
    "carrying hundreds of books",
    "a retired teacher",
@@ -5304,27 +5319,6 @@ export const TEXTS = [
    "then"
   ],
   "text": "The king was in a terrible mood that morning, and when his jester, Gopal, made one joke too many, the king roared, \"Never show me your face again!\" The whole court thought this was the end of Gopal. But the next day, there he was, walking through the doors with a clay pot over his head. \"Your Majesty,\" he said from inside the pot, \"you told me not to show my face, so I've hidden it.\" The king tried to stay angry, then laughed until tears ran down his cheeks. Lesson: a gentle joke can soften even the hardest heart."
- },
- {
-  "id": "l3-the-language-movement",
-  "title": "The Language Movement",
-  "level": 3,
-  "kind": "history",
-  "target": "pausing at commas, not inside phrases",
-  "tip": "Pause only at the commas and keep each phrase whole: on the twenty first of February, pause, nineteen fifty two, pause, students in Dhaka marched.",
-  "practice": [
-   "seven",
-   "part",
-   "today",
-   "language",
-   "February",
-   "two",
-   "Bangla",
-   "fire",
-   "later",
-   "memory"
-  ],
-  "text": "When Pakistan was created in nineteen forty seven, most people in its eastern part, which is Bangladesh today, spoke Bangla. Yet the country's leaders declared that Urdu alone would be the state language, so students, teachers and writers began to protest. On the twenty first of February, nineteen fifty two, students in Dhaka marched for Bangla, and when the police opened fire, several young people lost their lives. Four years later, Bangla became one of the state languages. Today, the Shaheed Minar stands in their memory, and people around the world mark the day as International Mother Language Day."
  },
  {
   "id": "l3-the-locked-room",
@@ -5538,7 +5532,7 @@ export const TEXTS = [
   "level": 3,
   "kind": "inspiring",
   "target": "present perfect with for and since",
-  "tip": "Use for with a length of time, like for three years, and since with a starting point, like since last spring. Put has or have before the verb: has lost.",
+  "tip": "Use for with a length of time, like for three years, and since with a starting point, like since last spring. Put has or have before the past participle: has lost.",
   "practice": [
    "has lost",
    "for",
@@ -5549,7 +5543,7 @@ export const TEXTS = [
    "hasn't stopped",
    "hasn't let"
   ],
-  "text": "The girls' football team at Sara's school has lost every match for three years, and since last spring, nobody has come to watch. Their coach, a retired postman, has trained them every afternoon since the first day, on a muddy field behind the market. They've practised passing so often that they could do it with their eyes closed. This morning, they played the best team in the district, and with one minute left, nobody had scored. Then Sara saw a gap and didn't miss. Since then, the old postman hasn't stopped smiling, and he hasn't let go of the ball."
+  "text": "For three years, the girls' football team at Sara's school has lost match after match, and since last spring, nobody has come to watch. Their coach, a retired postman, has trained them every afternoon since the first day, on a muddy field behind the market. They've practised passing so often they could do it with their eyes closed. This morning, they played the best team in the district, and with one minute left, nobody had scored. Then Sara saw a gap and didn't miss. Since then, the old postman hasn't stopped smiling, and he hasn't let go of the ball."
  },
  {
   "id": "l3-the-theatre-brothers",
