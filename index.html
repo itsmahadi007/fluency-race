@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fluency Race</title>
+<meta name="description" content="Read aloud, one word at a time, and build English fluency.">
+<meta name="theme-color" content="#d62839">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- TODAY -->
+  <section class="view" id="vToday">
+    <header class="top"><h1>Fluency Race</h1></header>
+    <div class="pick">
+      <p class="eyebrow">Today's text</p>
+      <h2 id="pTitle"></h2>
+      <p class="meta" id="pMeta"></p>
+      <button class="btn primary big" id="pStart" type="button">Start</button>
+      <button class="btn ghost" id="pOther" type="button">Choose another text</button>
+    </div>
+    <p class="notice" id="low" hidden></p>
+    <p class="notice" id="micNote" hidden></p>
+    <div class="panel">
+      <div class="week" id="week" aria-label="Days you practised this week"></div>
+      <p class="note" id="todayRuns"></p>
+    </div>
+    <div class="panel">
+      <h3>Break speed, last 14 days</h3>
+      <div class="chart" id="trend"></div>
+    </div>
+  </section>
+
+  <!-- RACE -->
+  <section class="view" id="vRace" hidden>
+    <div class="raceTop">
+      <button class="btn ghost" id="back" type="button">← Back</button>
+      <div class="best" id="best"></div>
+    </div>
+    <main class="grid">
+      <section class="left">
+        <div class="stage" id="stage">
+          <div class="hint" id="hint" hidden>Tap here the moment you break</div>
+          <div class="rail t"><i></i></div>
+          <div class="word" id="word"><span class="l"></span><span class="p"></span><span class="r"></span></div>
+          <div class="rail b"><i></i></div>
+          <div class="spd" id="spd"></div>
+          <div class="count" id="count" hidden></div>
+        </div>
+        <div class="pace">
+          <div class="track"><span class="fill" id="fill"></span><span class="gap" id="gap"></span></div>
+          <div class="paceTxt"><b id="paceLbl">Ready</b><span id="heard"></span></div>
+        </div>
+        <div class="result" id="result" hidden>
+          <div class="big"><span class="lbl" id="rLbl"></span><span class="num" id="rNum"></span><span class="lbl">words/min</span></div>
+          <p class="cmp" id="rCmp"></p>
+          <div class="stats" id="rStats"></div>
+          <div id="rWords" hidden><p class="note">Words it didn't catch. Tap one to hear it, then say it three times.</p><div class="chips" id="chips"></div></div>
+          <p class="note" id="rNext"></p>
+          <div class="btns">
+            <button class="btn primary" id="rAgain" type="button">Again</button>
+            <button class="btn" id="rNextBtn" type="button">Next text</button>
+            <button class="btn" id="rApply" type="button" hidden></button>
+          </div>
+        </div>
+        <div class="controls">
+          <div class="row"><span>Speed (words per minute)</span>
+            <div class="sl"><label for="sStart">Start at</label><input type="range" id="sStart" min="100" max="250" step="10" value="130"><output id="oStart">130</output></div>
+            <div class="sl"><label for="sEnd">Finish at</label><input type="range" id="sEnd" min="100" max="250" step="10" value="200"><output id="oEnd">200</output></div>
+            <p class="note" id="rampNote"></p>
+          </div>
+          <label class="chk"><input type="checkbox" id="auto" checked> Stop me when I fall behind</label>
+          <div class="btns"><button class="btn primary" id="go" type="button">Start race</button><button class="btn" id="broke" type="button" hidden>I broke</button></div>
+          <p class="note" id="note"></p>
+        </div>
+      </section>
+      <section class="right">
+        <div class="text">
+          <h2 id="tTitle"></h2>
+          <p class="meta" id="tMeta"></p>
+          <p class="passage" id="tBody"></p>
+          <p class="legend" id="legend">Tap any word to hear it.</p>
+          <p class="tip" id="tTip"></p>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="view" id="vLib" hidden>
+    <header class="top"><h1>Library</h1><button class="btn" id="addBtn" type="button">+ Add your own text</button></header>
+    <form class="panel addForm" id="addForm" hidden>
+      <label class="lab" for="addTitle">Title (optional)</label>
+      <input id="addTitle" maxlength="80" autocomplete="off">
+      <label class="lab" for="addText">Paste or type the text</label>
+      <textarea id="addText" rows="7"></textarea>
+      <p class="note" id="addMsg">Any English text works: a news story, a page from a book, or a speech you want to give. Write numbers as words for the best listening.</p>
+      <div class="btns"><button class="btn primary" type="submit">Save text</button><button class="btn" id="addCancel" type="button">Cancel</button></div>
+    </form>
+    <div class="filters">
+      <div class="seg" id="fLevel" role="group" aria-label="Level">
+        <button type="button" data-l="all">All</button><button type="button" data-l="1">Level 1</button><button type="button" data-l="2">Level 2</button><button type="button" data-l="3">Level 3</button><button type="button" data-l="mine">My texts</button>
+      </div>
+      <select id="fKind" aria-label="Kind of text"></select>
+    </div>
+    <div id="libList"></div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section class="view" id="vProg" hidden>
+    <header class="top"><h1>Progress</h1></header>
+    <div class="stats tiles" id="pgStats"></div>
+    <div class="panel">
+      <h3>Best break speed per day, last 30 days</h3>
+      <div class="chart" id="pgChart"></div>
+    </div>
+    <div class="panel">
+      <h3>Words to practise</h3>
+      <p class="note">The words the app missed most in the last 7 days. Tap one to hear it.</p>
+      <div class="chips" id="pgMissed"></div>
+    </div>
+    <div class="panel settings">
+      <h3>Settings</h3>
+      <div class="row"><label class="lab" for="setLevel">Your level</label>
+        <select id="setLevel"><option value="1">Level 1: short sentences</option><option value="2">Level 2: medium sentences</option><option value="3">Level 3: long, flowing sentences</option></select>
+        <p class="note">It moves up by itself when you finish three different texts at 180 words/min or faster.</p></div>
+      <div class="row"><label class="lab" for="setLang">Listening accent</label>
+        <select id="setLang"><option value="en-US">English (US)</option><option value="en-GB">English (UK)</option><option value="en-IN">English (India)</option></select>
+        <p class="note">If it often misses words you said correctly, try another one.</p></div>
+    </div>
+    <div class="panel">
+      <h3>Your data</h3>
+      <p class="note">Everything is saved on this phone only. Save a backup now and then.</p>
+      <div class="btns">
+        <button class="btn" id="copyRes" type="button">Copy a summary for feedback</button>
+        <button class="btn" id="dlBackup" type="button">Save a backup file</button>
+        <label class="btn" for="restore">Restore a backup</label><input type="file" id="restore" accept=".json,application/json" hidden>
+      </div>
+      <textarea id="sumBox" rows="8" readonly hidden></textarea>
+    </div>
+  </section>
+</div>
+
+<nav class="tabs" id="tabs">
+  <button type="button" data-v="today">Today</button>
+  <button type="button" data-v="lib">Library</button>
+  <button type="button" data-v="prog">Progress</button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
