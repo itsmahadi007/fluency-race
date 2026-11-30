@@ -14,12 +14,12 @@ function h(tag, props = {}, ...kids) {
   for (const c of kids.flat()) if (c != null && c !== false) el.append(c.nodeType ? c : String(c));
   return el;
 }
-const KIND = { series: "Series", story: "Story", funny: "Funny", suspense: "Suspense", inspiring: "Inspiring", dialogue: "Dialogue", real: "Real life", calm: "Calm", about: "About me", thought: "Thought", mine: "My text" };
+const KIND = { series: "Series", story: "Story", funny: "Funny", suspense: "Suspense", inspiring: "Inspiring", dialogue: "Dialogue", real: "Real life", calm: "Calm", about: "About me", thought: "Thought", news: "News", email: "Email", speech: "Speech", howto: "How to", explainer: "Explainer", folktale: "Folk tale", interview: "Interview", review: "Review", commentary: "Commentary", diary: "Diary", twister: "Tongue twister", history: "History", book: "Book", mine: "My text" };
 
 // ---------- storage (this device only) ----------
 const KEY = "fluencyRace.v1";
-const DEF = () => ({ v: 1, settings: { start: 130, end: 200, autoStop: true, lang: "en-US" }, level: 1, runs: [], custom: [] });
-const merge = x => { const d = DEF(); return { ...d, ...x, settings: { ...d.settings, ...(x.settings || {}) }, runs: Array.isArray(x.runs) ? x.runs : [], custom: Array.isArray(x.custom) ? x.custom : [] }; };
+const DEF = () => ({ v: 1, settings: { start: 130, end: 200, autoStop: true, lang: "en-US" }, level: 1, runs: [], custom: [], books: {} });
+const merge = x => { const d = DEF(); return { ...d, ...x, settings: { ...d.settings, ...(x.settings || {}) }, runs: Array.isArray(x.runs) ? x.runs : [], custom: Array.isArray(x.custom) ? x.custom : [], books: x.books && typeof x.books === "object" ? x.books : {} }; };
 let db = load();
 function load() {
   try { const x = JSON.parse(localStorage.getItem(KEY) || "null"); if (x && x.v === 1) return merge(x); } catch (e) {}
@@ -36,7 +36,7 @@ const allTexts = () => TEXTS.concat(db.custom);
 const runsOf = id => db.runs.filter(r => r.textId === id);
 const bestOf = id => runsOf(id).reduce((m, r) => Math.max(m, r.breakWpm), 0);
 const wordCount = t => t.text.split(/\s+/).filter(Boolean).length;
-const metaOf = t => [t.custom ? "My text" : "Level " + t.level, t.custom ? null : KIND[t.kind] || t.kind, t.series ? "part " + t.part : null, wordCount(t) + " words"].filter(Boolean).join(" · ");
+const metaOf = t => t.kind === "book" ? ["Book", t.chapter, wordCount(t) + " words"].filter(Boolean).join(" · ") : [t.custom ? "My text" : "Level " + t.level, t.custom ? null : KIND[t.kind] || t.kind, t.series ? "part " + t.part : null, wordCount(t) + " words"].filter(Boolean).join(" · ");
 
 let toastTimer = 0;
 function flash(msg) {
@@ -95,8 +95,9 @@ function renderToday() {
   const unread = L.unreadAtLevel(TEXTS, db.runs, db.level).length, low = $("low");
   low.hidden = unread >= 15;
   low.textContent = unread === 0
-    ? (db.level < 3 ? `You've read every level ${db.level} text. You can move up a level in Progress, beat your best speeds, or add your own texts in the Library.` : "You've read every text. Beat your best speeds, or add your own texts in the Library.")
-    : `Only ${unread} new text${unread > 1 ? "s" : ""} left at level ${db.level}. You can also add your own texts in the Library.`;
+    ? (db.level < 3 ? `You've read every level ${db.level} text, so today's text comes from a classic book. You can also move up a level in Progress.` : "You've read every text, so today's text comes from a classic book.")
+    : `Only ${unread} new text${unread > 1 ? "s" : ""} left at level ${db.level}. After that, today's text comes from a classic book.`;
+  renderBookPanel(unread);
   $("micNote").hidden = !!SR;
   $("micNote").textContent = "Listening needs Chrome. In this browser you can still race: read along out loud and tap the word box when you break.";
 }
@@ -110,6 +111,7 @@ const note = msg => { $("note").textContent = msg; };
 const readAlongNote = () => SR ? "Read-along mode: read out loud and tap the word box the moment you fall behind." : "This browser can't listen (use Chrome). Read along out loud and tap the word box the moment you fall behind.";
 
 function openText(t) {
+  if (run) return;
   cur = t; T = L.tokenize(t.text);
   $("tTitle").textContent = t.title;
   $("tMeta").textContent = metaOf(t) + (t.target ? " · practises " + t.target : "");
@@ -282,6 +284,7 @@ function end(reason) {
   let levelUp = false;
   if (saved) {
     db.runs.push(res);
+    if (cur.book) db.books[cur.book] = Math.max(db.books[cur.book] || 0, cur.n + 1);
     if (db.runs.length > 3000) db.runs = db.runs.slice(-3000);
     const nl = L.levelAfter(db.level, TEXTS, db.runs);
     if (nl > db.level) { db.level = nl; levelUp = true; }
@@ -356,7 +359,10 @@ document.addEventListener("visibilitychange", () => { if (document.hidden && run
 $("tBody").addEventListener("click", e => { const s = e.target.closest("span"); if (s) say(s.textContent); });
 $("back").onclick = () => { if (!run) show("today"); };
 $("rAgain").onclick = () => go();
-$("rNextBtn").onclick = () => { const n = L.pickToday(TEXTS, db.runs, db.level); if (n) openText(n); };
+$("rNextBtn").onclick = () => {
+  if (cur && cur.book) return openBook(cur.book, cur.n + 1);
+  const n = L.pickToday(TEXTS, db.runs, db.level); if (n) openText(n);
+};
 
 const sS = $("sStart"), sE = $("sEnd");
 function speeds(src, keep) {
@@ -383,6 +389,8 @@ kindSel.onchange = () => renderLib();
 document.querySelectorAll("#fLevel button").forEach(b => { b.onclick = () => { libLevel = b.dataset.l; renderLib(); }; });
 function renderLib() {
   document.querySelectorAll("#fLevel button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.l === libLevel)));
+  kindSel.hidden = libLevel === "books" || libLevel === "mine";
+  if (libLevel === "books") return renderBooks();
   const kind = kindSel.value;
   let list = allTexts().filter(t => libLevel === "all" ? true : libLevel === "mine" ? t.custom : !t.custom && t.level === +libLevel);
   if (kind && libLevel !== "mine") list = list.filter(t => t.kind === kind);
@@ -416,6 +424,81 @@ $("addForm").onsubmit = e => {
   if (!save()) { db.custom.pop(); return; }
   $("addForm").reset(); $("addForm").hidden = true; libLevel = "mine"; renderLib(); flash("Saved. Tap it to practise.");
 };
+
+// ---------- books (public domain classics, read in order) ----------
+let bookIndex = null;
+const bookCache = new Map();
+async function loadBookIndex() {
+  if (bookIndex) return bookIndex;
+  try { const r = await fetch("books/index.json"); if (!r.ok) throw new Error("load"); bookIndex = await r.json(); }
+  catch (e) { return []; }
+  return bookIndex;
+}
+async function loadBook(id) {
+  if (bookCache.has(id)) return bookCache.get(id);
+  const r = await fetch(`books/${id}.json`);
+  if (!r.ok) throw new Error("load");
+  const b = await r.json(); bookCache.set(id, b); return b;
+}
+const chapterLabel = c => /^[IVXLC]+$/.test(c) ? "Chapter " + c : c;
+function bookText(b, n) {
+  const p = b.passages[n];
+  return { id: `bk:${b.id}:${n}`, title: `${b.title}, ${n + 1} of ${b.passages.length}`, kind: "book", level: b.level, book: b.id, n, chapter: chapterLabel(p.c), target: "", tip: "", text: p.t };
+}
+async function openBook(id, n) {
+  try {
+    const b = await loadBook(id);
+    n = n == null ? (db.books[id] || 0) : n;
+    if (n >= b.passages.length) { n = 0; flash(`You finished ${b.title}! Starting again from the beginning.`); }
+    openText(bookText(b, n));
+  } catch (e) { flash("Couldn't load the book. Check your internet and try again."); }
+}
+function lastBookId() {
+  for (let i = db.runs.length - 1; i >= 0; i--) { const m = /^bk:([^:]+):/.exec(db.runs[i].textId); if (m) return m[1]; }
+  return null;
+}
+function renderBooks() {
+  const box = $("libList");
+  box.replaceChildren(h("p", { class: "note" }, "Loading the books…"));
+  loadBookIndex().then(list => {
+    if (libLevel !== "books") return;
+    box.replaceChildren(h("p", { class: "note" }, "Famous classic books, cut into short passages. Read them in order: every run is a new passage."));
+    if (!list.length) box.append(h("p", { class: "note" }, "Couldn't load the books. Check your internet."));
+    for (const b of list) {
+      const next = db.books[b.id] || 0;
+      box.append(h("div", { class: "libRow" },
+        h("button", { class: "libOpen", type: "button", onclick: () => openBook(b.id) }, h("span", { class: "libTitle" }, b.title), h("span", { class: "libMeta" }, `${b.author} · level ${b.level} · ${b.count} passages`)),
+        h("span", { class: "libBest" + (next ? "" : " new") }, next ? `${next} / ${b.count}` : "Start")));
+    }
+  });
+}
+function renderBookPanel(unread) {
+  const line = $("bookLine"), btn = $("bookBtn");
+  loadBookIndex().then(list => {
+    if (!list.length) { $("bookPanel").hidden = true; return; }
+    $("bookPanel").hidden = false;
+    const id = lastBookId(), b = list.find(x => x.id === id);
+    if (b) {
+      const next = Math.min(db.books[b.id] || 0, b.count - 1);
+      line.textContent = `You're reading ${b.title}: passage ${next + 1} of ${b.count}.`;
+      btn.textContent = "Continue the book";
+      btn.onclick = () => openBook(b.id);
+    } else {
+      line.textContent = `${list.length} classic books, cut into short passages. A new passage every time.`;
+      btn.textContent = "Choose a book";
+      btn.onclick = () => { libLevel = "books"; show("lib"); };
+    }
+    // When the checked texts at this level run out, today's text comes from a book.
+    if (unread === 0) {
+      const pickId = b ? b.id : (db.level >= 3 ? "sherlock" : "aesop");
+      loadBook(pickId).then(book => {
+        todayPick = bookText(book, Math.min(db.books[pickId] || 0, book.passages.length - 1));
+        $("pTitle").textContent = todayPick.title;
+        $("pMeta").textContent = metaOf(todayPick);
+      }).catch(() => {});
+    }
+  });
+}
 
 // ---------- progress ----------
 function topMissed(days, n) {

@@ -179,9 +179,11 @@ function seriesStarted(texts, runs, series) {
   return runs.some(r => ids.has(r.textId));
 }
 
-// Today's pick: (1) the next unread part of a started series, (2) an unread text at the level,
+// Today's pick: (1) the next unread part of a started series (if no part of it was read today),
+// (2) an unread text at the level,
 // of the kind read least recently, (3) the text at the level with the lowest best speed.
-export function pickToday(texts, runs, level) {
+export function pickToday(texts, runs, level, now = new Date()) {
+  const today = dayKey(now);
   if (!texts.length) return null;
   const read = new Set(runs.map(r => r.textId));
   const lastRun = new Map();
@@ -195,7 +197,7 @@ export function pickToday(texts, runs, level) {
   for (const parts of series.values()) {
     const times = parts.map(t => lastRun.get(t.id) || 0);
     const latest = Math.max(...times);
-    if (!latest) continue;
+    if (!latest || dayKey(latest) === today) continue; // one part of a series per day
     const next = parts.filter(t => !read.has(t.id)).sort((a, b) => a.part - b.part)[0];
     if (next && latest > pickTime) { pick = next; pickTime = latest; }
   }

@@ -115,8 +115,13 @@ const T1 = [
 ];
 const run = (textId, at, extra = {}) => ({ textId, at, breakWpm: 150, finished: false, end: 200, ...extra });
 
-test("pickToday: next part of a started series comes first", () => {
-  assert.equal(pickToday(T1, [run("s1", "2026-11-30T08:00:00Z")], 1).id, "s2");
+test("pickToday: next part of a started series comes first, the day after", () => {
+  assert.equal(pickToday(T1, [run("s1", "2026-11-29T08:00:00Z")], 1, new Date("2026-11-30T09:00:00Z")).id, "s2");
+});
+
+test("pickToday: only one part of a series per day", () => {
+  const p = pickToday(T1, [run("s1", "2026-11-30T08:00:00Z")], 1, new Date("2026-11-30T09:00:00Z"));
+  assert.notEqual(p.id, "s2");
 });
 
 test("pickToday: otherwise an unread text of the kind read least recently", () => {

@@ -5,7 +5,7 @@ level: 1
 kind: dialogue
 target: questions: helper verb first
 practice: do you have, is it, how often do I, does it, can I
-tip: In a question, the helper comes before the person: Do you have, Does it, Can I. Never "You have something?"
+tip: In a question, the helper comes before the person: Do you have, Does it, Can I. For a normal question, say "Do you have something?" not "You have something?"
 ---
 Good evening. How can I help you?
 Hi. Do you have anything for a cold?

@@ -11,4 +11,4 @@ On Friday, Jamal went to the market for vegetables. He bought potatoes, onions a
 
 A brown goat came over and ate all the spinach. Jamal shouted, but the goat ran away. Jamal ran after it through the market. The goat ran down his street and through his own gate.
 
-His wife stood at the door. "You found him!" she said. "I bought him this morning. Be careful, he loves spinach."
+His wife stood at the door. "You found him!" she said. "I bought him this morning. Be careful. He loves spinach."

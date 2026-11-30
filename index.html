@@ -28,6 +28,11 @@
       <button class="btn ghost" id="pOther" type="button">Choose another text</button>
     </div>
     <p class="notice" id="low" hidden></p>
+    <div class="panel" id="bookPanel" hidden>
+      <h3>Classic books</h3>
+      <p class="note" id="bookLine"></p>
+      <div class="btns" style="margin-top:10px"><button class="btn" id="bookBtn" type="button"></button></div>
+    </div>
     <p class="notice" id="micNote" hidden></p>
     <div class="panel">
       <div class="week" id="week" aria-label="Days you practised this week"></div>
@@ -107,7 +112,7 @@
     </form>
     <div class="filters">
       <div class="seg" id="fLevel" role="group" aria-label="Level">
-        <button type="button" data-l="all">All</button><button type="button" data-l="1">Level 1</button><button type="button" data-l="2">Level 2</button><button type="button" data-l="3">Level 3</button><button type="button" data-l="mine">My texts</button>
+        <button type="button" data-l="all">All</button><button type="button" data-l="1">Level 1</button><button type="button" data-l="2">Level 2</button><button type="button" data-l="3">Level 3</button><button type="button" data-l="books">Books</button><button type="button" data-l="mine">My texts</button>
       </div>
       <select id="fKind" aria-label="Kind of text"></select>
     </div>

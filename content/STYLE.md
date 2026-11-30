@@ -34,7 +34,8 @@ The text goes here, as one paragraph (or a few short paragraphs).
 
 - `level`: 1, 2 or 3.
 - `kind`: one of `series`, `story`, `funny`, `suspense`, `inspiring`, `dialogue`, `real`,
-  `calm`, `about`, `thought`.
+  `calm`, `about`, `thought`, `news`, `email`, `speech`, `howto`, `explainer`, `folktale`,
+  `interview`, `review`, `commentary`, `diary`, `twister`, `history` (see "Kinds" below).
 - `series` and `part`: only for series texts. Parts are 1 to 5.
 - `target`: the one thing this text trains (see Targets below). Short.
 - `practice`: at least 5 words **copied exactly from the text** that show the target, separated
@@ -78,6 +79,31 @@ The text goes here, as one paragraph (or a few short paragraphs).
   Sumon, Mitu, Sara, Ali). Avoid long or rare names and rare place names (speech recognition
   struggles with them). Dhaka, Chittagong, Sylhet and Cox's Bazar are fine.
 - **British or American spelling**, but be consistent within a text.
+
+## Kinds
+
+- `series`: one story in five parts, read on different days. `story`: any short story.
+- `funny`, `suspense`, `inspiring`, `calm`: stories or scenes with that feeling.
+- `dialogue`: two people talking. `real`: real-life situations (scripts or stories).
+- `about`: Mahadi himself (facts.md only). `thought`: a short reflection.
+- `news`: a short local news report about an invented, small, everyday event (a new bridge, a
+  school prize, a lost cow found). Never real people, disasters with deaths, or politics.
+- `email`: an email or message (to a landlord, a client, a teacher, a team). Start and end
+  like a real email ("Hi Karim," ... "Thanks, Nadia"). Write the greeting and sign off as
+  sentences, with no line that has only a name.
+- `speech`: a short speech or talk (a toast, a team update, a welcome, a product demo).
+- `howto`: step-by-step instructions (make tea, change a password, plant a seed).
+- `explainer`: a simple, **accurate** explanation (how rain forms, what an API is).
+- `folktale`: a fable or folk tale retold in modern, simple English, with its lesson.
+- `interview`: questions and answers (a radio interview, a job interview).
+- `review`: a review of an invented restaurant, phone, book or place.
+- `commentary`: live sports commentary (cricket, football, a boat race): fast and exciting.
+- `diary`: a named character's diary entry. Name the character in the title, for example
+  "Nadia's diary: the first day". This is the only story kind written with "I".
+- `twister`: a playful text packed with one sound, like a long tongue twister that still makes
+  sense.
+- `history`: a short true story from history. Only well known facts you are sure about. No
+  exact dates or numbers written as digits.
 
 ## First person and real facts (very important)
 

@@ -1,5 +1,5 @@
 // Parse and check practice texts (content/texts/*.md). Pure functions, no I/O.
-export const KINDS = ["series", "story", "funny", "suspense", "inspiring", "dialogue", "real", "calm", "about", "thought"];
+export const KINDS = ["series", "story", "funny", "suspense", "inspiring", "dialogue", "real", "calm", "about", "thought", "news", "email", "speech", "howto", "explainer", "folktale", "interview", "review", "commentary", "diary", "twister", "history"];
 const LIMITS = { 1: { max: 12, avg: 10 }, 2: { max: 18, avg: 14 }, 3: { max: 30, avg: 22 } };
 
 export function parseText(src) {

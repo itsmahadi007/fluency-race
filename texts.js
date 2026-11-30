@@ -27,7 +27,7 @@ export const TEXTS = [
   "level": 1,
   "kind": "series",
   "target": "he / she + verb with -s",
-  "tip": "Keep the -s on every verb: doesn't, waits, keeps, starts, asks, tells, closes, walks, opens, smiles, says.",
+  "tip": "Hit the -s on each verb: waits, keeps, starts, asks, tells, closes, walks, opens, smiles, says. After doesn't, the verb has no -s: doesn't come.",
   "practice": [
    "doesn't",
    "waits",
@@ -114,6 +114,113 @@ export const TEXTS = [
   ],
   "text": "On Monday morning, Karim opens his stall as usual. He boils water and washes the cups. Then he hears slow footsteps. Ali walks down the street with a stick. He sits on his bench and smiles.\n\n\"Tea with extra sugar?\" Karim asks.\n\n\"Not today,\" says Ali. \"Today, you sit.\"\n\nAli stands up, takes the pot and makes two cups. Karim sits on the bench for the first time in years. He tastes the tea. It's far too sweet.\n\nKarim drinks every drop. It's the best cup of his life.",
   "series": "Karim's tea stall",
+  "part": 5
+ },
+ {
+  "id": "l1-mitus-school-garden-1",
+  "title": "Mitu's school garden, part one",
+  "level": 1,
+  "kind": "series",
+  "target": "a, an and the",
+  "tip": "Use an before a vowel sound: an empty corner, an idea. Use a before a consonant sound: a broken chair. Use the when we know which one: the head teacher.",
+  "practice": [
+   "an empty",
+   "a broken",
+   "an old",
+   "an idea",
+   "the corner",
+   "the head teacher",
+   "a bag"
+  ],
+  "text": "Behind Mitu's school, there was an empty corner. It had a broken chair, an old tyre and lots of rubbish. Every day, Mitu looked at it. One morning, she had an idea. She went to the head teacher. \"Can we make a garden in the corner?\" she asked. The head teacher laughed. \"It's a mess. Who will clean it?\" \"We will,\" Mitu said. On Saturday, Mitu, Ali, Tania and Sumon cleaned it. That evening, the head teacher came back. She had a bag of seeds. \"I grew up on a farm,\" she said.",
+  "series": "Mitu's school garden",
+  "part": 1
+ },
+ {
+  "id": "l1-mitus-school-garden-2",
+  "title": "Mitu's school garden, part two",
+  "level": 1,
+  "kind": "series",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs don't take -ed. Learn each past form: give, gave; sing, sang; stand, stood; eat, ate; bring, brought; build, built.",
+  "practice": [
+   "gave",
+   "came",
+   "sang",
+   "saw",
+   "stood",
+   "ate",
+   "ran",
+   "found",
+   "brought",
+   "built"
+  ],
+  "text": "Mitu and her friends planted the seeds. They gave them water every morning. After a week, tiny green leaves came up. The children sang and danced. But on Monday, Mitu saw a terrible thing. Two goats stood in the garden. They ate every leaf and ran away. Mitu almost cried. Then Ali found a hole in the fence. The children brought sticks and built a new fence. They planted the seeds again. Later, the owner of the goats came to say sorry. He brought a big bag for the garden. \"Goat droppings,\" he said. \"Plants love them!\"",
+  "series": "Mitu's school garden",
+  "part": 2
+ },
+ {
+  "id": "l1-mitus-school-garden-3",
+  "title": "Mitu's school garden, part three",
+  "level": 1,
+  "kind": "series",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, touch your top teeth to your bottom lip: very, every, vegetables. For w, round your lips and keep your teeth away: water, walked, waited.",
+  "practice": [
+   "water",
+   "very",
+   "walked",
+   "worried",
+   "wonderful",
+   "waited",
+   "every",
+   "vegetables"
+  ],
+  "text": "In the dry season, the plants needed a lot of water. But the school tap was very far away. Every day, they walked to the tap with a bucket. It was never enough. Soon, the leaves went brown, and Mitu was worried. \"We need more water,\" she said. Then Tania had a wonderful idea. She wrote a note for every class. It said, \"Please bring water tomorrow.\" The next morning, Mitu waited by the garden. One by one, students arrived with bottles. Soon there were a hundred bottles! \"We want vegetables too,\" a small boy said.",
+  "series": "Mitu's school garden",
+  "part": 3
+ },
+ {
+  "id": "l1-mitus-school-garden-4",
+  "title": "Mitu's school garden, part four",
+  "level": 1,
+  "kind": "series",
+  "target": "this morning, last night (time phrases)",
+  "tip": "Say this morning, not today morning, and last night, not yesterday night. Don't add in or the: this morning, not in this morning.",
+  "practice": [
+   "last night",
+   "this morning",
+   "yesterday",
+   "at lunchtime",
+   "this afternoon",
+   "tonight",
+   "tomorrow"
+  ],
+  "text": "Last night, a big storm hit the town. The wind was loud, and the rain fell for hours. This morning, Mitu ran to school before breakfast. The garden looked terrible. The fence was on the ground. The plants were flat in the mud. Yesterday, they were tall and green. Then Sumon shouted, \"Look at the buckets!\" Every bucket by the wall was full of rain. At lunchtime, the whole class fixed the fence. This afternoon, they tied the plants to sticks. \"Tonight, I can sleep well,\" Mitu said. \"And tomorrow, nobody needs to carry water!\"",
+  "series": "Mitu's school garden",
+  "part": 4
+ },
+ {
+  "id": "l1-mitus-school-garden-5",
+  "title": "Mitu's school garden, part five",
+  "level": 1,
+  "kind": "series",
+  "target": "he / she + verb with -s",
+  "tip": "With he, she or one name, add -s: picks, pulls, thinks. After ch, add -es with an extra beat: watches. After a consonant and y, use -ies: carries.",
+  "practice": [
+   "picks",
+   "pulls",
+   "cuts",
+   "carries",
+   "watches",
+   "comes",
+   "asks",
+   "thinks",
+   "makes",
+   "gets"
+  ],
+  "text": "Three months later, the garden is full of colour. Mitu picks red tomatoes, and Tania pulls up fat carrots. Ali cuts green beans, and Sumon carries the basket. The head teacher watches from her window. Then she comes outside. \"What do you want to do with all this?\" she asks. Mitu thinks for a moment. \"Let's cook lunch for the whole school,\" she says. At lunchtime, the school cook makes a big vegetable curry. Every student gets a plate. The small boy who wanted vegetables asks for more. He says it tastes better because he helped.",
+  "series": "Mitu's school garden",
   "part": 5
  },
  {
@@ -221,6 +328,43 @@ export const TEXTS = [
   "part": 5
  },
  {
+  "id": "l1-a-farewell-for-karim",
+  "title": "A farewell for Karim",
+  "level": 1,
+  "kind": "speech",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "The -ed ending has three sounds: t in worked and helped, d in joined and learned, and id in started and wanted.",
+  "practice": [
+   "joined",
+   "started",
+   "worked",
+   "learned",
+   "helped",
+   "answered",
+   "fixed",
+   "complained",
+   "wanted"
+  ],
+  "text": "Can I have everyone's attention, please? Today is Karim's last day with us. Karim joined this team six years ago. He started as a junior developer. He worked hard, and he learned fast. He helped every new person on the team. He answered our questions, even the silly ones. He fixed the server at midnight more than once. He never complained. Karim, we wanted to give you something special. So we made you this mug. It has your famous words: \"It works on my machine.\" Thank you for everything, Karim. We'll miss you."
+ },
+ {
+  "id": "l1-news-free-eye-camp",
+  "title": "A free eye camp",
+  "level": 1,
+  "kind": "news",
+  "target": "a, an and the",
+  "tip": "Use an before a vowel sound: an eye doctor, an old farmer. Use a before a consonant sound: a pair. Use the for something we already know: the chart.",
+  "practice": [
+   "an eye doctor",
+   "an old farmer",
+   "a village school",
+   "the chart",
+   "a pair",
+   "a newspaper"
+  ],
+  "text": "A free eye camp opened in a village school last Saturday. An eye doctor came from Dhaka with two nurses. The camp started early in the morning. By noon, the line reached the gate. An old farmer waited there with his grandson. Inside, he couldn't read the letters on the chart. The doctor gave him a pair of glasses. The farmer put them on and looked around. Then he read the chart, the posters and the doctor's name. He laughed like a child. The next morning, he bought a newspaper. It was his first one in ten years."
+ },
+ {
   "id": "l1-a-knock-at-night",
   "title": "A knock at night",
   "level": 1,
@@ -241,6 +385,82 @@ export const TEXTS = [
    "ordered"
   ],
   "text": "It was late, and Tania was alone at home. The rain stopped, and the street went quiet. Then someone knocked on the door.\n\nTania jumped. She waited and listened. Nobody called her name. The person knocked again, louder this time.\n\nShe picked up her phone and walked slowly to the door. She looked through the small hole in the door. A man in a wet raincoat stood outside. He held a big bag.\n\nTania opened the door a little. \"Sorry I'm late,\" he said. \"Your dinner is here.\"\n\nShe laughed. She ordered that food three hours ago."
+ },
+ {
+  "id": "l1-a-letter-for-flat-six",
+  "title": "A letter for flat six",
+  "level": 1,
+  "kind": "story",
+  "target": "a, an and the",
+  "tip": "Say an before a vowel sound, as in an old man. Use a for one thing you mention first, and the when we know which one: the letter, the stairs.",
+  "practice": [
+   "a letter",
+   "an envelope",
+   "an old man",
+   "the stairs",
+   "the door",
+   "a new baby",
+   "the number"
+  ],
+  "text": "One morning, Tania found a letter under her door. It was an envelope from London. But the name on it wasn't hers. It was for an old man called Ali, in flat six. Tania lived in flat nine. She took the letter up the stairs and knocked on the door. Ali opened it, read the letter and smiled. \"It's from my grandson. He has a new baby!\" Tania went back down and looked at her own door. The number nine was upside down. It looked like a six. No wonder her letters never came!"
+ },
+ {
+  "id": "l1-email-the-stair-light",
+  "title": "A note to the landlord",
+  "level": 1,
+  "kind": "email",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Start straight on the s, with no vowel before it: stairs, stuck, small, street. Say stairs, not istairs.",
+  "practice": [
+   "stairs",
+   "stopped",
+   "switch",
+   "stuck",
+   "strange",
+   "smell",
+   "small",
+   "street",
+   "started"
+  ],
+  "text": "Hello Mister Karim, I hope you're well. This is Nadia from the flat on the third floor. I'm writing about the stairs. The light on the stairs stopped working on Sunday. The switch is stuck. At night, the stairs are very dark. Last night, our neighbour Sumon walked into the wall. He says the wall started it. Also, there's a strange smell near the stairs. I think a small pipe is leaking. Could you send someone this week? The shop on our street sells new switches. I can buy one, if that helps. Thank you so much, Nadia."
+ },
+ {
+  "id": "l1-after-the-match",
+  "title": "After the match",
+  "level": 1,
+  "kind": "interview",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs don't take -ed: see, saw; go, went; run, ran; throw, threw; feel, felt. Say the new form clearly.",
+  "practice": [
+   "saw",
+   "hit",
+   "went",
+   "ran",
+   "threw",
+   "felt",
+   "made"
+  ],
+  "text": "Rafi, you're the hero of the day! How do you feel? I feel great. Tell us about the last over. We needed six runs from the last ball. I saw a slow ball, and I hit it hard. It went over the boundary for six! What did you do then? I ran to my team. My coach threw his cap in the air. Did you sleep well last night? No, I didn't. I felt very nervous. What did you have for breakfast? My mother made eggs. She says eggs bring luck. Do you believe her? Well, today I do!"
+ },
+ {
+  "id": "l1-alis-diary-the-big-sale",
+  "title": "Ali's diary: the big sale",
+  "level": 1,
+  "kind": "diary",
+  "target": "a, an and the",
+  "tip": "Say a before a consonant sound (a big sign) and an before a vowel sound (an hour, an old man). Use the for one we both know (the door).",
+  "practice": [
+   "the big sale",
+   "a big sign",
+   "the door",
+   "an hour",
+   "a young girl",
+   "an old man",
+   "a banana",
+   "the counter",
+   "a big hole"
+  ],
+  "text": "The big sale at my shop started today. I put a big sign on the door. It said, \"All shoes half price!\" Before I opened, there was a long line outside. In an hour, I sold twenty pairs. A young girl bought red shoes. An old man tried on ten pairs and bought one. At lunch, I ate a banana behind the counter. In the evening, I counted the money. It was a very good day. Then I looked down at my feet. There was a big hole in my own shoe!"
  },
  {
   "id": "l1-asking-for-directions",
@@ -268,7 +488,7 @@ export const TEXTS = [
   "level": 1,
   "kind": "dialogue",
   "target": "questions: helper verb first",
-  "tip": "In a question, the helper comes before the person: Do you have, Does it, Can I. Never \"You have something?\"",
+  "tip": "In a question, the helper comes before the person: Do you have, Does it, Can I. For a normal question, say \"Do you have something?\" not \"You have something?\"",
   "practice": [
    "do you have",
    "is it",
@@ -312,6 +532,92 @@ export const TEXTS = [
   "text": "Good morning, I'd like a new shirt, please.\nSure, what colour would you like?\nWhite, please. It's for a job interview.\nWould you mind standing still? I need to measure you.\nNot at all. Could you make the sleeves a bit longer?\nOf course. When is the interview?\nIt's on Monday. Could you finish the shirt by Saturday?\nYes, I'd be happy to.\nThank you. Would you mind adding a little luck too?\nSorry, sir. I can sew buttons, but not luck."
  },
  {
+  "id": "l1-bablus-busy-bakery",
+  "title": "Bablu's busy bakery",
+  "level": 1,
+  "kind": "twister",
+  "target": "p and b (paper, pay, bread, bus)",
+  "tip": "Press both lips together. For p, open them with a small puff of air and no voice. For b, let your voice hum as the lips open.",
+  "practice": [
+   "Bablu",
+   "bakes",
+   "bread",
+   "busy",
+   "bakery",
+   "bus",
+   "big",
+   "brown",
+   "buns",
+   "paper",
+   "bags",
+   "Pinky",
+   "picks",
+   "peeps",
+   "points",
+   "pokes",
+   "pays"
+  ],
+  "text": "Bablu bakes bread in a busy bakery by the bus stop. Every morning, he bakes big brown buns. He puts them in paper bags. Pinky is his best customer. She buys a bag before the bus comes. One day, Pinky picks up her bag. It feels empty. She peeps inside. \"Bablu, where's my bun?\" she asks. Bablu points up. A big black bird sits on the roof. A brown bun pokes out of its beak. Pinky laughs and pays anyway. Now she buys two buns every day. One is for her, and one is for the bird."
+ },
+ {
+  "id": "l1-babus-diary-my-first-week-in-dhaka",
+  "title": "Babu's diary: my first week in Dhaka",
+  "level": 1,
+  "kind": "diary",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs change in the past: come, came; go, went; see, saw; eat, ate; sit, sat. Don't add -ed, so never comed or eated.",
+  "practice": [
+   "came",
+   "took",
+   "saw",
+   "hurt",
+   "went",
+   "spoke",
+   "felt",
+   "sat",
+   "ate",
+   "gave"
+  ],
+  "text": "Last Friday, I came to Dhaka with my father. We took a night bus from our village. In the morning, I saw so many cars and people. The noise hurt my ears. On Sunday, I went to my new school. The boys spoke very fast. I felt shy, so I sat alone. At lunch, I ate my rice quietly. Then a boy sat down next to me. His name was Imran. He gave me half of his mango. He also came here from a village! Today, I don't feel so alone. I have a friend."
+ },
+ {
+  "id": "l1-bargaining-for-fish",
+  "title": "Bargaining for fish",
+  "level": 1,
+  "kind": "dialogue",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, keep your teeth close and let the air hiss: six, sell, still. For sh, push your lips forward and round them: shine, shall, fresh, fish.",
+  "practice": [
+   "six",
+   "sell",
+   "see",
+   "smaller",
+   "still",
+   "shine",
+   "shall",
+   "fresh",
+   "fish",
+   "wash"
+  ],
+  "text": "How much is this fish?\nSix hundred taka a kilo, sir. It's very fresh.\nSix hundred? That's too much. I'll pay four hundred.\nSorry, sir. I can't sell it so cheap.\nThen show me a smaller one.\nThis one is smaller, but it isn't so fresh.\nLet me see the big one again.\nLook at its eyes, sir. They still shine.\nFine. Five hundred, and that's my last price.\nAll right, five hundred. Shall I wash and cut it?\nYes, please.\nThat's a hundred more for washing and cutting.\nSo I'm paying your first price after all!"
+ },
+ {
+  "id": "l1-booking-a-checkup",
+  "title": "Booking a checkup",
+  "level": 1,
+  "kind": "dialogue",
+  "target": "this morning, last night (time phrases)",
+  "tip": "Don't put in or at before this, last, yesterday or tonight. Say last night and this morning, not in last night or in this morning.",
+  "practice": [
+   "last night",
+   "yesterday evening",
+   "this morning",
+   "this afternoon",
+   "tonight"
+  ],
+  "text": "Good morning, Green Clinic. How can I help you?\nHello. I need an appointment for my son.\nOf course. What's the problem?\nHe had a bad stomach ache last night.\nWhen did it start?\nYesterday evening, after a big wedding dinner.\nAnd how is he this morning?\nHe didn't eat breakfast this morning, so I'm worried.\nThe doctor is free this afternoon. Is that okay?\nYes, this afternoon is perfect. Oh, wait.\nIs everything all right?\nHe's in the kitchen, eating the biryani from last night.\nThen please keep the appointment. He'll need it again tonight!"
+ },
+ {
   "id": "l1-booking-a-table",
   "title": "Booking a table",
   "level": 1,
@@ -327,6 +633,23 @@ export const TEXTS = [
    "may I"
   ],
   "text": "Good evening, Spice Garden. How can I help you?\nHello. I'd like to book a table for Friday night, please.\nSure. How many people?\nSix. It's my mother's birthday.\nWhat time would you like?\nCould we come at eight?\nSorry, we're full at eight. Would you mind coming at nine?\nNine is fine. Could you give us a table by the window?\nYes, no problem. May I have your name?\nIt's Sara. Could you bring a small cake? It's a surprise.\nOf course. And happy birthday to your mum!\nOh no. You're on speaker, and she's sitting next to me."
+ },
+ {
+  "id": "l1-borrowing-a-ladder",
+  "title": "Borrowing a ladder",
+  "level": 1,
+  "kind": "dialogue",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Use could I or could you to ask for something, and would you like to offer help. Answer would you mind with not at all, which means you're happy to do it.",
+  "practice": [
+   "I'd like",
+   "Could I",
+   "Would you like",
+   "Could you",
+   "Would you mind",
+   "Not at all"
+  ],
+  "text": "Hello, Jamal. Sorry to bother you so late.\nHi, Karim. No problem. How can I help?\nI'd like to ask a small favour.\nSure. What is it?\nCould I borrow your ladder? My kitchen light needs a new bulb.\nOf course. Would you like some help?\nNo, thanks. Could you show me where it is?\nIt's on the balcony. Would you mind carrying it yourself? It's heavy.\nNot at all. I'll bring it back tomorrow.\nActually, keep it. It's your ladder, Karim. I borrowed it from you last winter!"
  },
  {
   "id": "l1-buying-a-bus-ticket",
@@ -361,6 +684,101 @@ export const TEXTS = [
    "talk to you soon"
   ],
   "text": "Hi, this is Mahadi. Is now a good time to talk? Great. I'm calling about your website. The new design is ready. I sent you the link this morning. Could you take a look today? If you like it, we can go live on Friday. If you want changes, that's fine too. Please tell me what to fix. I'll update it the same day. Thanks for your time. Talk to you soon."
+ },
+ {
+  "id": "l1-checking-in-at-a-hotel",
+  "title": "Checking in at a hotel",
+  "level": 1,
+  "kind": "real",
+  "target": "this morning, last night (time phrases)",
+  "tip": "Don't put in or at before this, last or tomorrow. Say this morning, last night and tomorrow morning, not in this morning or at last night.",
+  "practice": [
+   "last week",
+   "this morning",
+   "this afternoon",
+   "tonight",
+   "tomorrow morning",
+   "on Friday",
+   "last night"
+  ],
+  "text": "Good evening. I have a booking for two nights. My name is Mahadi. I booked the room online last week. I also sent you an email this morning. I planned to arrive this afternoon, but my bus was late. Is the room still ready for tonight? Great, thank you. What time is breakfast tomorrow morning? From seven to ten? Perfect. Could I check out late on Friday? My train leaves in the evening. One more thing. I didn't sleep much last night. Could I have a quiet room, away from the road? Thanks so much."
+ },
+ {
+  "id": "l1-checking-in-for-a-flight",
+  "title": "Checking in for a flight",
+  "level": 1,
+  "kind": "real",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, touch your top teeth to your bottom lip and blow: flight, phone, fee. Don't turn it into p: say fine, not pine.",
+  "practice": [
+   "flight",
+   "phone",
+   "fifteen",
+   "fine",
+   "fee",
+   "full",
+   "Before",
+   "forget",
+   "fragile",
+   "gift",
+   "food",
+   "free"
+  ],
+  "text": "Good morning. I'm on the flight to Dubai. Here's my passport, and my ticket is on my phone. I have one suitcase. It's about fifteen kilos. Is that fine? Is there a fee for this small bag too? No? Good. Could I have a window seat, please? If they're full, any seat is fine. Is the flight on time? Which gate is it? Gate five, thank you. Before I forget, could you put a fragile sticker on my suitcase? There's a gift inside. And is the food free on this flight? Great. Thanks for your help."
+ },
+ {
+  "id": "l1-email-picnic-invitation",
+  "title": "Come to our picnic",
+  "level": 1,
+  "kind": "email",
+  "target": "questions: helper verb first",
+  "tip": "In a question, the helper verb comes before the person: Are you free? Can you come? Does Ali play? Your voice goes up at the end of yes or no questions.",
+  "practice": [
+   "are you free",
+   "can you come",
+   "do your kids",
+   "does Ali",
+   "is your sister",
+   "could you",
+   "can you bring"
+  ],
+  "text": "Hi Sara, how are you? Are you free next Friday? We're having a picnic by the lake. Can you come with your family? Do your kids like cricket? My brother is bringing a bat and a ball. Does Ali still play the guitar? Please ask him to bring it. Is your sister back from Sylhet? She's welcome too. I'm making chicken biryani. Could you bring some fruit? Oh, and one more question. Can you bring plates? Last year, I forgot them. We ate biryani from the pot lids! See you soon, Mitu."
+ },
+ {
+  "id": "l1-farah-feeds-the-fish",
+  "title": "Farah feeds the fish",
+  "level": 1,
+  "kind": "twister",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "Rest your top teeth lightly on your bottom lip and blow out air. Don't close your lips like a p: fish, phone, laugh, office.",
+  "practice": [
+   "after",
+   "Farah",
+   "feeds",
+   "fish",
+   "office",
+   "four",
+   "fat",
+   "fast",
+   "afternoon",
+   "finds",
+   "feels",
+   "afraid",
+   "fall",
+   "floor",
+   "sofa",
+   "laughs",
+   "photo",
+   "phone",
+   "fourth",
+   "five",
+   "friends",
+   "felt",
+   "family",
+   "perfect",
+   "breakfast"
+  ],
+  "text": "After school, Farah feeds the fish in her father's office. Four fat fish swim fast in a big tank. One afternoon, Farah finds only three fish. She feels afraid. Did a fish fall out? She looks on the floor and under the sofa. Nothing. Then her father laughs. He shows her a photo on his phone. The fourth fish is in a new tank at home. It swims with five new friends. \"It felt lonely here,\" he says. \"Now it has a family.\" Farah smiles. \"Perfect! Now I can feed it before breakfast too.\""
  },
  {
   "id": "l1-first-day-at-the-gym",
@@ -406,6 +824,27 @@ export const TEXTS = [
   "text": "The way you start your morning shapes your day. If you check your phone first, you feel rushed. Messages, news and work fill your head fast. So try a different start tomorrow. Wash your face with cool water. Open a window and feel the fresh air. Drink your tea or coffee slowly. Eat a little breakfast, even if it's just fruit. Give yourself five quiet minutes. After that, check your phone. The messages are the same, but you feel different. A calm start gives you a calmer day."
  },
  {
+  "id": "l1-grandfather-learns-to-read",
+  "title": "Grandfather learns to read",
+  "level": 1,
+  "kind": "inspiring",
+  "target": "th (think, three, this, they)",
+  "tip": "Put your tongue between your teeth. Thin, three, thought and thank have a soft, airy th. This, they, then and together have a buzzing th.",
+  "practice": [
+   "grandfather",
+   "this",
+   "then",
+   "they",
+   "together",
+   "thin",
+   "three",
+   "thought",
+   "Thursday",
+   "thank"
+  ],
+  "text": "Tariq's grandfather never went to school. He always said, \"I'm too old for this.\" Then Tariq started to teach him at night. They sat together under the fan with a thin book.\n\nFirst, they learned three letters. Then they learned three more. His grandfather thought it was hard, but he never stopped. After six months, he could read the bus signs. Then he could read the prices at the market.\n\nLast Thursday was Tariq's birthday. Grandfather wrote him a card, all by himself. At dinner, he stood up and read it to the family. \"Thank you, my teacher.\""
+ },
+ {
   "id": "l1-grandmas-new-phone",
   "title": "Grandma's new phone",
   "level": 1,
@@ -424,6 +863,146 @@ export const TEXTS = [
   "text": "Sumon's grandmother has a new phone. She likes it, but she's a little scared of it. One evening, Sumon sits down next to her. He shows her the green button for calls. She presses it so hard that he laughs. \"Gently, Grandma,\" he says. Then he teaches her to take a photo. She takes a photo of her own thumb. That night, Sumon's phone rings. It's a video call from his grandmother! He only sees the ceiling fan. But he hears her happy voice. \"Can you see me?\" she asks proudly."
  },
  {
+  "id": "l1-help-in-the-rain",
+  "title": "Help in the rain",
+  "level": 1,
+  "kind": "story",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, touch your top teeth to your lower lip and buzz: very, van, voice. For w, round your lips and keep your teeth away: wet, waited, waved, woman.",
+  "practice": [
+   "very",
+   "wet",
+   "waited",
+   "white",
+   "van",
+   "waved",
+   "window",
+   "warm",
+   "voice",
+   "weather",
+   "woman",
+   "walked"
+  ],
+  "text": "It was a very wet, windy evening. Rafi waited at the bus stop, but no bus came. Then a white van stopped in front of him. The driver waved from the window. \"Get in!\" he called in a warm voice. \"No bus will come in this weather.\" He drove Rafi all the way home. Rafi wanted to pay, but the man said no. \"A stranger once helped me in the rain. Please help the next person.\" A week later, it rained again. Rafi saw an old woman at the same bus stop. He walked over with his umbrella."
+ },
+ {
+  "id": "l1-how-rain-forms",
+  "title": "How rain forms",
+  "level": 1,
+  "kind": "explainer",
+  "target": "he / she / it + verb with -s",
+  "tip": "After it or the sun, hit the -s on the verb: heats, turns, cools, falls. Rises gets an extra beat: ri-ses.",
+  "practice": [
+   "starts",
+   "heats",
+   "turns",
+   "rises",
+   "cools",
+   "gets",
+   "falls"
+  ],
+  "text": "Where does rain come from? It starts with the sun. The sun heats the water in rivers, ponds and the sea. Some of the water turns into a gas. We call this gas water vapour. It rises high into the sky. Up there, the air is much colder. The cold air cools the vapour. It turns into tiny drops of water. A cloud is made of these tiny drops. Inside the cloud, the drops join and grow. Finally, a drop gets too heavy. Then it falls to the ground as rain. And the whole cycle starts again."
+ },
+ {
+  "id": "l1-how-to-change-your-phone-password",
+  "title": "How to change your phone password",
+  "level": 1,
+  "kind": "howto",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, touch your top teeth to your lower lip and blow: phone, first, fast, safe, forget. Don't say p for f.",
+  "practice": [
+   "phone",
+   "four",
+   "first",
+   "find",
+   "after",
+   "finally",
+   "fingerprint",
+   "fast",
+   "safe",
+   "forget",
+   "feel",
+   "five"
+  ],
+  "text": "Is your phone password one, two, three, four? Then it's time for a change. First, open Settings on your phone. Then find the part called Security. Next, tap Password. The phone asks for your old password first. After that, type a new one. Don't use your birthday or your phone number. Type it again to confirm. Finally, turn on fingerprint unlock, too. It's fast and safe. One last thing. Don't forget your new password! A lot of people feel very safe for five minutes. Then they forget it."
+ },
+ {
+  "id": "l1-how-to-clean-a-ceiling-fan",
+  "title": "How to clean a ceiling fan safely",
+  "level": 1,
+  "kind": "howto",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, smile and let the air hiss: safely, switch, slide, soft. For sh, push your lips forward: sure, sheet, wash.",
+  "practice": [
+   "safely",
+   "switch",
+   "sure",
+   "sheet",
+   "stool",
+   "slide",
+   "soft",
+   "wash"
+  ],
+  "text": "A dusty fan spreads dust all over the room. Here's how to clean it safely. First, switch the fan off at the wall. Make sure the blades are not moving. Then put an old sheet on the bed and the floor. Next, stand on a strong stool. Never stand on a chair with wheels! After that, slide an old pillowcase over each blade. Pull it back slowly. The dust stays inside the case, not in your hair. Finally, wipe each blade with a soft, damp cloth. Wash the sheet, and you're done."
+ },
+ {
+  "id": "l1-how-to-make-a-good-cup-of-tea",
+  "title": "How to make a good cup of tea",
+  "level": 1,
+  "kind": "howto",
+  "target": "a, an and the",
+  "tip": "Use an before a vowel sound: an extra cup, an important tip. Use a before other sounds: a spoonful. Use the for things we already know: the pot.",
+  "practice": [
+   "a good cup",
+   "a small pot",
+   "the stove",
+   "a spoonful",
+   "a piece",
+   "the milk",
+   "an extra spoonful",
+   "an important tip",
+   "an extra cup",
+   "the kitchen"
+  ],
+  "text": "Do you want a good cup of tea? It's easy. First, fill a small pot with water. Then put the pot on the stove. Next, when the water boils, add a spoonful of tea leaves. Add a piece of ginger, too. Let it boil for a minute. After that, add the milk and some sugar. Add an extra spoonful if you like it sweet. Finally, pour the tea through a strainer into a cup. Here's an important tip. Always make an extra cup. When people smell tea, they always come to the kitchen!"
+ },
+ {
+  "id": "l1-how-to-plant-a-seed-in-a-pot",
+  "title": "How to plant a seed in a pot",
+  "level": 1,
+  "kind": "howto",
+  "target": "short and long vowels (ship / sheep, live / leave)",
+  "tip": "Keep the short i quick in fill, little, thin and finger. Stretch the long ee in seed, deep, keep, leaf and feel.",
+  "practice": [
+   "fill",
+   "little",
+   "thin",
+   "finger",
+   "deep",
+   "seed",
+   "keep",
+   "leaf",
+   "feel"
+  ],
+  "text": "First, find a small pot with a hole in the bottom. Fill it with soft soil. Then make a little hole with your finger. It doesn't need to be deep. Next, drop in one seed. Cover it with a thin layer of soil. After that, give it a little water. Don't give it too much. Finally, keep the pot near a sunny window. Now comes the hard part. Don't dig up the seed to check it. Just wait. In a week or two, you'll see a tiny green leaf. You'll feel like a real farmer."
+ },
+ {
+  "id": "l1-review-cheap-headphones",
+  "title": "Imran's review: cheap headphones",
+  "level": 1,
+  "kind": "review",
+  "target": "time phrases: this morning, last night",
+  "tip": "For today, say this morning, this afternoon and this evening, not today morning. For the night before today, say last night.",
+  "practice": [
+   "last month",
+   "last night",
+   "This morning",
+   "this afternoon",
+   "This evening"
+  ],
+  "text": "I bought the Quiet Fox headphones last month. They were cheap, so I didn't expect much. But the sound was clear, and the bass was deep. Then, last night, I wore them on the bus home. I didn't hear the traffic, or my stop. I woke up at the last stop, far from home. This morning, the left side stopped working. I called the shop this afternoon. They said sorry, and that was all. This evening, I gave them two stars. They block out all the noise, even your bus stop. Use them at home only."
+ },
+ {
   "id": "l1-introducing-myself",
   "title": "Introducing myself",
   "level": 1,
@@ -438,7 +1017,92 @@ export const TEXTS = [
    "an AI product",
    "a university"
   ],
-  "text": "Hi, my name is Mahadi. I live in Dhaka, Bangladesh. I'm an AI engineer. I have seven years of experience. I build the part of an app that runs on a server. I work mostly with Python. I've worked for six companies in four countries. Right now, I work remotely for a company in London. I also built an AI product on my own. It's called ApplyFuel. I studied Computer Science and Engineering at a university in Dhaka. It's nice to meet you."
+  "text": "Hi, my name is Mahadi. I live in Dhaka, Bangladesh. I'm an AI engineer. I have seven years of experience. I build the part of an app that runs on a server. I work mostly with Python. Right now, I work remotely for a company in London. Before that, I worked for five companies in three countries. I also built an AI product on my own. It's called ApplyFuel. I studied Computer Science and Engineering at a university in Dhaka. It's nice to meet you."
+ },
+ {
+  "id": "l1-news-kitten-on-the-roof",
+  "title": "Kitten rescued from a roof",
+  "level": 1,
+  "kind": "news",
+  "target": "short sentences with energy",
+  "tip": "Say each short sentence crisply and stop fully at the full stop: It was too short. Then the rain started. The pauses build the tension.",
+  "practice": [
+   "cried",
+   "short",
+   "rain",
+   "shouted",
+   "Suddenly",
+   "stopped",
+   "cheered"
+  ],
+  "text": "Yesterday, a kitten got stuck on a tin roof in Dhaka. It cried and cried. People in the street stopped and looked up. A shop owner brought a long ladder. It was too short. Then the rain started. The kitten slipped to the edge. Everyone shouted. Suddenly, a window opened in the next building. A girl held out a piece of fish. The kitten stopped crying. Then it walked across and jumped into her arms. The whole street cheered. The shop owner looked at his ladder. \"Next time, I'll bring fish,\" he said."
+ },
+ {
+  "id": "l1-like-the-photo-please",
+  "title": "Like the photo, please",
+  "level": 1,
+  "kind": "dialogue",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, smile and let the air hiss: sit, sides, small, same. For sh, push your lips forward: short, shave, shampoo, sure.",
+  "practice": [
+   "sit",
+   "short",
+   "sure",
+   "sides",
+   "shave",
+   "small",
+   "shall",
+   "shampoo",
+   "special",
+   "see",
+   "singer",
+   "smile",
+   "same"
+  ],
+  "text": "Good afternoon, sir. Please sit here.\nThanks. I'd like a short haircut, please.\nSure. Short on the sides and the back?\nYes, and a little shorter on top.\nShould I shave your beard too?\nNo, thanks. Just a small trim.\nShall I wash your hair first? We have a special shampoo.\nYes, please. Do you see this photo? I'd like to look like him.\nThe famous singer? He has a nice smile.\nSo, can you do it?\nI can cut your hair like his, sir. But your face stays the same."
+ },
+ {
+  "id": "l1-lizas-diary-training-for-the-race",
+  "title": "Liza's diary: training for the race",
+  "level": 1,
+  "kind": "diary",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "Past -ed has three sounds: t in walked and jumped, d in smiled and remembered, id in started and rested. Say walked as one beat, not walk-ed.",
+  "practice": [
+   "started",
+   "walked",
+   "stretched",
+   "jumped",
+   "raced",
+   "passed",
+   "finished",
+   "shouted",
+   "laughed",
+   "rested",
+   "smiled",
+   "remembered"
+  ],
+  "text": "The school race is in two weeks. I want a medal, so I train every day. This morning, I started early. I walked to the park with my little brother. First, I stretched my legs. Then I jumped and skipped. After that, I raced my brother around the pond. He started fast, but I passed him. I finished first and shouted, \"I'm the champion!\" My brother laughed and clapped. I rested under a tree and smiled. Then I remembered something. He's only six!"
+ },
+ {
+  "id": "l1-news-lost-cow-at-school",
+  "title": "Lost cow found at school",
+  "level": 1,
+  "kind": "news",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs don't take -ed in the past. Each one changes: go becomes went, see becomes saw, eat becomes ate, bring becomes brought.",
+  "practice": [
+   "went",
+   "ran",
+   "told",
+   "made",
+   "saw",
+   "found",
+   "stood",
+   "ate",
+   "brought"
+  ],
+  "text": "Last Friday, a brown cow went missing near Sylhet. Her name is Lali. Her owner, Rahim, ran from field to field. He told everyone in the village. Children made signs and put them on trees. Nobody saw the cow that night. On Sunday morning, a teacher came to the village school early. She found Lali in the playground. The cow stood there and ate the long grass. Rahim came on his bicycle and brought a rope. The teacher just laughed. \"Lali did a great job,\" she said. \"Can she come back next month? Our grass grows very fast.\""
  },
  {
   "id": "l1-lost-keys",
@@ -459,6 +1123,72 @@ export const TEXTS = [
    "spent"
   ],
   "text": "It's late when Nadia gets home. She's sleepy, and her bag feels heavy. Halfway up the stairs, she reaches for her keys. Her pocket is empty.\n\nShe stops. She checks her bag. Still nothing. She runs back down to the street. She looks under her scooter. She asks at the small shop on the corner. The shopkeeper shakes his head.\n\nSlowly, she climbs the stairs again. She's ready to call her brother. Then she reaches her door and stops.\n\nHer keys are right there, in the lock. They spent the whole day in the door."
+ },
+ {
+  "id": "l1-mitus-diary-the-night-before-the-exam",
+  "title": "Mitu's diary: the night before the exam",
+  "level": 1,
+  "kind": "diary",
+  "target": "this morning, last night (time phrases)",
+  "tip": "Say this morning and last night, never today morning or yesterday night. For finished actions, use the past: Last night, I studied.",
+  "practice": [
+   "tomorrow morning",
+   "last night",
+   "this morning",
+   "this afternoon",
+   "this evening",
+   "tonight"
+  ],
+  "text": "Tomorrow morning, I have my maths exam. I feel nervous. Last night, I studied until very late. This morning, I woke up tired. I drank two cups of tea. This afternoon, I did old exam papers with my friend Rumi. I got most of the answers right. This evening, my mother cooked my favourite fish curry. She said, \"Eat well and sleep early.\" So tonight, I'm going to bed early. My pens and my ruler are in my bag. Wait. Where is my calculator? Oh no! Rumi took it home this afternoon!"
+ },
+ {
+  "id": "l1-mitus-friday-mistake",
+  "title": "Mitu's Friday mistake",
+  "level": 1,
+  "kind": "twister",
+  "target": "the -s ending (he works, she watches)",
+  "tip": "End each verb with your tongue just behind your top teeth, and let it hiss or buzz: wakes, knows. After sh or ch, add a small extra beat: washes, watches.",
+  "practice": [
+   "follows",
+   "wakes",
+   "washes",
+   "boils",
+   "makes",
+   "checks",
+   "walks",
+   "waters",
+   "talks",
+   "brushes",
+   "packs",
+   "watches",
+   "rushes",
+   "stops",
+   "thinks",
+   "knows",
+   "sleeps",
+   "snores",
+   "smiles"
+  ],
+  "text": "Every morning, Mitu's family follows the same routine. Dad wakes up first. He washes his face and boils water. Mum makes tea and checks the news. Grandpa walks on the roof. He waters the plants and talks to the birds. Mitu brushes her teeth and packs her bag. She watches the clock and rushes to the door. Then Mum stops her. \"Mitu, what day is it?\" she asks. Mitu thinks. It's Friday! There's no school today. Her little brother already knows. He sleeps, he snores, and he smiles."
+ },
+ {
+  "id": "l1-review-a-picture-book",
+  "title": "Mitu's review: a picture book",
+  "level": 1,
+  "kind": "review",
+  "target": "he / she + verb with -s",
+  "tip": "When he or she does it, add -s: he carries, he dreams, he watches. After doesn't, the verb has no -s: he doesn't fly.",
+  "practice": [
+   "carries",
+   "dreams",
+   "watches",
+   "falls",
+   "gives",
+   "feels",
+   "asks",
+   "knows"
+  ],
+  "text": "Bablu Wants to Fly is a picture book for small children. Bablu is a little blue rickshaw in Dhaka. He carries people all day, but he dreams about the sky. Every evening, he watches the birds over the river. One night, a storm comes. A baby bird falls into the street. Bablu gives her a ride home. He doesn't fly, but he feels like a hero. My son loves this book. He asks for it every night. Now he knows every word, and so do I. Five stars from both of us."
  },
  {
   "id": "l1-morning-on-the-roof",
@@ -499,6 +1229,72 @@ export const TEXTS = [
   "text": "Hi Sara, it's Mahadi. Do you have a minute? I'm calling about our meeting this afternoon. I'm very sorry, but I need to move it. Something urgent came up last night. I need to fix it today. Can we meet tomorrow instead? I'm free tomorrow morning, or after lunch. Which time works for you? Tomorrow morning at ten? Perfect. I'll send you a new invite this evening. Again, sorry for the short notice. Thanks for understanding. See you tomorrow."
  },
  {
+  "id": "l1-mums-pickle-shop",
+  "title": "Mum's pickle shop",
+  "level": 1,
+  "kind": "inspiring",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, smile a little and hiss through your teeth: sells, sits, slow. For sh, round your lips and push them forward: she, shows, share, short.",
+  "practice": [
+   "she",
+   "sells",
+   "shows",
+   "share",
+   "shakes",
+   "slow",
+   "sits",
+   "sunshine",
+   "shares",
+   "short"
+  ],
+  "text": "Shila's mother makes amazing mango pickle. But she sells it only to the neighbours. One evening, Shila shows her a selling app on the phone. \"Take a photo, then share it,\" she says.\n\nHer mother shakes her head. \"It's too hard. I'm too slow.\"\n\nEvery night, Shila sits beside her and shows her again. Slowly, her mother learns. She takes photos of the jars in the sunshine. She shares them with a short message. Soon, orders come from strangers in other cities.\n\nLast night, her mother showed Shila a new trick on the app. Even Shila didn't know it!"
+ },
+ {
+  "id": "l1-noon-at-the-village-pond",
+  "title": "Noon at the village pond",
+  "level": 1,
+  "kind": "calm",
+  "target": "he / she + verb with -s",
+  "tip": "With he, she or it, the verb ends in s: she washes, it dives, he jumps. Washes and closes get an extra syllable at the end.",
+  "practice": [
+   "sits",
+   "hurries",
+   "washes",
+   "jumps",
+   "laughs",
+   "calls",
+   "waits",
+   "dives",
+   "drinks",
+   "moves",
+   "closes",
+   "rests"
+  ],
+  "text": "It's noon in the village. The sun sits high above the pond. Nobody hurries in this heat. An old woman washes rice on the stone steps. A boy jumps into the water and laughs. His mother calls him from the house. On a branch, a kingfisher waits. Suddenly, it dives and comes up with a tiny fish. A cow drinks at the far side of the pond. A soft wind moves the water. Then everything goes still again. The old woman closes her eyes and rests in the shade."
+ },
+ {
+  "id": "l1-opening-a-bank-account",
+  "title": "Opening a bank account",
+  "level": 1,
+  "kind": "real",
+  "target": "a, an and the",
+  "tip": "Use an before a vowel sound: an account, an hour. Use a before a consonant sound: a photo, a pen. Use the when you both know which one: the card.",
+  "practice": [
+   "an account",
+   "A savings account",
+   "a photo",
+   "an electricity bill",
+   "a form",
+   "a pen",
+   "the second one",
+   "the card",
+   "the app",
+   "an hour",
+   "the bottom"
+  ],
+  "text": "Good morning. I'd like to open an account, please. A savings account is fine. Here's my ID card, and here's a photo. I also have an electricity bill to show my address. Is that enough? Great. Do I need to fill in a form? Thank you. Could I borrow a pen? Sorry, which line is for my phone number? Oh, the second one. Is there a fee for the card? And when can I use the app? In an hour? That's quick. Do I sign here, at the bottom? Perfect. Thanks for your help."
+ },
+ {
   "id": "l1-ordering-food",
   "title": "Ordering food",
   "level": 1,
@@ -514,6 +1310,39 @@ export const TEXTS = [
    "please"
   ],
   "text": "Hi, could we have a table for two, please? Thank you. Could I see the menu? I'd like the chicken biryani, please. Could you make it a little less spicy? And I'd like a glass of mango juice, too. Would you mind bringing some water first? Thanks a lot. Excuse me, could we have the bill, please? Could you pack the rest for me? Can I pay by card? Thank you. The food was really good. Have a nice evening."
+ },
+ {
+  "id": "l1-our-street-cleaning-day",
+  "title": "Our street cleaning day",
+  "level": 1,
+  "kind": "speech",
+  "target": "short sentences with energy",
+  "tip": "Say each short sentence with a strong voice. Stop at the full stop, then start the next one quickly: Work in pairs. Start at your own gate.",
+  "practice": [
+   "work in pairs",
+   "start at your own gate",
+   "walk to the corner",
+   "ready",
+   "let's go"
+  ],
+  "text": "Good morning, neighbours! Thank you for coming so early. Look at our street. Plastic bags are everywhere. The drain is full of bottles. Today, we change that. Here's the plan. Take gloves and a bag from the table. Work in pairs. Start at your own gate. Walk to the corner. Fill your bag and bring it back here. Please mind the traffic. Kids can help, but only near the shop. At noon, we stop for tea and snacks. But snacks are only for people with full bags! Ready? Let's go!"
+ },
+ {
+  "id": "l1-questions-for-a-farmer",
+  "title": "Questions for a farmer",
+  "level": 1,
+  "kind": "interview",
+  "target": "questions: helper verb first (Where are you going?)",
+  "tip": "In a question, put the helper verb before the person: What do you grow? Is the work hard? Never say \"What you grow?\"",
+  "practice": [
+   "can I ask",
+   "what do you grow",
+   "when do you start",
+   "is the work hard",
+   "do you work alone",
+   "did you eat"
+  ],
+  "text": "Hello, Uncle Jamal. Can I ask you some questions for my school project? Of course. What do you grow? I grow rice and some vegetables. When do you start work? I start before the sun comes up. Is the work hard? Yes, it's very hard in the hot months. Do you work alone? No, my two sons help me. What do you love about farming? I love the smell of the fields after rain. Now, can I ask you a question? Yes, Uncle. Did you eat rice today? Yes, I did. Good. Then remember the farmer who grew it."
  },
  {
   "id": "l1-rain-on-the-roof",
@@ -534,6 +1363,115 @@ export const TEXTS = [
    "lovely"
   ],
   "text": "In a small village, the evening is very quiet. Then a cool wind moves through the trees. The first drops of rain hit the tin roof. Tap, tap, tap. Soon the rain is heavy and loud. It sounds like a hundred little drums. Mitu sits by the window, warm under a blanket. She watches the water run over the leaves. Her grandmother sings softly in the kitchen. Her voice is low and gentle. The wet earth has a lovely smell. Mitu closes her eyes and listens. Slowly, the sound of the rain carries her to sleep."
+ },
+ {
+  "id": "l1-review-a-fuchka-cart",
+  "title": "Rana's review: a fuchka cart",
+  "level": 1,
+  "kind": "review",
+  "target": "irregular past verbs",
+  "tip": "These verbs don't add -ed in the past: go, went; see, saw; eat, ate; buy, bought; pay, paid. Learn them in pairs.",
+  "practice": [
+   "went",
+   "saw",
+   "knew",
+   "gave",
+   "ate",
+   "bought",
+   "ran",
+   "paid",
+   "felt"
+  ],
+  "text": "Last Friday, I went to a fuchka cart near the university. I saw a long line, so I knew it was good. Uncle Babu runs the cart. He gave me a plate of crispy fuchka. The tamarind water was sour and very spicy. I ate the whole plate in two minutes. Then I bought one more. My eyes watered, and my nose ran. I paid a hundred taka and felt very happy. The only problem is that there are no chairs. I give it four stars. Go hungry, and bring tissues!"
+ },
+ {
+  "id": "l1-rest-is-not-lazy",
+  "title": "Rest is not lazy",
+  "level": 1,
+  "kind": "thought",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Let z buzz with your voice on, like a bee: lazy, busy, music. Many words spelled with s also say z: close your eyes, choose, reason.",
+  "practice": [
+   "lazy",
+   "busy",
+   "ideas",
+   "pause",
+   "Close",
+   "eyes",
+   "music",
+   "reason",
+   "choose",
+   "easy",
+   "prize"
+  ],
+  "text": "Many people think rest is lazy. It isn't. Your brain needs rest, just like your body. When you're busy all day, new ideas stop coming. So take a short pause. Close your eyes for a few minutes. Listen to quiet music, or walk outside. Sleep well at night. There's a good reason for this. A rested mind learns faster and makes fewer mistakes. On busy days, rest is hard to choose. But without rest, it's easy to get sick. Rest is not a prize for finishing your work. It's part of the work."
+ },
+ {
+  "id": "l1-sent-to-the-wrong-group",
+  "title": "Sent to the wrong group",
+  "level": 1,
+  "kind": "funny",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "Say -ed three ways: t in typed and laughed, d in smiled and tried, id in posted and waited. Typed has one syllable, not two.",
+  "practice": [
+   "posted",
+   "laughed",
+   "typed",
+   "pressed",
+   "smiled",
+   "looked",
+   "stopped",
+   "tried",
+   "waited",
+   "replied",
+   "worried",
+   "arrived"
+  ],
+  "text": "On Sunday night, Rafi's boss posted a photo of his new haircut. Rafi laughed for a full minute. Then he typed a message to his best friend. \"Look! Our boss has a bird's nest on his head.\" He pressed send and smiled.\n\nThen he looked again and stopped smiling. He sent it to the office group, not to his friend. He tried to delete it, but it was too late. He waited for an answer. Nobody replied. All night, he worried.\n\nThe next morning, the boss arrived late. He wore a big new cap."
+ },
+ {
+  "id": "l1-sports-day-race",
+  "title": "Sports day: the big race",
+  "level": 1,
+  "kind": "commentary",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, smile a little and hiss: sun, six, sits. For sh, push your lips forward: she, shoes, shouts. Keep them apart, so see never sounds like she.",
+  "practice": [
+   "sun",
+   "shining",
+   "six",
+   "she",
+   "shoes",
+   "sister",
+   "shouts",
+   "side",
+   "slips",
+   "sits",
+   "school"
+  ],
+  "text": "Welcome to sports day at Green Hill School! The sun is shining. Six girls are ready for the big race. Sumi is the smallest. She runs with no shoes. Her sister shouts from the side. Ready, steady, go! Shila is fast, and she takes the lead. Sumi is second, and she's speeding up. Oh no, Shila slips on the grass! She sits up and holds her foot. Sumi stops and helps her friend stand up. They walk on slowly, side by side. They cross the line last, together. But the whole school stands and claps!"
+ },
+ {
+  "id": "l1-start-small",
+  "title": "Start small",
+  "level": 1,
+  "kind": "thought",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Don't add a vowel before s: say start, not istart, and small, not ismall. Begin with a quiet hiss, then go straight into the word.",
+  "practice": [
+   "start",
+   "small",
+   "stronger",
+   "squats",
+   "speak",
+   "story",
+   "steps",
+   "skip",
+   "stay",
+   "steady",
+   "stop"
+  ],
+  "text": "Big goals feel exciting, but they're hard to start. So start small. Do you want to get stronger? Do ten squats every morning. Do you want to speak better English? Read one short story out loud each day. Small steps are easy, so you don't skip them. And when you don't skip, you stay steady. After a month, your small habit feels normal. Then you can add a little more. Don't stop when one day goes badly. Just start again tomorrow. Small, steady steps beat big plans every time."
  },
  {
   "id": "l1-stuck-in-the-lift",
@@ -557,6 +1495,101 @@ export const TEXTS = [
   "text": "Sara steps into the small lift at her office. She presses the button for the ninth floor. Halfway up, the lift stops. The lights go out. Sara stands still in the dark. She presses every button, but nothing happens. Her heart starts to beat fast. Sweat runs down her back. Then a strange sound comes from below. The lift shakes, and the lights come back. Slowly, it starts to move again. The doors slide open on the ninth floor. Her whole team stands there with a cake. \"Surprise!\" they shout. \"Happy birthday, Sara!\""
  },
  {
+  "id": "l1-sumons-first-salary",
+  "title": "Sumon's first salary",
+  "level": 1,
+  "kind": "story",
+  "target": "he and she (not mixing them up)",
+  "tip": "Bangla uses one word for he and she, but English has two. Use he, his and him for Sumon. Use she and her for his mother and Mitu.",
+  "practice": [
+   "he felt",
+   "he bought",
+   "his mother",
+   "her book",
+   "she asked",
+   "gave him"
+  ],
+  "text": "Sumon got his first salary on Thursday. He felt like a rich man. After work, he went straight to the market. He bought a new sari for his mother. He bought a big storybook for his sister, Mitu. He also bought sweets for the whole family. At home, his mother held the sari and cried a little. Mitu hugged her book and laughed. Then she asked him a question. \"Brother, what did you buy for yourself?\" Sumon opened his wallet. It was almost empty. His mother smiled and gave him money for the bus."
+ },
+ {
+  "id": "l1-sunset-by-the-sea",
+  "title": "Sunset by the sea",
+  "level": 1,
+  "kind": "calm",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, smile and let the air hiss: sun, sea, sand. For sh, push your lips forward and round them: she, shell, shore.",
+  "practice": [
+   "sun",
+   "sea",
+   "sand",
+   "soft",
+   "She",
+   "shoes",
+   "shell",
+   "shore",
+   "shadows",
+   "sells",
+   "sits",
+   "shines"
+  ],
+  "text": "It's evening at Cox's Bazar. The sun is low over the sea. Sara takes off her shoes and walks on the soft sand. Small waves wash over her feet. She picks up a white shell and puts it in her pocket. Far away, a fishing boat sails slowly home. The sky turns orange, then pink. Long shadows stretch across the shore. A boy sells hot tea from a big flask. Sara sits down and listens to the sea. Then the sun slips into the water, and the first star shines."
+ },
+ {
+  "id": "l1-email-a-sick-day",
+  "title": "Taking a sick day",
+  "level": 1,
+  "kind": "email",
+  "target": "this morning, last night (time phrases)",
+  "tip": "Say this morning, this evening and last night with no in or the before them. Never say today morning; say this morning.",
+  "practice": [
+   "today",
+   "last night",
+   "this morning",
+   "tomorrow",
+   "last week",
+   "this afternoon",
+   "this evening"
+  ],
+  "text": "Hi Sara, I'm sorry, but I can't come to work today. Last night, I got a high fever. This morning, it's still high. I called the doctor early this morning. She told me to rest for two days. So I'd like to take today and tomorrow off. I finished the client report last week. Jamal knows about the meeting this afternoon. He can lead it for me. I'll check my email this evening, but only once. My mother hid my laptop last night. So this email is from my phone! Thanks, and sorry for the short notice, Rafi."
+ },
+ {
+  "id": "l1-the-ant-and-the-grasshopper",
+  "title": "The ant and the grasshopper",
+  "level": 1,
+  "kind": "folktale",
+  "target": "past tense endings",
+  "tip": "Say every -ed ending. It sounds like t in worked, watched, laughed and danced, like d in played, carried and shared, and like id in started.",
+  "practice": [
+   "worked",
+   "carried",
+   "watched",
+   "laughed",
+   "played",
+   "danced",
+   "started",
+   "shared"
+  ],
+  "text": "It was a hot summer. A small ant worked all day. She carried seeds to her home. A grasshopper watched her and laughed. \"Why do you work so hard?\" he asked. \"Come and sing with me!\" The ant smiled and walked on. The grasshopper played music and danced in the sun. Then winter started, and cold winds blew. The grasshopper looked for food, but he found nothing. Hungry, he knocked on the ant's door. She shared her seeds with him. He thanked her and never forgot that winter. Lesson: work today, so you're ready for tomorrow."
+ },
+ {
+  "id": "l1-the-box-with-no-name",
+  "title": "The box with no name",
+  "level": 1,
+  "kind": "suspense",
+  "target": "a, an and the",
+  "tip": "Use a or an the first time: a box, a note. Say an before a vowel sound: an old man, an ear, an alarm clock. After that, say the: the box.",
+  "practice": [
+   "a box",
+   "the box",
+   "a sound",
+   "an old man",
+   "an ear",
+   "an alarm clock",
+   "a note"
+  ],
+  "text": "Late one night, Kamal finds a box outside his door. It has no name and no address. He picks up the box. It's heavy. Then he hears a sound inside it. Tick, tick, tick.\n\nKamal puts the box down and steps back. He knocks on his neighbour's door. Ali, an old man, comes out with a torch. He puts an ear to the box. \"It's a clock,\" he whispers.\n\nSlowly, they open the box together. Inside, there's an alarm clock and a note. It's from Kamal's mother. \"You're late for work every day. Now you have no excuse.\""
+ },
+ {
   "id": "l1-the-cat-and-the-fish",
   "title": "The cat and the fish",
   "level": 1,
@@ -575,6 +1608,23 @@ export const TEXTS = [
   "text": "Karim sells fish at a busy market in Dhaka. Every morning, a thin cat visits his stall. She sits very still and stares at the fish. She never steals, and she never makes a sound. Karim tries hard to ignore her. He cuts the fish and talks to his customers. But the cat watches him with big, sad eyes. After an hour, Karim gives up. He throws her a small fish. She eats it slowly and walks away. Karim feels like a good man. The next morning, she comes back. This time, she brings four friends."
  },
  {
+  "id": "l1-the-crow-and-the-pitcher",
+  "title": "The crow and the pitcher",
+  "level": 1,
+  "kind": "folktale",
+  "target": "a, an and the",
+  "tip": "Use an before a vowel sound: an old pitcher, an idea. Use a before other sounds: a small stone. Use the when we know which one: the water.",
+  "practice": [
+   "a thirsty crow",
+   "an old pitcher",
+   "the bottom",
+   "an idea",
+   "a small stone",
+   "the water"
+  ],
+  "text": "On a hot afternoon, a thirsty crow looked for water. She saw an old pitcher in a garden. There was water inside, but only at the bottom. Her beak was too short. She pushed the pitcher, but it was too heavy. Then the crow had an idea. She picked up a small stone and dropped it in. She dropped another stone, and then another. Slowly, the water came up. At last, the crow drank and flew away happily. Lesson: little by little, a clever idea can solve a big problem."
+ },
+ {
   "id": "l1-the-electricity-bill",
   "title": "The electricity bill",
   "level": 1,
@@ -589,6 +1639,49 @@ export const TEXTS = [
    "this evening"
   ],
   "text": "Last night, Hasan opened his electricity bill. It was ten times bigger than usual. Last month, he paid very little. He lives alone, with one fan and two lights. He didn't sleep well.\n\nThis morning, he checks his meter and writes down the number. This afternoon, he takes the bill to the electricity office. He waits in a long line. A clerk looks at the bill and laughs.\n\n\"Sorry, this is your neighbour's bill. He has three air conditioners.\"\n\nThis evening, Hasan pays the right bill. It's small again."
+ },
+ {
+  "id": "l1-the-first-flight-with-an-engine",
+  "title": "The first flight with an engine",
+  "level": 1,
+  "kind": "history",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "Say the ending you hear: fixed and watched end in t, owned and stayed in d. After t or d, add a small extra beat: tested, added, lifted, started.",
+  "practice": [
+   "owned",
+   "fixed",
+   "dreamed",
+   "watched",
+   "studied",
+   "tested",
+   "crashed",
+   "stopped",
+   "added",
+   "started",
+   "lifted",
+   "stayed",
+   "changed"
+  ],
+  "text": "Orville and Wilbur Wright were brothers in America. They owned a small bicycle shop. They fixed bikes, but they dreamed of flying. They watched birds and studied their wings. First, they built gliders and tested them for years. Some crashed, but the brothers never stopped. Then they built a new plane and added an engine. One cold, windy morning, they tried it near a beach. Orville lay on the wing, and the engine started. Wilbur ran beside him. The plane lifted off the ground! It stayed in the air for about twelve seconds. That short flight changed the world."
+ },
+ {
+  "id": "l1-the-first-steps-on-the-moon",
+  "title": "The first steps on the moon",
+  "level": 1,
+  "kind": "history",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs don't use -ed. Learn them in pairs: fly, flew; take, took; go, went; come, came; see, saw; bring, brought.",
+  "practice": [
+   "flew",
+   "took",
+   "went",
+   "came",
+   "put",
+   "said",
+   "saw",
+   "brought"
+  ],
+  "text": "In nineteen sixty nine, three men flew to the moon. They were Neil Armstrong, Buzz Aldrin and Michael Collins. The trip took a few days. Collins stayed in the spaceship above the moon. Armstrong and Aldrin went down in a small lander. Armstrong came out first. Slowly, he put his foot on the grey dust. Then he said some famous words. \"That's one small step for man, one giant leap for mankind.\" Millions of people saw it on TV. The men brought moon rocks back to Earth. The moon has no wind. So their footprints are probably still there."
  },
  {
   "id": "l1-the-fishing-pond",
@@ -614,6 +1707,27 @@ export const TEXTS = [
   "text": "On Friday, Rafi visits his grandfather in the village. After lunch, they sit by the green pond. The water is still. Tall trees give them deep shade. Grandfather fills two cups with tea. Rafi sits on an old wooden seat.\n\nThey drop their lines in the water and wait. A leaf falls on the water. Rafi feels sleepy. Then the line moves! Rafi pulls, and a small silver fish comes out.\n\nHe looks at it for a moment. Then he gently puts it back. \"It's still little,\" he says. Grandfather smiles. \"That's my rule too.\""
  },
  {
+  "id": "l1-the-fox-and-the-grapes",
+  "title": "The fox and the grapes",
+  "level": 1,
+  "kind": "folktale",
+  "target": "f",
+  "tip": "For f, rest your top teeth on your bottom lip and blow softly: fox, field, fence, feet. Don't turn it into a p with a puff of air.",
+  "practice": [
+   "fox",
+   "field",
+   "found",
+   "fence",
+   "fell",
+   "feet",
+   "face",
+   "felt",
+   "five",
+   "off"
+  ],
+  "text": "One afternoon, a hungry fox walked across a field. He found a vine full of fat, purple grapes. They hung high above a fence. The fox jumped, but he missed and fell. He jumped again and fell again. His feet hurt, and his face felt hot. After five tries, he gave up. \"Fine,\" he said. \"Those grapes are sour anyway. I don't even want them.\" Then he walked off with his nose in the air. Lesson: when you fail, be honest. Don't blame the grapes."
+ },
+ {
   "id": "l1-the-goat-at-the-market",
   "title": "The goat at the market",
   "level": 1,
@@ -631,7 +1745,104 @@ export const TEXTS = [
    "found",
    "said"
   ],
-  "text": "On Friday, Jamal went to the market for vegetables. He bought potatoes, onions and fresh spinach. Then he stopped for a cup of tea. He put his bag down on the ground.\n\nA brown goat came over and ate all the spinach. Jamal shouted, but the goat ran away. Jamal ran after it through the market. The goat ran down his street and through his own gate.\n\nHis wife stood at the door. \"You found him!\" she said. \"I bought him this morning. Be careful, he loves spinach.\""
+  "text": "On Friday, Jamal went to the market for vegetables. He bought potatoes, onions and fresh spinach. Then he stopped for a cup of tea. He put his bag down on the ground.\n\nA brown goat came over and ate all the spinach. Jamal shouted, but the goat ran away. Jamal ran after it through the market. The goat ran down his street and through his own gate.\n\nHis wife stood at the door. \"You found him!\" she said. \"I bought him this morning. Be careful. He loves spinach.\""
+ },
+ {
+  "id": "l1-the-last-penalty",
+  "title": "The last penalty",
+  "level": 1,
+  "kind": "commentary",
+  "target": "he / she + verb with -s",
+  "tip": "Add -s when one person or thing does the action: Rana walks, he looks, the keeper dives. Say the -s clearly at the end.",
+  "practice": [
+   "points",
+   "walks",
+   "picks",
+   "looks",
+   "takes",
+   "waits",
+   "blows",
+   "runs",
+   "kicks",
+   "dives",
+   "goes"
+  ],
+  "text": "It's the last minute of the cup final. Red Stars and Blue City are level. The referee points to the spot. It's a penalty! Rana walks up and picks up the ball. Last year, he missed a penalty in this final. He looks at the goal and takes a deep breath. The whole crowd waits. The referee blows the whistle. Rana runs in and kicks it low and hard. The keeper dives left. The ball goes right. It's in! Rana falls on the grass and cries. And there's the final whistle. Red Stars win the cup!"
+ },
+ {
+  "id": "l1-the-lift-that-stops-everywhere",
+  "title": "The lift that stops everywhere",
+  "level": 1,
+  "kind": "funny",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Many words with s sound like z: busy, doors, reason, his, buttons. Keep your voice on and buzz like a bee. Lazy has the same buzz.",
+  "practice": [
+   "busy",
+   "doors",
+   "closed",
+   "reason",
+   "lazy",
+   "his",
+   "buttons",
+   "was",
+   "is"
+  ],
+  "text": "Hasan was very busy. He was late for a meeting on the tenth floor. He ran into the lift and pressed ten. The doors closed. Then the lift stopped on floor two. The doors opened, but nobody was there.\n\nIt stopped on floor three. Nobody. Floor four, floor five, floor six. It stopped at every single floor.\n\n\"What's the reason for this?\" Hasan said. \"This lift is so lazy!\" He tapped his foot and sighed.\n\nAt floor nine, he finally looked down. His heavy bag was resting on all the buttons."
+ },
+ {
+  "id": "l1-the-lion-and-the-mouse",
+  "title": "The lion and the mouse",
+  "level": 1,
+  "kind": "folktale",
+  "target": "he and she",
+  "tip": "The lion is a he: he, him, his. The mouse is a she: she, her. Keep them apart, even when you read fast.",
+  "practice": [
+   "he",
+   "she",
+   "his",
+   "her",
+   "him"
+  ],
+  "text": "A big lion slept under a tree. A tiny mouse ran across his nose. He woke up and caught her in his paw. \"Please let me go,\" she said. \"Maybe I can help you one day.\" The lion laughed. How could a little mouse help a lion? But he opened his paw, and she ran away. A week later, hunters caught the lion in a net. He roared and roared. The mouse heard him and came quickly. She bit the ropes, one by one. Soon, he was free. Lesson: a small friend can be a great friend."
+ },
+ {
+  "id": "l1-news-mango-festival",
+  "title": "The mango festival",
+  "level": 1,
+  "kind": "news",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, rest your top teeth on your lower lip and blow: festival, fresh, fruit. The ph in photo is an f sound too, never a p.",
+  "practice": [
+   "Friday",
+   "festival",
+   "first",
+   "farmers",
+   "fresh",
+   "fruit",
+   "families",
+   "free",
+   "funny",
+   "photo",
+   "half"
+  ],
+  "text": "On Friday, a town in the north held a mango festival. It was the first festival there in five years. Farmers brought fresh fruit from their fields. Families came from far away to taste it. Every child got a free mango and a funny paper hat. There was a prize for the biggest mango. A farmer named Faruk brought one as big as a football. Everyone wanted a photo with it. But his goat followed him to the festival. Before the judges came, the goat ate half the mango. Faruk still won a prize: the biggest half mango ever."
+ },
+ {
+  "id": "l1-the-new-student",
+  "title": "The new student",
+  "level": 1,
+  "kind": "interview",
+  "target": "he and she (not mixing them up)",
+  "tip": "Use he for a man or a boy and she for a woman or a girl. Check each one: my father, he; my mother, she.",
+  "practice": [
+   "he works",
+   "she teaches",
+   "he's",
+   "she makes",
+   "she likes",
+   "her"
+  ],
+  "text": "Welcome to our class. What's your name? My name is Sara. Where are you from? I'm from Sylhet. We moved to Dhaka last week. Tell me about your family. My father is a doctor. He works at a big hospital. My mother is a teacher. She teaches maths. My brother is six. He's very noisy! My grandmother lives with us. She makes the best tea in the world. And what do you like doing? I love drawing. That's nice. Do you see the girl by the window? That's Nadia. She likes drawing too. You can sit next to her."
  },
  {
   "id": "l1-the-red-bicycle",
@@ -650,6 +1861,43 @@ export const TEXTS = [
   "text": "Sara is ten, and she can't ride a bicycle. Her friends ride every evening, so she feels left out. One day, her uncle gives her an old red bicycle.\n\nSara tries, but she falls on the first day. Then she falls again, because she looks down at her feet. After that, her uncle holds the seat and runs beside her. \"Look ahead, not down,\" he says.\n\nOn the fifth day, he lets go, but Sara doesn't know. She rides to the end of the lane. Then she looks back. Her uncle is far behind, clapping. She did it alone."
  },
  {
+  "id": "l1-the-savings-account",
+  "title": "The savings account",
+  "level": 1,
+  "kind": "dialogue",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Would you mind takes the -ing form: would you mind opening it? Say not at all to agree. I'd like is the polite way to say I want.",
+  "practice": [
+   "I'd like",
+   "could you",
+   "could I",
+   "would you like",
+   "would you mind"
+  ],
+  "text": "Good morning. How can I help?\nHello. I'd like to open a savings account, please.\nOf course. Who is the account for?\nIt's for my daughter. She's eight.\nCould you fill in this form, please?\nSure. Could I borrow a pen?\nHere you are. Would you like to put some money in today?\nYes, please. Her money is in this bag.\nWould you mind opening it?\nNot at all. Here it is.\nOh! These are all coins!\nShe saved them for three years.\nI see. Could you take a seat, please? I'd like a cup of tea first."
+ },
+ {
+  "id": "l1-the-shadow-at-the-window",
+  "title": "The shadow at the window",
+  "level": 1,
+  "kind": "suspense",
+  "target": "short and long vowels (ship / sheep, live / leave, full / fool)",
+  "tip": "Make the long ee long and tight: sleep, sees, sheet, cream. Make the short i quick and relaxed: still, big, sits, little. Keep the two sounds apart.",
+  "practice": [
+   "sleep",
+   "still",
+   "sees",
+   "big",
+   "feels",
+   "sheet",
+   "little",
+   "sits",
+   "cream",
+   "creeps"
+  ],
+  "text": "Lina can't sleep. It's hot, and the house is still. Then she sees a shadow at the window. It's big, and it moves slowly.\n\nLina feels cold. She pulls the sheet over her head and counts to three. She looks again. The shadow is still there. Now she hears a strange little sound.\n\nShe gets up and creeps to the window. Her heart beats fast. She pulls back the curtain.\n\nHer little brother sits on the balcony. He has a big bowl of ice cream. \"Please don't tell Mum,\" he says. \"Here, have a spoon.\""
+ },
+ {
   "id": "l1-the-small-library",
   "title": "The small library",
   "level": 1,
@@ -666,6 +1914,27 @@ export const TEXTS = [
    "the shy boy"
   ],
   "text": "Ali was an old teacher with a hundred books. He kept them in a small room. One morning, he put a sign on the door. It said, \"Free books for children.\" At first, nobody came. Then a shy boy looked inside. He took a book about the sea. The next day, the boy came back with three friends. Soon the room was full every afternoon. Ali bought a fan and an extra shelf. Ten years later, an engineer knocked on the door. He carried a big box of new books. \"I was the shy boy,\" he said."
+ },
+ {
+  "id": "l1-the-smart-speaker",
+  "title": "The smart speaker",
+  "level": 1,
+  "kind": "funny",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Start with a clean s and no vowel before it. Say speaker, not \"ispeaker\". Do the same with smart, slowly, small and starts.",
+  "practice": [
+   "smart",
+   "speaker",
+   "speaks",
+   "slowly",
+   "sweet",
+   "stays",
+   "small",
+   "still",
+   "stares",
+   "starts"
+  ],
+  "text": "Arif buys a smart speaker for the family. He speaks to it slowly and clearly. \"Play a sweet song, please.\" The speaker stays silent. He tries again, louder this time. \"Sorry, I don't understand,\" it says.\n\nHis small sister tries. Nothing. His mother tries. Still nothing. Arif stares at the little black box.\n\nThen Grandpa walks in from the balcony. \"Hey, box! Old songs!\" he shouts. At once, the speaker starts to play his favourite song.\n\nNow the speaker is like the rest of the family. It only listens to Grandpa."
  },
  {
   "id": "l1-the-talking-parrot",
@@ -687,6 +1956,26 @@ export const TEXTS = [
   "text": "Tania's father brings home a green parrot. He wants to teach it to talk. Every day, he says, \"Thank you, thank you.\" The parrot just looks at him. Three months pass, and it says nothing. Every Friday, Uncle Jamal and Aunt Sara visit. They talk loudly, and they stay all evening. Each time the bell rings, Tania's mother sighs. \"Oh no, not them again,\" she whispers. One Friday, the bell rings as usual. Everyone walks to the door with a smile. Then the parrot speaks, loud and clear. \"Oh no, not them again!\""
  },
  {
+  "id": "l1-the-wallet-and-the-girl",
+  "title": "The wallet and the girl",
+  "level": 1,
+  "kind": "story",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs change in the past instead of adding -ed: lose, lost; find, found; give, gave; take, took; tell, told. Never say losed or gived.",
+  "practice": [
+   "lost",
+   "went",
+   "found",
+   "came",
+   "held",
+   "took",
+   "gave",
+   "shook",
+   "told"
+  ],
+  "text": "Karim lost his wallet on the way home. His whole salary was inside. He went back but found nothing. The next morning, a small girl came to his door. She held out his wallet. \"I found it near a tea stall. Your address was inside.\" Karim took it and counted the money. It was all there. He gave her a hundred taka, but she shook her head. \"My father told me not to take money for this.\" \"Who is your father?\" Karim asked. \"He drives a rickshaw. Yesterday you argued with him over five taka.\""
+ },
+ {
   "id": "l1-the-wrong-umbrella",
   "title": "The wrong umbrella",
   "level": 1,
@@ -701,6 +1990,96 @@ export const TEXTS = [
    "him"
   ],
   "text": "It was raining hard. Sumon left the shop in a hurry. He took an umbrella from the stand by the door. The shop owner called after him, but he didn't hear her.\n\nOutside, he opened it. It was tiny and pink, with yellow ducks on it. People on the street smiled at him. A little girl pointed at him and laughed.\n\nAt home, his daughter Mitu opened the door. She looked at the umbrella, and she screamed with joy.\n\n\"Dad, you found it! I lost my umbrella in that shop last week!\""
+ },
+ {
+  "id": "l1-wahids-vegetable-van",
+  "title": "Wahid's vegetable van",
+  "level": 1,
+  "kind": "twister",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, rest your top teeth on your bottom lip and buzz; don't close both lips. For w, round your lips into a small circle, with no teeth: very, wow.",
+  "practice": [
+   "Wahid",
+   "vegetables",
+   "van",
+   "Wednesday",
+   "visits",
+   "village",
+   "very",
+   "voice",
+   "wave",
+   "windows",
+   "windy",
+   "weak",
+   "video",
+   "waves",
+   "women",
+   "walk",
+   "whispers",
+   "wow",
+   "works"
+  ],
+  "text": "Wahid sells vegetables from a van. Every Wednesday, he visits a village by the river. \"Very fresh vegetables!\" he calls. His voice is strong, and people wave from their windows. One windy Wednesday, his voice is very weak. He has a bad cold. Nobody hears him. His daughter has a clever idea. She finds an old video on his phone. In the video, Wahid waves and smiles. \"Very fresh vegetables, very cheap!\" he shouts. She plays it very loud. Soon, women and children walk over. Wahid whispers, \"Wow.\" His voice is weak, but his video works."
+ },
+ {
+  "id": "l1-welcoming-tania-to-the-team",
+  "title": "Welcoming Tania to the team",
+  "level": 1,
+  "kind": "speech",
+  "target": "he / she + verb with -s",
+  "tip": "Don't drop the -s after he or she: she joins, she knows, she speaks, he shows. It sounds like s or z.",
+  "practice": [
+   "joins",
+   "comes",
+   "lives",
+   "builds",
+   "knows",
+   "speaks",
+   "sits",
+   "shows",
+   "says",
+   "makes"
+  ],
+  "text": "Good morning, everyone. Please say hello to Tania. She joins our team today. She comes from Sylhet, but she lives in Dhaka now. Tania builds mobile apps, and she knows a lot about design. She speaks three languages. This week, she sits next to Rafi. He shows her our code and our tools. Please help her and invite her to lunch. One more thing. Tania says she makes the best tea in town. Today, we'll find out if that's true. Welcome to the team, Tania. The kettle is in the kitchen!"
+ },
+ {
+  "id": "l1-what-a-database-does",
+  "title": "What a database does",
+  "level": 1,
+  "kind": "explainer",
+  "target": "a, an and the",
+  "tip": "Say an before a vowel sound: an app, an email. Say a for something new and the when we know which one: a table, the table.",
+  "practice": [
+   "an app",
+   "a database",
+   "an online shop",
+   "a table",
+   "an email",
+   "a new row",
+   "the app"
+  ],
+  "text": "Every app needs to remember things. So where does an app keep them? It keeps them in a database. Many databases store data in tables, with rows and columns. Think of an online shop. The shop has a table for its customers. Each row is one customer. It has a name, an email and a phone number. There's also a table for orders. Now imagine you buy a shirt. The app adds a new row to that table. Later, the app searches the database and finds your order. That's how the shop remembers what you bought."
+ },
+ {
+  "id": "l1-why-we-need-sleep",
+  "title": "Why we need sleep",
+  "level": 1,
+  "kind": "explainer",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Start each word with a clean s and no vowel before it: school, not ischool. Try sleep, study, speak, stop, strong.",
+  "practice": [
+   "sleep",
+   "stores",
+   "school",
+   "slow",
+   "study",
+   "speak",
+   "small",
+   "stop",
+   "stay",
+   "strong"
+  ],
+  "text": "Why do we sleep? Sleep isn't just rest. While you sleep, your brain and body do important work. Your brain sorts what you saw and heard that day. It stores the new things you learned at school or at work. Your body repairs your muscles. Sleep also helps children grow. Most adults need seven to nine hours of sleep each night. Without enough sleep, you feel slow and tired. It's hard to study, think or speak clearly. Small problems make you angry. So stop scrolling on your phone late at night. Sleep well, and you stay sharp and strong."
  },
  {
   "id": "l2-jamals-rickshaw-1",
@@ -720,7 +2099,7 @@ export const TEXTS = [
    "handed",
    "answered"
   ],
-  "text": "Jamal pulled a rented rickshaw in Dhaka. He dreamed of owning one, but his daughter Mitu needed school fees first. One morning, a student jumped in and shouted, \"Please hurry! My exam starts in ten minutes!\" Jamal pedalled hard through narrow lanes. They reached the college just in time. Then the boy checked his pockets and turned pale. He had left his wallet at home. \"Just go,\" Jamal said. \"You can pay me later.\" The boy rushed inside. That evening, he came back and handed Jamal double the fare. \"I answered every question!\" he said.",
+  "text": "Jamal pulled a rented rickshaw through Dhaka's busy streets. He dreamed of owning one, but his daughter Mitu needed money for school fees. One morning, a student jumped in and shouted, \"Please hurry! My exam starts in ten minutes!\" Jamal pedalled hard through narrow lanes and reached the college just in time. Then the boy checked his pockets and turned pale. He had left his wallet at home. \"Go now and pay me later,\" Jamal said. The boy rushed inside. That evening, he came back and handed Jamal double the fare. \"Thanks to you, I answered every question,\" he said.",
   "series": "Jamal's rickshaw",
   "part": 1
  },
@@ -778,7 +2157,7 @@ export const TEXTS = [
    "then",
    "after that"
   ],
-  "text": "It was a hard week for Jamal. On Monday, a wheel broke, so he lost a whole day. On Tuesday, he had a bad cold, but he still worked because he needed the money. Then the owner raised the daily rent. After that, he had nothing to put in his tin box. On Friday night, he counted his savings. There wasn't enough for Mitu's fees. She sat down next to him. \"I can study with old books,\" she said. Jamal smiled, because he knew she was saying it for him. Tomorrow, he decided, he would start an hour earlier.",
+  "text": "It was a very hard week for Jamal. On Monday, a wheel broke, so he lost a whole day. On Tuesday, he had a bad cold, but he still worked because he needed the money. Then the owner raised the daily rent. After that, he had nothing to put in his tin box. On Friday night, he counted his savings. There wasn't enough for Mitu's fees. She sat down next to him. \"I can study with old books,\" she said. Jamal smiled, because he knew she was saying it for him. Tomorrow, he decided, he would start an hour earlier.",
   "series": "Jamal's rickshaw",
   "part": 4
  },
@@ -801,6 +2180,103 @@ export const TEXTS = [
   "part": 5
  },
  {
+  "id": "l2-the-detective-of-old-dhaka-1",
+  "title": "The detective of Old Dhaka, part one",
+  "level": 2,
+  "kind": "series",
+  "target": "questions: helper verb first",
+  "tip": "Put the helper verb before the person: Did you lock it? Does anyone have a key? After does or did, the main verb has no ending: have, not has.",
+  "practice": [
+   "can you help",
+   "when did you",
+   "did you lock",
+   "does anyone",
+   "isn't your birthday"
+  ],
+  "text": "Uncle Babul taught science for thirty years, and now he solves small mysteries in Old Dhaka. One morning, a boy named Sami ran to his door. \"Uncle, my bicycle is gone! Can you help me?\" \"When did you last see it?\" \"Last night, inside our gate.\" \"Did you lock it?\" \"No, but the gate was locked.\" \"Does anyone else have a key?\" \"Only my father.\" Uncle Babul thought for a moment. \"Isn't your birthday tomorrow?\" Sami nodded. From Sami's gate, thin tyre tracks led to the repair shop. Inside, Sami's father was secretly painting the bicycle bright red.",
+  "series": "The detective of Old Dhaka",
+  "part": 1
+ },
+ {
+  "id": "l2-the-detective-of-old-dhaka-2",
+  "title": "The detective of Old Dhaka, part two",
+  "level": 2,
+  "kind": "series",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Because gives a reason, so gives a result, and but shows a change. Then and after that move the story on. Say them smoothly and keep going.",
+  "practice": [
+   "because",
+   "so",
+   "but",
+   "then",
+   "after that"
+  ],
+  "text": "For a week, a strange light blinked every night on a dark roof. The neighbours were scared, because they thought it was a ghost. So a girl named Rina asked Uncle Babul for help. That night, he watched from his balcony. At midnight, the light came back, but Uncle Babul just laughed. \"It isn't a ghost. It's Morse code, and two boys on different roofs are chatting.\" Then he took his own torch and flashed a message back. After that, both lights went dark. \"What did you say?\" Rina asked. \"Your old teacher is watching. Go to sleep.\"",
+  "series": "The detective of Old Dhaka",
+  "part": 2
+ },
+ {
+  "id": "l2-the-detective-of-old-dhaka-3",
+  "title": "The detective of Old Dhaka, part three",
+  "level": 2,
+  "kind": "series",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These past forms are irregular, so don't add -ed: run, ran; steal, stole; grow, grew; bring, brought; hang, hung; win, won.",
+  "practice": [
+   "ran",
+   "stole",
+   "grew",
+   "found",
+   "saw",
+   "went",
+   "brought",
+   "hung",
+   "won"
+  ],
+  "text": "One Friday, Aunt Mina ran to Uncle Babul in tears. \"Someone stole my mango tree!\" The young tree grew in a big pot on her roof. On the stairs, Uncle Babul found soil and small footprints. \"Three or four children carried it,\" he said. Then he saw a paper on the wall downstairs. It said, \"Tree Day at the primary school. Bring a plant!\" Uncle Babul smiled, because Aunt Mina's grandson went to that school. Later, the boy and his friends brought the pot home. A gold ribbon hung from the tree. \"Grandma, it won first prize!\"",
+  "series": "The detective of Old Dhaka",
+  "part": 3
+ },
+ {
+  "id": "l2-the-detective-of-old-dhaka-4",
+  "title": "The detective of Old Dhaka, part four",
+  "level": 2,
+  "kind": "series",
+  "target": "he and she (not mixing them up)",
+  "tip": "Lina and her grandmother are she and her. Uncle Babul and the boy are he, his and him. Bangla uses one word for all of them, so check each one.",
+  "practice": [
+   "she",
+   "he",
+   "her",
+   "his",
+   "him"
+  ],
+  "text": "Every Friday, Lina's grandmother found a secret letter under her door. It had no name, just kind words: \"I love your songs.\" She was happy but a little worried, so Lina asked Uncle Babul for help. The letters were in pencil, on notebook paper. \"Does she sing by her window?\" he asked. \"Yes, she sings every morning.\" On Friday, he waited behind the gate. A little boy from next door crept up with a letter in his hand. He was too shy to knock. Then the door opened, and Grandmother smiled at him. \"Come in,\" she said. \"Let's sing together.\"",
+  "series": "The detective of Old Dhaka",
+  "part": 4
+ },
+ {
+  "id": "l2-the-detective-of-old-dhaka-5",
+  "title": "The detective of Old Dhaka, part five",
+  "level": 2,
+  "kind": "series",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "The -ed ending has three sounds: t in walked, jumped and laughed; d in spelled and closed; id in waited, started and shouted.",
+  "practice": [
+   "waited",
+   "started",
+   "spelled",
+   "walked",
+   "jumped",
+   "shouted",
+   "laughed",
+   "closed"
+  ],
+  "text": "Uncle Babul found a pencil note under his door: \"Your hardest case. Find the missing teacher.\" A red bicycle waited by the tea stall with a second note. Then a mirror started flashing on a roof, and the flashes spelled school. At the school gate, a mango tree stood with an arrow pointing inside. He walked into his old classroom. \"I can see your shoes under the curtains,\" he said. The children jumped out and shouted, \"Surprise!\" The board said, \"We need a Saturday teacher.\" Uncle Babul laughed. \"So I'm the missing teacher! Case closed. Class starts at ten.\"",
+  "series": "The detective of Old Dhaka",
+  "part": 5
+ },
+ {
   "id": "l2-a-crazy-friday",
   "title": "A crazy Friday",
   "level": 2,
@@ -819,6 +2295,23 @@ export const TEXTS = [
    "wanted"
   ],
   "text": "Last Friday was a crazy day for Nadia, a web developer. First, her laptop wouldn't turn on. She tried everything, and finally it started. Then a client called in a panic, because their website was down. Nadia checked the server and found the problem in a few minutes. It was a small mistake in the settings. She fixed it, and the site worked again. After that, she walked to the market and bought fish for dinner. In the evening, her phone rang again. She expected more trouble, but the client wanted to thank her and order a second website."
+ },
+ {
+  "id": "l2-a-few-words-for-arif-and-mitu",
+  "title": "A few words for Arif and Mitu",
+  "level": 2,
+  "kind": "speech",
+  "target": "he and she (not mixing them up)",
+  "tip": "Arif is he, him and his. Mitu is she and her. Check each one as you say it, especially in he makes her laugh.",
+  "practice": [
+   "he wakes up",
+   "she wakes up",
+   "his keys",
+   "she stays calm",
+   "he makes her laugh",
+   "she knows"
+  ],
+  "text": "Good evening, everyone. I'm Sumon, Arif's friend from university. Arif and Mitu are very different people. He wakes up late, and she wakes up early. He loses his keys every day, and she always knows where they are. She plans everything, and he plans nothing. When he gets nervous, she stays calm. When she has a bad day, he makes her laugh. Last month, I asked Arif, \"Why do you two work so well?\" He smiled and said, \"Ask Mitu. She knows.\" Please join me in wishing them a long and happy life together."
  },
  {
   "id": "l2-a-winter-morning",
@@ -843,6 +2336,49 @@ export const TEXTS = [
   "text": "One January morning, the fog in the village was thick and soft. Mitu stepped outside, but she couldn't see the fields. Only a few trees stood in the fog like grey shadows. The air felt cold on her face, so she pulled her shawl tighter. Near the kitchen, her father was sitting by a small fire. He put a cup of hot tea into her cold fingers. Steam rose from the cup into the cold air. Far away, a farmer called to his cows. Slowly, the sun broke through the fog, and gold light fell on the mustard fields."
  },
  {
+  "id": "l2-a-job-abroad",
+  "title": "A job abroad",
+  "level": 2,
+  "kind": "dialogue",
+  "target": "th (think, three, this, they)",
+  "tip": "For th, put your tongue lightly between your teeth. Just blow air for three, thought, thank and thirty. Add your voice for this, there, then and father.",
+  "practice": [
+   "three",
+   "thought",
+   "this",
+   "there",
+   "thank",
+   "then",
+   "thing",
+   "that's",
+   "thirty",
+   "father",
+   "brother"
+  ],
+  "text": "Ma, I got the job in Canada!\nCanada? That's so far away. When do you leave?\nIn three months.\nThree months! I thought you were happy here.\nI am happy, Ma, but this is a big chance.\nWho will cook for you there? You can't even boil an egg.\nI'll learn. And I'll call you every day.\nYour father and your brother will miss you too.\nI know. Thank you for everything, Ma.\nThen there's only one thing to do.\nWhat's that?\nFrom tomorrow, I'm teaching you to cook. That's thirty dishes in three months."
+ },
+ {
+  "id": "l2-news-new-village-bus",
+  "title": "A new bus for the villages",
+  "level": 2,
+  "kind": "news",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, touch your top teeth to your lower lip: very, villages, visits. For w, round your lips and keep your teeth away: west, women, wait.",
+  "practice": [
+   "villages",
+   "west",
+   "walked",
+   "visits",
+   "every",
+   "vegetables",
+   "women",
+   "wait",
+   "very",
+   "waiting"
+  ],
+  "text": "A new bus route now connects three villages west of Sylhet with the city. Before this week, workers and students walked for an hour to the main road. Now a small green bus visits every village twice a day. Women who sell vegetables in the city say it saves them hours. They used to wait for vans that were always full. On the very first morning, the bus arrived five minutes early. But nobody was waiting, because nobody believed it would really come. Now the villagers wait at the stop with a flask of tea for the driver."
+ },
+ {
   "id": "l2-a-page-a-day",
   "title": "A page a day",
   "level": 2,
@@ -863,6 +2399,23 @@ export const TEXTS = [
   "text": "Many of us say we're too busy to read. But reading one page a day is easy. It takes two or three minutes, maybe less. Choose a book you really enjoy, and keep it next to your bed. Every night, read just one page before you close your eyes. Some days you'll read ten pages, because the story pulls you in. On busy days, one page is enough. The reason this works is simple: you never lose the habit. Slowly, those small pages turn into whole books. And those books give you new words and new ideas."
  },
  {
+  "id": "l2-email-project-update",
+  "title": "A project update",
+  "level": 2,
+  "kind": "email",
+  "target": "present perfect with for and since",
+  "tip": "Use for with a length of time, for three weeks, and since with a starting point, since Monday. Say the short 've in I've clearly.",
+  "practice": [
+   "since Monday",
+   "I've finished",
+   "I've tested",
+   "for three weeks",
+   "haven't connected",
+   "since last Thursday"
+  ],
+  "text": "Hi Tom, I hope you're well, and I have good news about your shop. Since Monday, I've finished the product pages and the shopping cart. I've tested the checkout on three phones, and it works well. We've worked on the project for three weeks now, and we're right on schedule. I haven't connected the payment system yet, because I still need your account details. I've asked for them twice since last Thursday, so please check your inbox. Once it's connected, please try to buy something from your own shop. You should be its very first customer! Thanks, Mahadi."
+ },
+ {
   "id": "l2-planning-a-trip",
   "title": "A weekend at Cox's Bazar",
   "level": 2,
@@ -877,7 +2430,24 @@ export const TEXTS = [
    "can you",
    "have you"
   ],
-  "text": "\"Rafi, are you free this weekend? Let's go to Cox's Bazar.\"\n\"Good idea! How are we going to get there?\"\n\"We can take the night bus from Dhaka. Do you like long bus rides?\"\n\"Not really, but the bus is cheaper than a flight. Where are we going to stay?\"\n\"My uncle knows a small hotel near the beach. Should I call him tonight?\"\n\"Yes, please. Can you bring your camera too?\"\n\"Of course. But wait, have you asked your mother yet?\"\n\"Oh no. That's the hardest part of the whole plan!\""
+  "text": "\"Rafi, are you free this weekend for a trip to Cox's Bazar?\"\n\"Good idea, but how are we going to get there?\"\n\"We can take the night bus from Dhaka. Do you like long bus rides?\"\n\"Not really, but the bus is cheaper than a flight. Where are we going to stay?\"\n\"My uncle knows a small hotel near the beach. Should I call him tonight?\"\n\"Yes, please, and can you bring your camera too?\"\n\"Of course, but wait, have you asked your mother yet?\"\n\"Oh no, that's the hardest part of the whole plan!\""
+ },
+ {
+  "id": "l2-ask-more-questions",
+  "title": "Ask more questions",
+  "level": 2,
+  "kind": "thought",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Say because, so and but together with the words that follow: because we don't want, so you understand. A short pause before them is fine.",
+  "practice": [
+   "because",
+   "but",
+   "When",
+   "so",
+   "Then",
+   "After that"
+  ],
+  "text": "Many of us stay quiet in meetings because we don't want to look slow. But silence doesn't make you smarter. Questions do. When you ask, someone explains the idea again, so you understand it properly. Then you remember it, because you were part of the conversation. After that, you can explain it to someone else. Good questions also help the whole room, because other people are often confused too. So next time, try a simple one: \"Could you give me an example?\" It takes five seconds, but it can teach you more than an hour of nodding."
  },
  {
   "id": "l2-asking-for-feedback",
@@ -898,7 +2468,7 @@ export const TEXTS = [
    "fast",
    "Friday"
   ],
-  "text": "Hi, thanks for your time today. The new website is finished, and I'd love your feedback before we go live. Please open it on your phone first, because most of your customers will use a phone. How does the home page feel to you? Is anything hard to find? Try the contact form and send a test message. If something looks wrong, tell me, and I'll fix it fast. Even small things are helpful. You can send your feedback by Friday, or we can go through it together on a call."
+  "text": "Hi, thanks for making time to speak with me today. The new website is finished, and I'd love your feedback before we go live. Please open it on your phone first, because most of your customers will use a phone. How does the home page feel to you? Is anything hard to find? Try the contact form and send a test message. If something looks wrong, tell me, and I'll fix it fast. Even small things are helpful. You can send your feedback by Friday, or we can go through it together on a call."
  },
  {
   "id": "l2-at-the-doctor",
@@ -906,7 +2476,7 @@ export const TEXTS = [
   "level": 2,
   "kind": "dialogue",
   "target": "questions: helper verb first (Where are you going? What do you want?)",
-  "tip": "In a question, the helper verb comes before the person: Does it hurt? Do you work? Are you drinking? Have you taken?",
+  "tip": "In a question, put the helper verb before the subject: Does it hurt? Do you work? Are you drinking? Have you taken any medicine?",
   "practice": [
    "does",
    "do",
@@ -914,7 +2484,46 @@ export const TEXTS = [
    "have",
    "can"
   ],
-  "text": "Good morning. What can I do for you today?\nI've had a headache for three days, Doctor.\nDoes it hurt all the time, or only in the evening?\nMostly in the evening, after work.\nDo you work on a computer?\nYes, I look at a screen all day.\nHow many hours do you sleep?\nAbout five, I think.\nAre you drinking enough water?\nNot really. I drink a lot of tea.\nHave you taken any medicine?\nNo. Should I?\nNot this time. Sleep more, drink more water and rest your eyes. You need a pillow, not a pill."
+  "text": "Good morning, how can I help you today?\nI've had a headache for three days, Doctor.\nDoes it hurt all day, or only in the evening?\nMostly in the evening, after work.\nDo you work on a computer every day?\nYes, I stare at a screen for hours.\nHow many hours do you sleep?\nAbout five, I think.\nAre you drinking enough water?\nNot really, but I drink lots of tea.\nHave you taken any medicine?\nNo. Should I?\nNot this time, but sleep more, drink more water and rest your eyes. You just need a pillow, not a pill."
+ },
+ {
+  "id": "l2-calling-about-slow-internet",
+  "title": "Calling about slow internet",
+  "level": 2,
+  "kind": "real",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "The past ending has three sounds: t in stopped and checked, d in changed and showed, and id in started and waited. Don't drop it.",
+  "practice": [
+   "started",
+   "stopped",
+   "loaded",
+   "opened",
+   "restarted",
+   "checked",
+   "unplugged",
+   "waited",
+   "changed",
+   "tested",
+   "showed"
+  ],
+  "text": "Hi, I'm calling about my home internet connection. The problem started on Saturday evening. At first, videos stopped every few seconds. Then web pages loaded very slowly, and some never opened at all. I restarted the router twice, and I checked all the cables. I also unplugged it for ten minutes and waited. Nothing changed. This morning, I tested the speed on my laptop. It showed only two megabits per second, but I pay for fifty. I have work calls every day, so this is a big problem for me. Could you send a technician tomorrow?"
+ },
+ {
+  "id": "l2-calling-internet-support",
+  "title": "Calling internet support",
+  "level": 2,
+  "kind": "dialogue",
+  "target": "present perfect with for and since",
+  "tip": "Use since with a starting point, like since lunch or since this morning. Use for with a length of time, like for four years. Never say since four years.",
+  "practice": [
+   "since this morning",
+   "for four years",
+   "since lunch",
+   "for about six hours",
+   "for two months",
+   "have you restarted"
+  ],
+  "text": "Internet support, how can I help?\nHi. My internet hasn't worked since this morning.\nSorry about that. How long have you been with us?\nI've been your customer for four years, and I've never had a problem.\nHave you restarted the router?\nYes, three times since lunch.\nIs the light on the router red?\nYes, it's been red for about six hours.\nI see. Have you paid this month's bill?\nOf course. Well, my brother usually pays it.\nCould you check?\nOh no. I've just found the bill on the fridge. Nobody has paid it for two months!"
  },
  {
   "id": "l2-the-broken-tap",
@@ -931,7 +2540,7 @@ export const TEXTS = [
    "has been",
    "I've lived"
   ],
-  "text": "Hello, Uncle. This is your tenant from the third floor. I'm sorry to bother you, but I have a small problem. The kitchen tap has been broken since Sunday. It's been dripping for three days, and the floor is always wet. I've tried to fix it myself, but nothing has worked. We've kept a bucket under it since Monday. Could you please send a plumber this week? I'm at home after six, so any evening is fine. I've lived here for two years, and you've always been very helpful. Thank you so much."
+  "text": "Hello, Uncle. This is your tenant from the third floor. I'm sorry to bother you, but I have a small problem. The kitchen tap has been broken since Sunday. It's been dripping for three days, and the floor is always wet. I've been trying to fix it myself for two days, but nothing has worked. We've kept a bucket under it since Monday. Could you please send a plumber this week? I'm at home after six, so any evening is fine. I've lived here for two years, and you've always been very helpful. Thank you so much."
  },
  {
   "id": "l2-comparing-yourself",
@@ -947,7 +2556,7 @@ export const TEXTS = [
    "because",
    "after that"
   ],
-  "text": "We often compare ourselves with other people, but it rarely helps. You open your phone and see an old friend with a new car. Then you see another friend on holiday by the sea. So you start to feel slow and small. But you only see their best moments, because nobody posts their bad days. After that, your own life looks boring. It isn't a fair comparison. Instead, compare yourself with the person you were last year. Are you a little wiser and stronger? Then you're doing well, because that's the only race that really matters."
+  "text": "We often compare ourselves with other people, but it rarely helps. You check your phone and see an old friend with a new car. Then you see another friend on holiday by the sea. So you start to feel slow and small. But you only see their best moments, because nobody posts their bad days. After that, your own life looks boring. It isn't a fair comparison. Instead, compare yourself with the person you were last year. Are you a little wiser and stronger? Then you're doing well, because that's the only race that really matters."
  },
  {
   "id": "l2-daily-stand-up",
@@ -965,6 +2574,25 @@ export const TEXTS = [
    "because"
   ],
   "text": "Good morning, everyone. Yesterday, I finished the login page, so users can now reset their passwords. Then I fixed two small bugs in the payment form. After that, I wrote tests for both fixes. Today, I'm starting work on the new search feature. First, I'll read the notes from the design team, and then I'll plan the work. I have one blocker, but it's a small one. I can't test the search yet, because I don't have access to the server. Could someone help me with that after this call? That's all from me."
+ },
+ {
+  "id": "l2-describing-symptoms-to-a-doctor",
+  "title": "Describing symptoms to a doctor",
+  "level": 2,
+  "kind": "real",
+  "target": "present perfect with for and since",
+  "tip": "Use for with a length of time, like for three days. Use since with a starting point, like since Tuesday. Say I've had a fever, not I have fever from Tuesday.",
+  "practice": [
+   "since Tuesday",
+   "for three days",
+   "since the weekend",
+   "for two days",
+   "since Wednesday",
+   "I've had",
+   "I've been taking",
+   "I haven't eaten"
+  ],
+  "text": "Good morning, Doctor. I haven't felt well since Tuesday. I've had a fever for three days, and it gets worse at night. I've also had a dry cough since the weekend. My throat has been sore for two days, so it hurts when I swallow. I've been taking paracetamol since Wednesday, but the fever keeps coming back. I haven't eaten much, because I'm not hungry at all. I've felt very tired too. There's a lot of dengue in my area. Could it be dengue? Do I need a blood test? And should I stay home from work?"
  },
  {
   "id": "l2-failing-and-trying-again",
@@ -1005,7 +2633,89 @@ export const TEXTS = [
    "this",
    "thin"
   ],
-  "text": "On Thursday night, Jamal stayed late to finish a project. By nine, all the other desks were empty. Then he heard footsteps in the hallway. He thought, \"That's strange. Everyone went home three hours ago.\" The footsteps stopped. He held his breath and listened, but he heard nothing. Then the footsteps started again, closer this time. Something moved behind the glass door. Jamal slowly stood up. The door opened, and a thin hand reached for the light switch. \"Oh! You're still here?\" said the guard. \"I thought this whole floor was empty!\""
+  "text": "On Thursday night, Jamal stayed late to finish a project. By nine, all the other desks were empty. Then he heard footsteps in the hallway. He thought it was strange, because everyone had left three hours ago. The footsteps stopped. He held his breath and listened, but he heard nothing. Then the footsteps started again, closer this time. Something moved behind the glass door, so Jamal slowly stood up. The door opened, and a thin hand reached for the light switch. \"Oh, you're still here,\" said the guard as he entered. \"I thought everyone on this floor had gone home!\""
+ },
+ {
+  "id": "l2-footsteps-on-the-roof",
+  "title": "Footsteps on the roof",
+  "level": 2,
+  "kind": "suspense",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs don't take -ed. Say the new form: wake becomes woke, hear becomes heard, hold becomes held, and fly becomes flew.",
+  "practice": [
+   "began",
+   "fell",
+   "shook",
+   "woke",
+   "heard",
+   "held",
+   "took",
+   "went",
+   "stood",
+   "flew"
+  ],
+  "text": "The storm began after midnight. Rain fell hard on the tin roof, and the wind shook the windows. Rahim woke up. He heard something on the roof, and it wasn't the rain. It was footsteps, slow and heavy.\n\nHe held his breath as the footsteps stopped right above his bed. Rahim took his torch and went out into the rain. He shone the light at the roof. A dark shape stood there, holding a rope.\n\n\"Go back to bed!\" it shouted. It was old Uncle Karim from next door. \"Your roof almost flew away, so I tied it down!\""
+ },
+ {
+  "id": "l2-friday-plans",
+  "title": "Friday plans",
+  "level": 2,
+  "kind": "dialogue",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, rest your top teeth on your lower lip and blow air. Don't say a puffed p. Practise free, film, phone and coffee: ph sounds like f.",
+  "practice": [
+   "free",
+   "Friday",
+   "film",
+   "football",
+   "fishing",
+   "food",
+   "coffee",
+   "phone",
+   "forgot",
+   "father"
+  ],
+  "text": "Jamal, are you free on Friday?\nYes, I'm free all day. What's the plan?\nLet's watch the new film.\nToo expensive. What about football in the field?\nIt's too hot. How about fishing at my uncle's pond?\nThat's too far, and fishing makes me fall asleep.\nFine. Let's find good food and coffee in Old Dhaka.\nPerfect. I'll phone you on Friday morning.\nWait, I forgot. My father wants me to paint our flat on Friday.\nSo our fun Friday is finished?\nNot at all. Come and help. My mother is cooking fish for the painters."
+ },
+ {
+  "id": "l2-grandfathers-radio",
+  "title": "Grandfather's radio",
+  "level": 2,
+  "kind": "story",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Don't add a vowel before the s. Say station, not istation, and start the s at once: small, still, switch, static, smiled.",
+  "practice": [
+   "small",
+   "stopped",
+   "still",
+   "screwdriver",
+   "switch",
+   "static",
+   "sports",
+   "station",
+   "started",
+   "smiled"
+  ],
+  "text": "Grandfather's old radio sat on a small shelf. It had stopped working years ago, but he still dusted it every morning. One weekend, Sumon opened it and found a broken wire. He fixed it with a small screwdriver and turned the switch. At first, there was only static. Then a sports station came on, and a voice started talking about cricket. Grandfather smiled and sat down. \"The match is on TV too,\" Sumon said. \"Why not watch it there?\" Grandfather shook his head. \"On TV, I see every mistake. On the radio, our team never drops a catch.\""
+ },
+ {
+  "id": "l2-grandma-rinas-diary-learning-to-read",
+  "title": "Grandma Rina's diary: learning to read",
+  "level": 2,
+  "kind": "diary",
+  "target": "present perfect with for and since",
+  "tip": "Use for with a length of time, like for almost a year, and since with a starting point, like since last winter. Both need have or has: I've wanted.",
+  "practice": [
+   "I've wanted",
+   "since",
+   "has taught",
+   "we've practised",
+   "for almost a year",
+   "I've filled",
+   "has helped",
+   "I've written"
+  ],
+  "text": "This is the first page of my diary. I'm sixty, and I've wanted to read since I was a little girl. My family was poor, so I never went to school. Since last winter, my granddaughter Nila has taught me every evening. We've practised for almost a year now, and I've filled three notebooks. Last week, I read the name on a bus by myself. Usually, Nila checks my writing. But tonight she's asleep, so nobody has helped me. I've written every word on this page myself!"
  },
  {
   "id": "l2-grandmas-video-call",
@@ -1024,7 +2734,136 @@ export const TEXTS = [
    "wonderful",
    "voice"
   ],
-  "text": "Grandma wanted to try her very first video call. She pressed the green button and waited. On the screen, her grandson saw only a wall and a window. \"Can you see me?\" she shouted. \"I can only see the wall, Grandma. Please turn the phone around.\" She turned it around and then held it against her ear. \"How about now?\" \"Now I can only see your ear!\" Finally, her whole face appeared, and she waved happily. \"Wonderful! Rafi, your voice sounds very different today.\" \"Grandma, I'm not Rafi. I'm Jamal. You called the wrong grandson!\""
+  "text": "Grandma wanted to try her very first video call. She pressed the green button and waited. On the screen, her grandson saw only a wall and a window. \"Can you see me?\" she shouted. \"Grandma, I can only see the wall, so please turn the phone around.\" She turned it around and then held it against her ear. \"How about now?\" \"Now I can only see your ear, Grandma!\" Finally, her whole face appeared, and she waved happily. \"Wonderful, Rafi, but your voice sounds very different today.\" \"I'm Jamal, not Rafi! You called the wrong grandson!\""
+ },
+ {
+  "id": "l2-hasans-diary-the-ferry-home",
+  "title": "Hasan's diary: the ferry home",
+  "level": 2,
+  "kind": "diary",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, your top teeth touch your lower lip: very, view, voice. For w, round your lips and keep your teeth away: wet, warm, wait.",
+  "practice": [
+   "writing",
+   "view",
+   "water",
+   "wonderful",
+   "wind",
+   "very",
+   "wet",
+   "voice",
+   "walked",
+   "warm",
+   "wait",
+   "woken",
+   "village"
+  ],
+  "text": "I'm writing this on the ferry home, and the view of the water is wonderful. We left Dhaka late last night, so I slept on the deck. This morning, the wind was very cold, and the deck was wet. A man with a loud voice walked past, selling hot tea. I bought a cup, and it was sweet and warm. Wait, the man next to me has just woken up. He's smiling at me. It's my old village teacher, and he still remembers my name!"
+ },
+ {
+  "id": "l2-how-a-rainbow-appears",
+  "title": "How a rainbow appears",
+  "level": 2,
+  "kind": "explainer",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Make z buzz like a bee, with your voice on. Don't turn it into j or s: easy, reason, eyes, colours, rainbows.",
+  "practice": [
+   "rays",
+   "colours",
+   "eyes",
+   "easy",
+   "reason",
+   "rainbows"
+  ],
+  "text": "Sunlight looks white, but it's a mix of colours. After rain, the air is still full of drops. When rays of sunlight enter a drop, they bend. Each colour bends a different amount, so the colours spread out. The light bounces off the back of the drop, then bends again as it leaves. It reaches our eyes as a curved band of colours. Here's an easy rule: the sun must be behind you, and the rain in front of you. The sun also needs to be low. That's the reason we often see rainbows in the morning or late afternoon."
+ },
+ {
+  "id": "l2-how-plants-make-food",
+  "title": "How plants make food",
+  "level": 2,
+  "kind": "explainer",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, touch your top teeth to your lower lip and push air out. Don't pop your lips like a p: food, factory, fruit, off.",
+  "practice": [
+   "find",
+   "food",
+   "factory",
+   "first",
+   "from",
+   "flowers",
+   "fruit",
+   "off",
+   "for"
+  ],
+  "text": "How does a plant find food? It can't go shopping, so it makes its own. Every leaf works like a tiny factory. First, the roots pull water from the soil. Then the leaves take in a gas called carbon dioxide from the air, through tiny holes. The green colour in the leaves catches energy from sunlight. With that energy, the plant turns the water and the gas into sugar. That sugar is its food, and it helps the plant grow flowers and fruit. As the leaf works, it also gives off oxygen. That's the gas we need for every breath."
+ },
+ {
+  "id": "l2-how-tea-travelled-the-world",
+  "title": "How tea travelled the world",
+  "level": 2,
+  "kind": "history",
+  "target": "a, an and the",
+  "tip": "Use an before a vowel sound (an old story, an emperor), a before other sounds (a tree), and the when we know which one (the pot, the taste).",
+  "practice": [
+   "an old story",
+   "an emperor",
+   "a tree",
+   "a few leaves",
+   "the pot",
+   "the taste",
+   "a favourite drink",
+   "the British",
+   "the same"
+  ],
+  "text": "Tea began in China more than two thousand years ago. An old story says an emperor was boiling water under a tree. A few leaves fell into the pot, and he loved the taste. Traders carried tea across Asia by road and by sea. About four hundred years ago, Dutch ships brought it to Europe. In time, it became a favourite drink in England. Later, the British planted tea in India, and today it grows in Sylhet too. Even its name comes from China. The English word tea and the Bangla word cha come from the same Chinese word."
+ },
+ {
+  "id": "l2-how-to-keep-your-laptop-safe",
+  "title": "How to keep your laptop safe",
+  "level": 2,
+  "kind": "howto",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Pause briefly at the comma, then say the linking word together with the words after it: so protect it, because a weak one, but they fix.",
+  "practice": [
+   "so",
+   "because",
+   "then",
+   "but",
+   "after that"
+  ],
+  "text": "Your laptop holds your work and your passwords, so protect it well. First, set a strong password, because a weak one is easy to guess. Then turn on automatic updates. They're annoying, but they fix the security holes that hackers use. Next, don't plug in a stranger's pen drive, because it might carry a virus. After that, back up your files every week. Laptops break, and tea spills. Finally, never leave your laptop alone in a cafe. Sumon did that for one minute, and it disappeared. So now he takes it everywhere, even to the bathroom."
+ },
+ {
+  "id": "l2-how-to-set-up-a-video-call",
+  "title": "How to set up a video call",
+  "level": 2,
+  "kind": "howto",
+  "target": "questions: helper verb first",
+  "tip": "In each question, the helper verb comes first: does it ask, can you see, is there, are you wearing. Let your voice rise at the end.",
+  "practice": [
+   "does it ask",
+   "can you see",
+   "is there",
+   "do you sound",
+   "are you wearing"
+  ],
+  "text": "A video call can go wrong in the first minute, so prepare well. First, open the link ten minutes early. Does it ask you to install an app? Do that now, not when everyone is waiting. Then turn on your camera. Can you see your whole face? Is there a bright window behind you? If there is, turn around and face the light. Next, test your microphone. Do you sound clear, or like a robot? Finally, ask yourself one last question. Are you wearing a smart shirt with your old shorts? Then don't stand up!"
+ },
+ {
+  "id": "l2-how-to-write-a-polite-email",
+  "title": "How to write a polite email",
+  "level": 2,
+  "kind": "howto",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Say each polite phrase as one smooth chunk, in a soft, friendly voice: could you please, would you mind, I'd like.",
+  "practice": [
+   "I hope you're well",
+   "I'd like",
+   "Could you please",
+   "Would you mind",
+   "Thank you for your help"
+  ],
+  "text": "A polite email gets a faster and kinder reply. Here's how to write one. First, write a short, clear subject line. Then start with a friendly greeting, like \"Hi Karim, I hope you're well.\" Next, explain what you need in one or two sentences. Use soft phrases, such as \"I'd like to ask\" or \"Could you please\". For example, \"Would you mind sending the report by Thursday?\" After that, end with \"Thank you for your help.\" Finally, read the whole email once before you press send. Check the name carefully, because calling Karim \"Kamal\" isn't polite at all!"
  },
  {
   "id": "l2-i-dont-know",
@@ -1044,6 +2883,40 @@ export const TEXTS = [
    "first"
   ],
   "text": "Many of us are afraid to say \"I don't know.\" We feel it makes us look foolish. So we guess, or we pretend, and we're often wrong. But think about the people you trust most. They aren't the ones who know everything. They're the ones who tell you the truth. Saying \"I don't know\" is honest, and it's safe. It opens the door to learning. After that, you can find the answer and come back with facts. The best people in any office say it often. Try it. It feels strange at first, but it gets easier."
+ },
+ {
+  "id": "l2-introducing-our-guest-speaker",
+  "title": "Introducing our guest speaker",
+  "level": 2,
+  "kind": "speech",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs change in the past: grow, grew; teach, taught; write, wrote; build, built; buy, bought; take, took.",
+  "practice": [
+   "grew",
+   "taught",
+   "wrote",
+   "built",
+   "bought",
+   "did",
+   "took"
+  ],
+  "text": "Good evening, everyone, and thank you for coming. Our guest needs no introduction, but I'll try anyway. Sara grew up in a small village near Sylhet. Her family had no computer, so she taught herself to code at a cyber cafe. She wrote her first website when she was fifteen. Later, she built an app that tells farmers the best price for their rice. Thousands of farmers used it, and then a big company bought it. After that, Sara did something surprising. She took the money and opened a free coding school for girls. Please welcome Sara!"
+ },
+ {
+  "id": "l2-kabaddi-the-last-raid",
+  "title": "Kabaddi: the last raid",
+  "level": 2,
+  "kind": "commentary",
+  "target": "questions: helper verb first",
+  "tip": "In a question, the helper verb comes before the person: Can he, Is he, Does the referee. Don't say He can touch? or What he is doing?",
+  "practice": [
+   "can he",
+   "what is he",
+   "is he going",
+   "is he still",
+   "does the referee"
+  ],
+  "text": "It's the last raid, and the score is level! Rony runs into the other half, saying kabaddi, kabaddi, without a breath. Can he touch someone and get back to his side? Four defenders are waiting for him. What is he doing now? He's moving left, then right, and he touches a defender's foot! Is he going to make it home? Two men grab him around the waist and pull him back. Is he still saying kabaddi? Yes, and he's dragging them both over the line! Does the referee agree? He does, and Rony's team wins!"
  },
  {
   "id": "l2-meeting-a-new-client",
@@ -1069,18 +2942,19 @@ export const TEXTS = [
   "level": 2,
   "kind": "about",
   "target": "z (zero, busy, easy, reason)",
-  "tip": "Let the s at the end buzz like a z: is, handles, images, means, thousands, saves. Keep it a clean z, never a j.",
+  "tip": "Let the s at the end buzz like a z: is, handles, images, means, years, thousands. Keep it a clean z, never a j.",
   "practice": [
    "is",
    "handles",
    "images",
-   "developers",
    "means",
+   "years",
+   "companies",
    "thousands",
    "times",
-   "saves"
+   "days"
   ],
-  "text": "I wrote an open source package for Django. Django is a tool for building websites with Python. My package handles images, so developers don't need to write that code themselves. Open source means it's free, and anyone can use it or read the code. I'm the only person who works on it, and I keep it up to date. It's been used at three companies I worked for. These days, people install it thousands of times a month. In short, it saves other developers time."
+  "text": "I've built backend software for seven years, mostly in Python. I also wrote an open source package for Django. Django is a tool for building websites with Python, and my package handles images. Open source means anyone can read the code, use it and change it. I'm the only person who works on it, and I keep it up to date. It's been used at three companies I worked for. These days, people install it thousands of times a month."
  },
  {
   "id": "l2-the-new-team",
@@ -1099,6 +2973,81 @@ export const TEXTS = [
   "text": "On Monday, Nadia started a new job. Her team lead, Karim, met her at the door. He gave her a laptop and showed her the project. Then he introduced her to Sara, the designer, and she offered Nadia a cup of tea. On Tuesday, the old code confused her, but she was too shy to ask for help. Karim noticed, so he brought his chair over and helped her. By Thursday, she had fixed her first bug. On Friday, a young developer joined the team. He looked nervous, so Nadia smiled and made him a cup of tea."
  },
  {
+  "id": "l2-review-a-new-phone",
+  "title": "Nadia's review: a new phone",
+  "level": 2,
+  "kind": "review",
+  "target": "z",
+  "tip": "For z, make an s sound and let your throat buzz. Don't say j: zero, not jero. The s in easy, busy, reason and music sounds like z too.",
+  "practice": [
+   "zoom",
+   "amazing",
+   "easy",
+   "size",
+   "busy",
+   "reason",
+   "freezes",
+   "music",
+   "zero"
+  ],
+  "text": "Everyone is talking about the new Zing Nine phone, so I bought one. The camera can zoom right across the street, and the photos look amazing. It's easy to hold because of its small size, and it feels very light. The battery lasts two days, which is great for busy people like me. So why does it only get three stars from me? For some strange reason, it freezes whenever I play music. Then the screen goes dark, and the volume drops to zero. My advice is simple: buy it for photos, but keep your old phone for music."
+ },
+ {
+  "id": "l2-on-air-with-a-kebab-chef",
+  "title": "On air with a kebab chef",
+  "level": 2,
+  "kind": "interview",
+  "target": "present perfect with for and since",
+  "tip": "Use for with a length of time and since with a starting point: for twenty years, since I was eighteen. Never say since twenty years.",
+  "practice": [
+   "I've had it",
+   "for twenty years",
+   "since I was eighteen",
+   "since the very first day",
+   "have known me",
+   "I've never changed"
+  ],
+  "text": "Good evening, listeners. Tonight I'm with Sumon, who sells kebabs in Old Dhaka. Sumon, how long have you had your stall? I've had it for twenty years, since I was eighteen. Has your recipe changed? Never. I've used my father's spice mix since the very first day. What's the hardest part? The smoke! It has made me cry every evening for twenty years. Have your customers changed? Some have known me since they were small boys. Now they bring their sons, and they all say my kebabs tasted better in the old days. But I've never changed a thing!"
+ },
+ {
+  "id": "l2-renting-a-flat",
+  "title": "Renting a flat",
+  "level": 2,
+  "kind": "real",
+  "target": "questions: helper verb first (Where are you going? What do you want?)",
+  "tip": "In a question, the helper verb comes first: Is it still available? Does that include gas? Can I get a fast connection? Not: It is still available?",
+  "practice": [
+   "Is it",
+   "does that include",
+   "Is there",
+   "do I need",
+   "Can I get",
+   "Does the building have",
+   "do you need",
+   "Could I come"
+  ],
+  "text": "Hello, I'm calling about the flat you advertised. Is it still available? Great. How much is the rent each month? And does that include gas and water? Is there a lift, or do I need to use the stairs? I work from home, so the internet matters a lot to me. Can I get a fast connection in the building? Does the building have a generator for power cuts? How many months of rent do you need in advance? Okay, that's fine. Could I come and see the flat this Saturday? What time suits you? Perfect, I'll see you then."
+ },
+ {
+  "id": "l2-reporting-a-lost-phone",
+  "title": "Reporting a lost phone",
+  "level": 2,
+  "kind": "real",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs don't take ed: go becomes went, take becomes took, leave becomes left, ring becomes rang. Never say goed or leaved.",
+  "practice": [
+   "went",
+   "took",
+   "paid",
+   "left",
+   "put",
+   "got",
+   "felt",
+   "rang"
+  ],
+  "text": "Good afternoon. I'd like to report a lost phone. Last night, I went to New Market to buy a shirt. I took a rickshaw home, and I paid the driver in cash. I think I left my phone on the seat, because I put it down to find my wallet. When I got home, I felt my pocket, and it was empty. I rang my number from a friend's phone, but nobody answered. Later, it went off. It's a black phone with a blue cover. Could you write a report for me? I need it to block my SIM card."
+ },
+ {
   "id": "l2-returning-a-broken-fan",
   "title": "Returning a broken fan",
   "level": 2,
@@ -1112,7 +3061,7 @@ export const TEXTS = [
    "please",
    "thank you"
   ],
-  "text": "Good afternoon. Could you help me, please? I bought this fan here last week, and it's broken.\nI'm sorry to hear that. What's wrong with it?\nIt works for an hour, and then it stops.\nWould you mind taking it out of the box?\nNot at all. Here it is.\nThank you. Ah, could you look at this little red light? You've turned on the timer.\nThe timer?\nYes. It switches the fan off after one hour.\nOh. In that case, I'd like to keep it.\nGood choice. Anything else?\nYes. Could you please not tell my wife?"
+  "text": "Good afternoon, could you help me, please? I bought this fan here last week, and it's broken.\nI'm sorry to hear that, so what's wrong with it?\nIt works for an hour, and then it stops.\nWould you mind taking it out of the box?\nNot at all, here it is.\nThank you. Ah, could you look at this little red light? You've turned on the timer.\nThe timer?\nYes, it switches the fan off after one hour.\nOh, in that case, I'd like to keep it.\nGood choice. Anything else?\nYes, could you please not tell my wife?"
  },
  {
   "id": "l2-river-at-dawn",
@@ -1135,6 +3084,188 @@ export const TEXTS = [
   "text": "Before sunrise, the river is still and quiet. A thin mist sits on the water like a white sheet. An old fisherman steps into his small boat and pushes off. He doesn't speak. He only listens to the deep, slow sound of his oar. The village is asleep, and the green fields are wet with dew. Little by little, the sky turns pink, then gold. A fish jumps, and small rings spread across the water. The fisherman leans back and breathes in the cool morning air. His net is still empty, but his heart feels full."
  },
  {
+  "id": "l2-rubels-diary-my-first-week-as-a-rider",
+  "title": "Rubel's diary: my first week as a rider",
+  "level": 2,
+  "kind": "diary",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Because gives a reason, so gives a result, and but shows a change. Don't stop before these words; let them carry you into the next idea.",
+  "practice": [
+   "because",
+   "so",
+   "then",
+   "but",
+   "after that"
+  ],
+  "text": "My first week as a delivery rider is over, and my legs are tired. On Monday, I got lost three times because my phone was slow. On Tuesday, it rained all day, so the food bags got wet. Then a customer shouted at me, but I said sorry and smiled. After that, things got better. On Thursday, I delivered twenty orders, so I earned enough for a raincoat. Tonight, the address on my last order looked very familiar. I knocked, and my mother opened the door. She ordered my favourite biryani, just for me!"
+ },
+ {
+  "id": "l2-saras-shop-by-the-sea",
+  "title": "Sara's shop by the sea",
+  "level": 2,
+  "kind": "twister",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, smile a little and hiss with your tongue near the ridge behind your top teeth. For sh, push your lips forward and round them: sea, she, sorry, shoes.",
+  "practice": [
+   "Sara",
+   "sells",
+   "shirts",
+   "socks",
+   "sandals",
+   "small",
+   "shop",
+   "sea",
+   "sunny",
+   "Saturday",
+   "sailor",
+   "shoes",
+   "sorry",
+   "sir",
+   "sad",
+   "showed",
+   "soft",
+   "she",
+   "six",
+   "sailors"
+  ],
+  "text": "Sara sells shirts, socks and sandals in a small shop by the sea in Cox's Bazar. One sunny Saturday, a sailor stepped inside. \"Do you sell shoes?\" he asked. \"Sorry, sir, I don't sell shoes,\" said Sara. The sailor looked sad, because his shoes were wet and full of sand. So Sara showed him some soft sandals. \"These are perfect for the sea,\" she said. He tried them on, smiled and paid. The next Saturday, six sailors stood outside her shop. \"Shoes?\" Sara asked. \"No, sandals, please!\" they said together."
+ },
+ {
+  "id": "l2-six-sheep-on-a-ship",
+  "title": "Six sheep on a ship",
+  "level": 2,
+  "kind": "twister",
+  "target": "short and long vowels (ship / sheep, live / leave)",
+  "tip": "Ship, sit and live are short: relax your lips and say them quickly. Sheep, seat and leave are long: smile wide, keep your tongue high and hold the sound.",
+  "practice": [
+   "sheep",
+   "ship",
+   "sit",
+   "still",
+   "sleep",
+   "big",
+   "meal",
+   "slipped",
+   "kicked",
+   "seat",
+   "live",
+   "leave",
+   "keeps",
+   "six"
+  ],
+  "text": "Jamil lives in a village, and he keeps six sheep. Last week, he wanted to sell them in Dhaka, so he put them on a ship. \"Will your sheep sit still?\" the captain asked. \"They'll sleep,\" Jamil said. \"They always sleep after a big meal.\" But the sheep didn't sleep. They slipped, they kicked, and one leapt into the river. Jamil jumped in and pulled it out. He sat in his seat, dripping wet, and thought. Maybe his sheep wanted to live in the village, not leave it. So he took them home, and the ship left without them."
+ },
+ {
+  "id": "l2-stars-from-the-rooftop",
+  "title": "Stars from the rooftop",
+  "level": 2,
+  "kind": "calm",
+  "target": "he and she (not mixing them up)",
+  "tip": "Bangla uses one word for he and she, but English doesn't. Mitu is she and her. Rafi is he, him and his. Check each one as you read.",
+  "practice": [
+   "she",
+   "he",
+   "her",
+   "him",
+   "his",
+   "he's"
+  ],
+  "text": "The village sky is full of stars on winter nights. After dinner, Mitu climbs to the roof with her little brother, Rafi. She spreads an old mat, and he lies down next to her. The air is cold, so she wraps her shawl around him. Rafi points at every bright light and asks her what it is. She shows him the moon, then three stars in a perfect line. He doesn't believe her when she says some stars are older than the Earth. Slowly, his questions get quieter. When she looks down, he's fast asleep on her arm."
+ },
+ {
+  "id": "l2-review-a-slow-bus-company",
+  "title": "Sumon's review: a slow bus company",
+  "level": 2,
+  "kind": "review",
+  "target": "present perfect with for and since",
+  "tip": "With the present perfect, use for with a length of time, like for ten years, and since with a starting point, like since last winter.",
+  "practice": [
+   "for three years",
+   "since my first trip",
+   "since last winter",
+   "for ten years",
+   "since he retired"
+  ],
+  "text": "I've taken Turtle Express buses to Sylhet for three years. The seats are soft, and the staff have been kind since my first trip. But the company truly deserves its funny name. Every bus has left late since last winter, and nobody has said sorry. The same driver has worked on my route for ten years. In all that time, he has never rushed, not even once. My uncle has used them since he retired, and he always brings a book. Three stars from me: choose it for comfort, but never for speed."
+ },
+ {
+  "id": "l2-tanias-diary-after-the-night-shift",
+  "title": "Tania's diary: after the night shift",
+  "level": 2,
+  "kind": "diary",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Start right on the s, with no little i sound before it: small, story, still, streets. Say story, not istory.",
+  "practice": [
+   "started",
+   "small",
+   "scared",
+   "stayed",
+   "story",
+   "slowly",
+   "stopped",
+   "streets",
+   "still",
+   "sleep",
+   "smiling"
+  ],
+  "text": "The sun is up, and my night shift at the hospital is finally over. It started at eight last night, and I didn't sit down once. A small boy came in with a high fever. He was scared, so I stayed with him and told him a silly story. Slowly, he stopped crying and fell asleep. Now I'm on the bus, and the streets are still quiet. My feet hurt, and I want to sleep for a whole day. Wait, my phone just buzzed. It's a photo from his mother, and he's smiling at the camera!"
+ },
+ {
+  "id": "l2-review-a-cafe-with-slow-wifi",
+  "title": "Tania's review: a cafe with slow wifi",
+  "level": 2,
+  "kind": "review",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Polite requests start soft: I'd like, Could you, Would you mind if, Could I. Say them gently, and let your voice rise at the end of a question.",
+  "practice": [
+   "I'd like",
+   "Could you",
+   "Would you mind",
+   "Could I",
+   "Would you like"
+  ],
+  "text": "Cloud Cafe looks perfect for work, with soft chairs, big windows and great coffee. I told the waiter, \"I'd like a cappuccino and the wifi password, please.\" The coffee came quickly, but the internet never did. So I asked politely, \"Could you restart the router, please?\" Nothing changed, so I asked, \"Would you mind if I sat near it?\" He smiled and said, \"Could I bring you another coffee while you wait?\" It was very kind, but my first email is still stuck in my outbox. Would you like my advice? Come here to relax, not to work."
+ },
+ {
+  "id": "l2-email-thanks-for-thursday",
+  "title": "Thanks for Thursday night",
+  "level": 2,
+  "kind": "email",
+  "target": "th (think, three, this, they)",
+  "tip": "For th, put your tongue lightly between your teeth. Blow air for thank, Thursday and three; add your voice for that, they and though.",
+  "practice": [
+   "thank",
+   "Thursday",
+   "thought",
+   "three",
+   "without",
+   "that",
+   "they",
+   "think",
+   "though"
+  ],
+  "text": "Hi Jamal, I just wanted to say thank you for Thursday night. When the server stopped working, I thought the whole launch was over. But you stayed with me until three in the morning without a single complaint. You found the problem in that old file and fixed it fast. The client said the launch was smooth, and they didn't notice a thing. I think you deserve a long weekend. I left a box of sweets on your desk this morning. I should be honest, though: there were three more in it last night. Thanks again for everything, Tania."
+ },
+ {
+  "id": "l2-the-badminton-final",
+  "title": "The badminton final",
+  "level": 2,
+  "kind": "commentary",
+  "target": "he and she (not mixing them up)",
+  "tip": "Arif and Sam are he and his. Mina and Rita are she and her. Look at who is moving, then pick the right word.",
+  "practice": [
+   "his sister",
+   "she nods",
+   "he hits",
+   "his racket",
+   "he taps",
+   "she can't",
+   "her brother",
+   "he's crying"
+  ],
+  "text": "It's match point in the mixed doubles final! Mina and her brother Arif need one more point. Arif looks at his sister, and she nods. He hits a short serve. Rita lifts it high, so Mina jumps and smashes it hard. But Sam dives and gets his racket under it! The shuttle floats toward Arif at the net. He taps it gently, and it drops. Rita runs for it, but she can't reach it. It's over, and Mina hugs her brother! Their father taught them to play in a narrow lane, and he's crying in the front row."
+ },
+ {
   "id": "l2-the-bag-on-the-bus",
   "title": "The bag on the bus",
   "level": 2,
@@ -1153,7 +3284,85 @@ export const TEXTS = [
    "shouted",
    "sorry"
   ],
-  "text": "Sara got on the evening bus and sat near the back. On the seat next to her, she saw a big shopping bag. Nobody seemed to own it. Then the bag shook. Sara stared at it. A soft, strange sound came from inside. She quickly moved away and shouted to the driver. The bus stopped, and everyone turned to look. Slowly, the driver opened the bag. A fat brown hen put her head out and looked around. Just then, a man ran back onto the bus. \"Sorry! She's mine. I bought her at the market!\""
+  "text": "Sara got on the evening bus and sat near the back. On the seat next to her, she saw a big shopping bag. Nobody seemed to own it, but then the bag shook. Sara stared at it. A soft, strange sound came from inside. She quickly moved away and shouted to the driver. The bus stopped, and everyone turned to look. Slowly, the driver opened the bag. A fat brown hen put her head out and looked around. Just then, a man ran back onto the bus. \"Sorry! She's mine. I bought her at the market!\""
+ },
+ {
+  "id": "l2-the-boat-builder",
+  "title": "The boat builder",
+  "level": 2,
+  "kind": "interview",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "The -ed ending has three sounds: t in worked and watched, d in filled and smiled, and an extra beat, id, in started and floated.",
+  "practice": [
+   "worked",
+   "watched",
+   "started",
+   "finished",
+   "looked",
+   "filled",
+   "laughed",
+   "smiled",
+   "fixed",
+   "floated"
+  ],
+  "text": "Ali, how did you become a boat builder? My father worked with wood, and I watched him every day. I started helping him when I was ten. When did you build your first boat alone? I finished it at sixteen, and it looked beautiful. What happened next? I pushed it into the river, and it filled with water. Everyone laughed! My father only smiled. Then he showed me the gaps between the boards. I fixed every one, and after that, it floated. Do you still have it? Yes. My grandson learned to fish in it last year."
+ },
+ {
+  "id": "l2-the-boy-who-couldnt-hear",
+  "title": "The boy who couldn't hear",
+  "level": 2,
+  "kind": "inspiring",
+  "target": "he and she (not mixing them up)",
+  "tip": "Sami is he, him and his. Tania and the coach are she and her. Bangla uses one word for both, so check each one before you say it.",
+  "practice": [
+   "he",
+   "she",
+   "his",
+   "her",
+   "him"
+  ],
+  "text": "Sami was born deaf, but he loved cricket more than anything. The boys in his lane never picked him, because he couldn't hear their calls. His older sister, Tania, decided to help him. Every afternoon, she threw the ball, and he hit it. She made hand signs for him: run, stop, wait. He watched her hands and learned fast.\n\nOne day, a coach saw him at a school match, and she couldn't believe her eyes.\n\nToday, Sami plays for his district team. He can't hear the crowd, but he always finds his sister. She's the one jumping highest."
+ },
+ {
+  "id": "l2-the-boy-who-cried-wolf",
+  "title": "The boy who cried wolf",
+  "level": 2,
+  "kind": "folktale",
+  "target": "v and w",
+  "tip": "For v, your top teeth touch your bottom lip: village, very, voice. For w, round your lips and keep your teeth away: wolf, week, woods.",
+  "practice": [
+   "watched",
+   "village",
+   "very",
+   "wolf",
+   "worried",
+   "week",
+   "evening",
+   "walked",
+   "woods",
+   "voice"
+  ],
+  "text": "A young shepherd watched the village sheep on a hill. One morning he felt very bored, so he shouted, \"Wolf, a wolf is coming!\" The villagers ran up the hill, but there was no wolf. The boy laughed loudly at their worried faces. A week later, he played the same trick, and they came running again. Then, one evening, a real wolf walked out of the woods. The boy shouted at the top of his voice, but nobody came. This time, they were sure it was a trick. Lesson: nobody believes a liar, even when he tells the truth."
+ },
+ {
+  "id": "l2-the-builders-of-the-great-pyramid",
+  "title": "The builders of the Great Pyramid",
+  "level": 2,
+  "kind": "history",
+  "target": "irregular past verbs (went, saw, told, bought)",
+  "tip": "These verbs don't take -ed; they change shape: build, built; bring, brought; think, thought; eat, ate; stand, stood.",
+  "practice": [
+   "built",
+   "cut",
+   "brought",
+   "came",
+   "took",
+   "thought",
+   "found",
+   "ate",
+   "stood"
+  ],
+  "text": "The Great Pyramid in Egypt is more than four thousand years old. Egypt's kings built pyramids as tombs, and this is the biggest. Workers cut huge stone blocks and brought them to the site. Some stone came from far away, so boats carried it along the Nile. It took many years to finish. For a long time, people thought slaves did the work. Then archaeologists found the homes and graves of the builders. Now many historians believe they were paid workers who ate bread and meat. For thousands of years, it stood as the tallest building in the world."
  },
  {
   "id": "l2-the-cricket-ball",
@@ -1177,6 +3386,39 @@ export const TEXTS = [
   "text": "On Friday afternoon, the boys played cricket in the narrow lane. Sumon hit the ball very hard. It flew over the wall and went straight through Uncle Karim's window. Everyone froze. Then they heard a loud shout from inside the house. Two boys ran away, but Sumon stood still. After a minute, the old man came out with the ball in his hand. Sumon took a deep breath. \"I'm sorry, Uncle. I broke your window, and I'll pay for the glass.\" Uncle Karim laughed. \"What glass? Your father broke it thirty years ago, and I never fixed it!\""
  },
  {
+  "id": "l2-the-developer-interview",
+  "title": "The developer interview",
+  "level": 2,
+  "kind": "interview",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Could you and would you make a request polite. After would you mind, use the -ing form: would you mind explaining.",
+  "practice": [
+   "could you tell us",
+   "would you mind explaining",
+   "could you give",
+   "I'd like to know",
+   "would you like",
+   "I'd love to"
+  ],
+  "text": "Thanks for coming in, Tania. Could you tell us about your last project? Of course. I built a booking app for a small clinic. Would you mind explaining how you tested it? Not at all. I wrote tests for every step, especially the payments. Could you give us an example? Sure. One test checks that two patients can't book the same time slot. Great. Do you have any questions for us? Yes. I'd like to know how your team reviews code. Here, every change gets two reviews. Would you like to meet the team now? I'd love to."
+ },
+ {
+  "id": "l2-the-double-payment-bug",
+  "title": "The double payment bug",
+  "level": 2,
+  "kind": "dialogue",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Linking words join your ideas. Use because for a reason, so for a result, but for a contrast, and then or after that for the next step.",
+  "practice": [
+   "but",
+   "so",
+   "then",
+   "because",
+   "after that"
+  ],
+  "text": "Rafi, why are customers paying twice on our website?\nIt's a bug on the payment page, but we've found it.\nGood. So what's happening exactly?\nA customer clicks Pay, but the page is slow, so they click again. Then the system takes two payments.\nWhy didn't we see this before?\nBecause the page was fast until last Friday. After that, it became very slow.\nWhat changed on Friday?\nSomeone added a big video to the page, so it takes ages to load.\nA video? Who asked for that?\nYou did, sir. You said the page looked boring."
+ },
+ {
   "id": "l2-the-street-food-secret",
   "title": "The egg roll secret",
   "level": 2,
@@ -1195,7 +3437,64 @@ export const TEXTS = [
    "knows",
    "asks"
   ],
-  "text": "Every afternoon, Ali opens his egg roll cart near the university. He washes his pan, cuts fresh onions and lights the stove. By five, a long line of students waits for him. They often ask about his secret spice. Ali laughs and shakes his head. He uses the same eggs and flour as everyone else. So what makes his rolls special? He remembers every customer's name. He knows who wants extra chilli and who hates onions. He asks about their exams and their families. They don't only come for the food. They come because Ali remembers them."
+  "text": "Every afternoon, Ali opens his egg roll cart near the university. He washes his pan, cuts fresh onions and lights the stove. By five, a long line of students waits for him. They often ask him about his secret spice. Ali laughs and shakes his head. He uses the same eggs and flour as everyone else. So what makes his rolls special? He remembers every customer's name. He knows who wants extra chilli and who hates onions. He asks about their exams and their families. They don't only come for the food. They come because Ali remembers them."
+ },
+ {
+  "id": "l2-the-farmer-and-the-landlord",
+  "title": "The farmer and the greedy landlord",
+  "level": 2,
+  "kind": "folktale",
+  "target": "linking words",
+  "tip": "Linking words join ideas: but shows a contrast, so shows a result, because gives a reason, and then and after that show what came next.",
+  "practice": [
+   "but",
+   "then",
+   "After that",
+   "so",
+   "because"
+  ],
+  "text": "Long ago, a poor farmer rented a field from a greedy landlord. The landlord said, \"I'll take the top half of every plant, and you keep the rest.\" The farmer agreed, but then he planted potatoes. After that, the landlord got only green leaves, so he was furious. \"Next year, I'll take the bottom half,\" he shouted. The farmer smiled because he already had a plan. This time he planted rice, so the grain grew at the top. The landlord got nothing but straw and roots. Lesson: greed makes people careless, but a clever mind finds a way."
+ },
+ {
+  "id": "l2-the-friday-team-update",
+  "title": "The Friday team update",
+  "level": 2,
+  "kind": "speech",
+  "target": "a, an and the",
+  "tip": "Use an before a vowel sound, even when the word starts with a silent h: an hour, an email, an answer, an apology. Use a before other sounds: a message.",
+  "practice": [
+   "a quick update",
+   "a very busy week",
+   "a record number",
+   "an hour",
+   "the courier",
+   "an email",
+   "an answer",
+   "a message",
+   "the storeroom",
+   "an apology"
+  ],
+  "text": "Hi, everyone. Here's a quick update on a very busy week. We sent a record number of orders, and the new jackets sold out in two days. On Tuesday, the website went down for an hour, but Sumon fixed it fast. There's one problem, though. The courier says they lost ten parcels. We sent them an email, and they promised an answer by Monday. Actually, wait. Mitu just sent me a message. The parcels are here, in the storeroom, behind the tea table. So, I'll send the courier a second email, with an apology."
+ },
+ {
+  "id": "l2-news-honest-rickshaw-driver",
+  "title": "The honest rickshaw driver",
+  "level": 2,
+  "kind": "news",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "The -ed ending has three sounds: t in looked and rushed, d in opened and returned, and id in waited and handed. Don't drop it.",
+  "practice": [
+   "returned",
+   "noticed",
+   "opened",
+   "looked",
+   "parked",
+   "waited",
+   "rushed",
+   "handed",
+   "refused"
+  ],
+  "text": "On Tuesday, Kamal, a rickshaw driver in Dhaka, returned a lost bag full of money. He noticed the bag under his seat after a passenger walked away. He opened it and gasped, because it held cash and a passport. He looked up and down the street, but the man had disappeared. So Kamal parked at the same corner and waited for three hours. Finally, a worried man rushed back, and Kamal handed him the bag. The man offered a reward, but Kamal politely refused it. The next morning, the man returned with tea for every driver on the street."
  },
  {
   "id": "l2-the-job-interview",
@@ -1212,7 +3511,7 @@ export const TEXTS = [
    "this afternoon",
    "next week"
   ],
-  "text": "Last week, Nadia applied for a job at a big design company. Yesterday, they called her for an interview. Last night, she practised her answers until late. This morning, she woke up early and took a crowded bus across town. An old man with a heavy bag stood near her, so she gave him her seat. At the office, she waited nervously outside the manager's room. Then the door opened. The same old man smiled at her from behind the desk. \"We've already met,\" he said kindly. This afternoon, her phone rang. She starts her new job next week."
+  "text": "Last week, Nadia applied for a job at a big design company. Yesterday, the company called her for an interview. Last night, she practised her answers until late. This morning, she woke up early and took a crowded bus across town. An old man with a heavy bag stood near her, so she gave him her seat. At the office, she waited nervously outside the manager's room. Then the door opened. The same old man smiled at her from behind the desk. \"We've already met,\" he said kindly. This afternoon, her phone rang. She starts her new job next week."
  },
  {
   "id": "l2-the-last-train",
@@ -1232,7 +3531,100 @@ export const TEXTS = [
    "this",
    "other"
   ],
-  "text": "Ali ran through the station just before midnight. The last train to Chittagong was still there, so he jumped on. The carriage was dark and empty. That was strange, he thought. The train began to move. Then he heard something. Slow footsteps were coming from the next carriage. They came closer and closer. The door between the carriages opened slowly. A tall man stood there with a torch. \"What are you doing here?\" he asked. \"This train isn't going to Chittagong. It's going to be cleaned. Your train left three minutes ago, from the other platform.\""
+  "text": "Ali ran through the station just before midnight. The last train to Chittagong was still there, so he jumped on. He thought it was strange that the carriage was dark and empty. The train began to move, and then he heard something. Slow footsteps were coming from the next carriage. They came closer and closer. The door between the carriages opened slowly. A tall man stood there with a torch. \"What are you doing here?\" he asked. \"This train isn't going to Chittagong; it's going to be cleaned. Your train left three minutes ago, from the other platform.\""
+ },
+ {
+  "id": "l2-the-lazy-zebra",
+  "title": "The lazy zebra",
+  "level": 2,
+  "kind": "twister",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Hold your tongue close to the ridge behind your top teeth, without touching it, and buzz like a bee. Don't say j: zoo, lazy, busy, reason.",
+  "practice": [
+   "Zara",
+   "zookeeper",
+   "busy",
+   "zoo",
+   "zebra",
+   "Zigzag",
+   "dozes",
+   "zone",
+   "crowds",
+   "buzz",
+   "cousin",
+   "dozen",
+   "noisy",
+   "lazy",
+   "reason",
+   "zigzags",
+   "amazed",
+   "exercise",
+   "noise"
+  ],
+  "text": "Zara is a zookeeper at a busy city zoo. Her favourite animal is a zebra called Zigzag. All day, Zigzag dozes in the zebra zone while crowds buzz around him. One day, Zara's cousin came with a dozen noisy friends. \"Why is this zebra so lazy?\" they asked. \"He isn't lazy,\" said Zara. \"He's waiting for a reason to move.\" So the friends stayed until closing time. The crowds went home, and the zoo was quiet. Suddenly, Zigzag jumped up and raced around in zigzags. The friends were amazed. \"See?\" said Zara. \"He loves exercise. He just hates noise!\""
+ },
+ {
+  "id": "l2-the-magic-bat",
+  "title": "The magic bat",
+  "level": 2,
+  "kind": "story",
+  "target": "he / she + verb with -s",
+  "tip": "With he, she, it or one person, add -s to the verb: Mitu plays, she uses, it looks, her mother laughs. Don't drop that final s.",
+  "practice": [
+   "plays",
+   "uses",
+   "looks",
+   "flies",
+   "comes",
+   "finds",
+   "says",
+   "shows",
+   "laughs",
+   "holds"
+  ],
+  "text": "Every afternoon, Mitu plays cricket in the lane with the boys. She uses an old bat from under her parents' bed. It looks ugly, but the ball flies off it. The boys call it the magic bat. One day, the rubber grip comes loose, and Mitu finds a name under it. It says Nadia, in small, careful letters. That's her mother's name. In the evening, Mitu shows her mother the bat. Her mother laughs and holds it close. \"I won a school final with this bat,\" she says. \"Your grandfather said girls don't play cricket. I proved him wrong.\""
+ },
+ {
+  "id": "l2-the-market-before-dawn",
+  "title": "The market before dawn",
+  "level": 2,
+  "kind": "calm",
+  "target": "short and long vowels (ship / sheep, live / leave, full / fool)",
+  "tip": "Short i is quick and relaxed: big, fish, sits. Long ee is longer, with a smile: green, street, tea. Keep them different, like ship and sheep.",
+  "practice": [
+   "big",
+   "green",
+   "beans",
+   "lift",
+   "quick",
+   "sleepy",
+   "sweeps",
+   "street",
+   "fish",
+   "fills",
+   "leaves",
+   "sits",
+   "sips",
+   "tea",
+   "still"
+  ],
+  "text": "Long before the city wakes, the big market is already busy. Trucks arrive from the villages with green beans, red chillies and sacks of potatoes. Men lift heavy baskets onto their heads and walk with quick, steady steps. A sleepy boy sweeps the street with a long broom. Under a yellow bulb, a fish seller fills a tub with ice. Everything smells of wet leaves and fresh earth. At the corner, an old man sits on a bench and sips his tea. He's seen this scene a thousand times, but he still smiles when the first light comes."
+ },
+ {
+  "id": "l2-the-monkey-and-the-crocodile",
+  "title": "The monkey and the crocodile",
+  "level": 2,
+  "kind": "folktale",
+  "target": "questions: helper verb first",
+  "tip": "Put the helper verb before the person: Would you like, Why are we, can we go, Do you think. Say Why are we stopping, not Why we are stopping.",
+  "practice": [
+   "Would you like",
+   "Why are we",
+   "Why didn't you",
+   "can we go",
+   "Do you think"
+  ],
+  "text": "A monkey often shared mangoes with his friend, a crocodile. One day the crocodile asked, \"Would you like a ride to my home?\" Halfway across the river, he stopped, and the monkey asked, \"Why are we stopping?\" \"My wife wants to eat your heart,\" said the crocodile. The monkey replied, \"Why didn't you tell me before? I left my heart in the tree, so can we go back?\" The crocodile swam back, and the monkey climbed to safety. Then he called down, \"Do you think anyone keeps a heart in a tree?\" Lesson: stay calm and use your head."
  },
  {
   "id": "l2-the-noisy-neighbours",
@@ -1248,7 +3640,69 @@ export const TEXTS = [
    "could you",
    "I'd love"
   ],
-  "text": "\"Hello, I'm Nadia from downstairs. Could I talk to you for a minute?\"\n\"Of course. Is everything all right?\"\n\"I'd like to ask you something. We often hear loud music late in the evening.\"\n\"Oh, I'm so sorry! My son practises the guitar after dinner.\"\n\"I understand, but my baby goes to sleep early. Would you mind asking him to finish by nine?\"\n\"Not at all. And could you tell me if it's still too loud?\"\n\"I will. And I'd love to hear him play one afternoon.\"\n\"Then come on Friday. He'll be happy to have an audience!\""
+  "text": "\"Hello, I'm Nadia from downstairs. Could I talk to you for a minute?\"\n\"Of course. Is everything all right?\"\n\"I'd like to ask you something. We often hear loud music late in the evening.\"\n\"Oh, I'm so sorry; my son practises the guitar after dinner.\"\n\"I understand, but my baby goes to sleep early. Would you mind asking him to finish by nine?\"\n\"Not at all, and could you tell me if it's still too loud?\"\n\"I will, and I'd love to hear him play one afternoon.\"\n\"Then come over on Friday, because he'll love having an audience!\""
+ },
+ {
+  "id": "l2-the-night-coder",
+  "title": "The night coder",
+  "level": 2,
+  "kind": "inspiring",
+  "target": "this morning, last night (time phrases)",
+  "tip": "Say last night, not yesterday night, and this morning, not today morning. Don't put in before last, this or next: last week, next week.",
+  "practice": [
+   "last year",
+   "every night",
+   "some nights",
+   "last month",
+   "last week",
+   "last night",
+   "this morning",
+   "next week"
+  ],
+  "text": "Rina sews shirts in a garment factory all day. Last year, her cousin gave her an old laptop. Every night after work, she watched coding lessons on it. Some nights, she slept only four hours. Last month, she built a website for a tea stall. Last week, a clothes shop asked her for one too. Last night, she finished it at midnight.\n\nThis morning, an email arrived from a software company in Dhaka. They liked her work, and they offered her a job. Her first project starts next week. It's a new website for her old factory."
+ },
+ {
+  "id": "l2-the-phone-in-the-empty-house",
+  "title": "The phone in the empty house",
+  "level": 2,
+  "kind": "suspense",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, touch your top teeth to your lower lip: very, voice, evening. For w, round your lips and keep your teeth away: week, wall, waited, wearing.",
+  "practice": [
+   "away",
+   "week",
+   "watered",
+   "evening",
+   "wall",
+   "very",
+   "waited",
+   "whispered",
+   "voice",
+   "watching",
+   "wearing"
+  ],
+  "text": "Sumon's aunt went away for a week, so he watered the plants in her empty house every evening. On the first evening, the old phone on the wall rang, but it stopped when he walked over. The next evening, it rang again at the very same moment, and again, it stopped.\n\nOn the third evening, Sumon waited beside the phone. When it rang, he grabbed it. \"Who is this?\" he whispered.\n\n\"Why are you whispering?\" said a voice. It was his aunt. \"I'm watching you on the new camera. You forgot the roses. And why are you wearing my slippers?\""
+ },
+ {
+  "id": "l2-news-the-postmans-last-round",
+  "title": "The postman's last round",
+  "level": 2,
+  "kind": "news",
+  "target": "he / she + verb with -s",
+  "tip": "With he or she, add -s to the verb: he rides, he knows, he waits. After sh or ch, the ending is a new syllable: finishes, reaches.",
+  "practice": [
+   "rides",
+   "knows",
+   "stops",
+   "rings",
+   "waits",
+   "reads",
+   "carries",
+   "finishes",
+   "reaches",
+   "finds"
+  ],
+  "text": "Every morning, Hasan rides his old bicycle through a small town near Dhaka. He knows every family by name, and he never forgets a face. He stops at each gate, rings his bell and waits with a smile. If an old woman can't read her letter, he reads it to her. When it rains, he carries the letters inside his shirt. But today, after thirty years, Hasan finishes his very last round. When he reaches the final gate, a girl hands him a heavy bag. Inside, he finds a hundred letters, and every one of them is for him."
  },
  {
   "id": "l2-the-power-cut",
@@ -1264,7 +3718,49 @@ export const TEXTS = [
    "her heart was beating fast",
    "two bright eyes"
   ],
-  "text": "It was late at night, and Tania was alone at home. Suddenly, the lights went out. The fan stopped. Everything was quiet. Then she heard a sound from the kitchen. A slow, scraping sound. She picked up her phone and turned on the torch. Her heart was beating fast. She walked to the kitchen door and looked inside. Two bright eyes looked back at her. It was the neighbour's cat, eating her dinner. Tania didn't know whether to laugh or shout."
+  "text": "It was late at night, and Tania was alone at home. Suddenly, the lights went out. The fan stopped. Everything was quiet. Then she heard a slow, scraping sound from the kitchen. She picked up her phone and turned on the torch. Her heart was beating fast. She walked to the kitchen door and looked inside. Two bright eyes looked back at her. It was the neighbour's cat, eating her dinner. Tania didn't know whether to laugh or shout."
+ },
+ {
+  "id": "l2-the-printer-and-the-boss",
+  "title": "The printer and the boss",
+  "level": 2,
+  "kind": "funny",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, touch your top teeth to your lower lip and blow: fine, file, five, Friday. Ph in phone and ff in off make the same sound.",
+  "practice": [
+   "office",
+   "fine",
+   "file",
+   "off",
+   "five",
+   "found",
+   "afraid",
+   "Friday",
+   "find",
+   "filing",
+   "phone"
+  ],
+  "text": "At Tania's office, the printer worked fine for everyone except the boss. Each time he tried to print a file, it switched off. Five times, a repair man came and found nothing wrong. The staff joked that the printer was afraid of him.\n\nOne Friday, Tania decided to find the real reason. She hid behind a filing cabinet and watched. The boss came to the printer with his phone in his hand. He pulled out the printer's plug, plugged in his phone charger, and pressed print. Then he shouted across the office, \"Who broke the printer again?\""
+ },
+ {
+  "id": "l2-the-surprise-party-plan",
+  "title": "The surprise party plan",
+  "level": 2,
+  "kind": "dialogue",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Make z buzz with your voice on: busy, music, buzzing. Many words spelled with s sound like z too: surprise, reason, cousins, noise, please.",
+  "practice": [
+   "surprise",
+   "busy",
+   "reason",
+   "cousins",
+   "music",
+   "noise",
+   "shoes",
+   "buzzing",
+   "please"
+  ],
+  "text": "Mum's birthday is on Thursday. Let's plan a surprise party!\nThat's a lovely idea, but she's always busy on Thursdays.\nThat's the reason it's perfect. She won't suspect a thing.\nShould we invite our cousins?\nYes, and her friends from work.\nWhat about music?\nSomething soft. The neighbours hate noise.\nAnd who'll keep her busy until the evening?\nDad will. He'll take her shopping for new shoes.\nHold on, my phone is buzzing. It's a message from Mum.\nWhat does it say?\nIt says, \"I love the plan. Please whisper next time. I'm in the kitchen.\""
  },
  {
   "id": "l2-the-tailor-goes-online",
@@ -1272,7 +3768,7 @@ export const TEXTS = [
   "level": 2,
   "kind": "inspiring",
   "target": "present perfect with for and since",
-  "tip": "Use for with a length of time (for forty years) and since with a starting point (since then). Both take has or have plus a past participle.",
+  "tip": "Use for with a length of time (for forty years) and since with a starting point (since then). If it's still true now, use has or have plus a past participle.",
   "practice": [
    "has worked",
    "for",
@@ -1283,7 +3779,128 @@ export const TEXTS = [
    "hasn't had",
    "has learned"
   ],
-  "text": "Karim has worked as a tailor for forty years. He has had the same small shop since he was young. But last year, fewer and fewer customers came. Then his grandson Rafi took photos of Karim's best shirts and put them online. For weeks, nobody bought anything. One day, a woman in Sylhet ordered a shirt for her husband. Since then, orders have come from all over the country. Karim has hired two helpers, and he hasn't had a day off for months. He still can't use the phone, but he has learned one word: \"Delivered.\""
+  "text": "Karim has worked as a tailor for forty years. He has had the same small shop since he was young. But last year, fewer and fewer customers came. Then his grandson Rafi took photos of Karim's best shirts and put them online. For weeks, nobody bought anything. One day, a woman in Sylhet ordered a shirt for her husband. Since then, orders have come from all over the country. Karim has hired two helpers since the summer. He hasn't had a day off for months. He still can't use the phone, but he has learned one word: \"Delivered.\""
+ },
+ {
+  "id": "l2-the-taxi-shortcut",
+  "title": "The taxi shortcut",
+  "level": 2,
+  "kind": "dialogue",
+  "target": "present perfect with for and since",
+  "tip": "Use for with a length of time, like for ten minutes. Use since with a starting point, like since this morning. Both go with have or has: I've driven, we haven't moved.",
+  "practice": [
+   "haven't moved for",
+   "since this morning",
+   "I've driven",
+   "for thirty years",
+   "for ten minutes",
+   "has known"
+  ],
+  "text": "We haven't moved for twenty minutes. Is there a problem?\nYes, sir. A bus has been stuck on the bridge since this morning.\nI have a meeting soon. Do you know a shortcut?\nI've driven a taxi in Dhaka for thirty years. I know every shortcut.\nThen please take one!\nThere's a small road behind the market. Shall I try it?\nYes, please. I've waited long enough.\nNow we've been on this small road for ten minutes, and it's even worse!\nI'm sorry, sir. Every taxi driver in Dhaka has known this shortcut for years."
+ },
+ {
+  "id": "l2-the-tea-stop",
+  "title": "The tea stop",
+  "level": 2,
+  "kind": "story",
+  "target": "past tense endings (worked, started, finished)",
+  "tip": "Say every -ed ending: a t sound in stopped, jumped and laughed, a d sound in turned and climbed, and an extra syllable in started and pointed.",
+  "practice": [
+   "stopped",
+   "jumped",
+   "turned",
+   "started",
+   "dropped",
+   "chased",
+   "laughed",
+   "pointed",
+   "raced",
+   "reached",
+   "climbed",
+   "looked"
+  ],
+  "text": "The train stopped at a station, and Jamal jumped off to buy two cups of tea. He paid, turned around and froze. The train started to move! He dropped the cups and chased it along the platform, but it was too fast. His bag and phone were still on board. The tea seller laughed and pointed at his motorbike. \"Don't worry. The train waits at the next station.\" They raced along the road and reached the train in time. Jamal climbed back into his seat, breathing hard. The old man beside him looked up. \"Where's my tea?\" he asked."
+ },
+ {
+  "id": "l2-the-tortoise-and-the-hare",
+  "title": "The tortoise and the hare",
+  "level": 2,
+  "kind": "folktale",
+  "target": "s and sh",
+  "tip": "For s, keep your tongue behind your teeth and hiss: slow, sun, sound. For sh, push your lips forward: she, short, shade, finish. Sure starts with sh too.",
+  "practice": [
+   "slow",
+   "short",
+   "she",
+   "sunny",
+   "sure",
+   "shot",
+   "shade",
+   "sound",
+   "sun",
+   "rushed",
+   "finish",
+   "smiling"
+  ],
+  "text": "A fast hare always laughed at a slow tortoise because of her short legs. One sunny morning, she said calmly, \"Shall we have a race to the big tree?\" The hare was so sure he'd win that he laughed out loud. He shot ahead, but soon he sat down in the shade and fell asleep. Step by step, the tortoise passed him without making a sound. When the hare woke, the sun was setting, so he rushed to the finish. She was already there, smiling, and all the other animals were cheering. Lesson: slow and steady wins the race."
+ },
+ {
+  "id": "l2-the-two-minute-demo",
+  "title": "The two minute demo",
+  "level": 2,
+  "kind": "speech",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Start small, stock, screen and store straight on the s sound. Don't add a little e or i before it, like istore.",
+  "practice": [
+   "start",
+   "small",
+   "stock",
+   "screen",
+   "store",
+   "scan",
+   "stopped",
+   "slow"
+  ],
+  "text": "Good afternoon, everyone. I only have two minutes, so let's start. Small shop owners lose money every month, because they don't know what's in stock. Our app fixes that. This screen shows you everything in your store. To add a new product, you just scan it with your phone. When stock gets low, the app sends you a message. Here's my favourite part: it also shows the items that never sell. Our first user, Jamal, stopped buying those slow items. He saved a lot of money in his first month. So, stop guessing and start scanning. Thank you."
+ },
+ {
+  "id": "l2-the-unknown-number",
+  "title": "The unknown number",
+  "level": 2,
+  "kind": "suspense",
+  "target": "questions: helper verb first (Where are you going? What do you want?)",
+  "tip": "In a yes or no question, the helper verb comes first: Are you, Did you, Do you. With a question word, it comes second: What do you want?",
+  "practice": [
+   "are you",
+   "did you",
+   "how did",
+   "who are",
+   "what do",
+   "why is",
+   "do you"
+  ],
+  "text": "At midnight, Nadia's phone buzzed with a message from an unknown number. \"Are you awake?\" She didn't reply, but a minute later, another message arrived. \"Did you lock the back door?\"\n\nNadia sat up in bed. How did this person know about her back door? \"Who are you?\" she typed. \"What do you want?\"\n\nThe answer came fast: \"Why is your kitchen light still on?\"\n\nWith shaking hands, she crept to the window and looked out. In the building opposite, her landlady was waving a phone. \"New number,\" said the next message. \"Do you know how expensive electricity is?\""
+ },
+ {
+  "id": "l2-the-village-boat-race",
+  "title": "The village boat race",
+  "level": 2,
+  "kind": "commentary",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Z is a buzzing s. Keep your voice on, like a bee: zero, busy, easy, prize. Don't turn it into a j sound, as in jero.",
+  "practice": [
+   "busy",
+   "noise",
+   "amazing",
+   "prize",
+   "easy",
+   "zooming",
+   "closing",
+   "zero",
+   "crazy",
+   "nose"
+  ],
+  "text": "Welcome to the village boat race on the river! Both banks are busy, and the noise is amazing. This year, the prize is a shiny cup and a fat goat. Red Boat is in front, and its rowers make it look easy. But look, Blue Boat is zooming up on the left! The gap is closing: three metres, two, one, zero! They're level now, and the drums are getting louder. The crowd is going crazy. Blue Boat crosses the line first, by a nose! And oh no, the prize goat is jumping into the river!"
  },
  {
   "id": "l2-the-wedding-photo",
@@ -1302,7 +3919,7 @@ export const TEXTS = [
    "she",
    "saw"
   ],
-  "text": "At Sara's wedding, the photographer wanted one last family photo. Forty people crowded onto the stage. \"Smile, everyone!\" he shouted. Then his camera shut down because the battery was dead. \"Use my phone,\" said the groom. He stood on a chair and held it high. \"Sit still! Show me your teeth!\" he called. An aunt fixed her sari, and an uncle sucked in his stomach. Even the baby looked at the phone. It was the best photo of the night. Sara loved it, but then she saw the problem. The groom wasn't in it."
+  "text": "At Sara's wedding, the photographer wanted one last family photo. Forty people crowded onto the stage. \"Now smile for the camera, everyone,\" he shouted. Then his camera shut down because the battery was dead. \"Use my phone,\" said the groom. He stood on a chair and held it high. \"Sit still and show me your teeth,\" he called. An aunt fixed her sari, and an uncle sucked in his stomach. Even the baby looked at the phone. It was the best photo of the night. Sara loved it, but then she saw the problem. The groom wasn't in it."
  },
  {
   "id": "l2-the-wrong-bus",
@@ -1338,7 +3955,102 @@ export const TEXTS = [
    "smartest",
    "stairs"
   ],
-  "text": "Sumon's mother asked him to order two kilos of onions on a shopping app. He was busy, so he typed fast and pressed the button. An hour later, a delivery man stood at the door, sweating. He had carried four sacks up the stairs. \"Sorry, this is the wrong delivery,\" Sumon said. \"I only ordered two kilos.\" The man showed him the screen. Sumon had ordered twenty. His mother scolded him for an hour. Then the evening news started. Onion prices had doubled that day. Now she sells onions to the neighbours and calls him her smartest son."
+  "text": "Sumon's mother asked him to order two kilos of onions on a shopping app. He was busy, so he typed fast and pressed the button. An hour later, a delivery man stood at the door, sweating. He had carried four sacks up the stairs. \"Sorry, this is the wrong delivery,\" Sumon said. \"I only ordered two kilos.\" The man showed him the screen: Sumon had ordered twenty. His mother scolded him for an hour. Then the evening news started. Onion prices had doubled that day. Now she sells onions to the neighbours and calls him her smartest son."
+ },
+ {
+  "id": "l2-three-thankful-things",
+  "title": "Three thankful things",
+  "level": 2,
+  "kind": "twister",
+  "target": "th (think, three, this, they)",
+  "tip": "Put your tongue tip lightly between your teeth and blow; don't stop the air like a t. Three, thick and think have no voice. This, there and brother buzz.",
+  "practice": [
+   "Thursday",
+   "grandmother",
+   "three",
+   "things",
+   "thankful",
+   "this",
+   "thought",
+   "thunderstorm",
+   "there",
+   "maths",
+   "then",
+   "brother",
+   "without",
+   "thick",
+   "father's",
+   "that's",
+   "anything",
+   "think"
+  ],
+  "text": "Every Thursday, Tania's grandmother asks her the same question. \"What are three things you're thankful for this week?\" Last Thursday, Tania thought about it for a long time. \"The thunderstorm on Monday, because it cancelled our maths test,\" she said. \"Then my brother, because he fixed my bike without being asked. And the thick chocolate cake at my father's birthday.\" Her grandmother nodded. \"That's three. Is there anything else?\" Tania smiled and thought for a moment. \"There's one more, but it isn't a thing. It's you, because you always make me think.\""
+ },
+ {
+  "id": "l2-email-two-left-shoes",
+  "title": "Two left shoes",
+  "level": 2,
+  "kind": "email",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Linking words join your ideas: because gives a reason, so gives a result, and but adds a contrast. Say them clearly and keep going without a stop.",
+  "practice": [
+   "so",
+   "but",
+   "when",
+   "because",
+   "then",
+   "or"
+  ],
+  "text": "Hello, I'm writing about the shoes I ordered last week. I needed them for my cousin's wedding, so I paid for fast delivery. The box came yesterday, and at first, the shoes looked great. But when I tried them on, I found that both were for the left foot. Because the wedding is on Friday, I bought another pair at a local shop. So I'd like a refund. Please send me a return label, and then I'll post the box back. Or, if another customer got two right shoes, maybe we could meet! Thanks for your help, Ali."
+ },
+ {
+  "id": "l2-news-science-fair-winners",
+  "title": "Two winners at the science fair",
+  "level": 2,
+  "kind": "news",
+  "target": "he and she (not mixing them up)",
+  "tip": "Nadia is a girl, so say she and her. Rafi is a boy, so say he and his. Think of the person first, then choose the word.",
+  "practice": [
+   "she used",
+   "he filled",
+   "she wants",
+   "he wants",
+   "her fan",
+   "his pot"
+  ],
+  "text": "A Chittagong school held its science fair on Thursday, and two students shared first prize. Nadia built a small fan that runs on sunlight. She used an old toy motor and a tiny solar panel. Rafi made a plant pot that waters itself. He filled a plastic bottle with water and pushed it upside down into the soil. Nadia said she wants her fan in every classroom. Rafi said he wants his pots on every windowsill. Next year, they plan to enter as one team. His pot will water the plants, and her fan will keep them cool."
+ },
+ {
+  "id": "l2-uncle-knows-everything",
+  "title": "Uncle knows everything",
+  "level": 2,
+  "kind": "funny",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Don't stop before a linking word. Say it as part of the sentence: but most of his answers, so they drop. Say after that as one quick phrase.",
+  "practice": [
+   "but",
+   "because",
+   "then",
+   "so",
+   "after that"
+  ],
+  "text": "Uncle Jamal has an answer for everything, but most of his answers are wrong. Last week, Mitu asked him why the sky is blue. \"Because the sea paints it every morning,\" he said. Then she asked why it rains. \"The clouds get tired, so they drop their water.\" After that, she asked about thunder. \"That's the sky's stomach, because it missed lunch.\"\n\nMitu used all three answers in her science test. The next day, she came home with a big red zero. Uncle Jamal looked at the paper and shook his head. \"That teacher doesn't know anything.\""
+ },
+ {
+  "id": "l2-what-an-api-is",
+  "title": "What an API is",
+  "level": 2,
+  "kind": "explainer",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Don't stop after a linking word. Say it as part of the next idea: so you give, then the waiter, but it still gets.",
+  "practice": [
+   "so",
+   "then",
+   "after that",
+   "but",
+   "because"
+  ],
+  "text": "Imagine you're at a restaurant. You can't walk into the kitchen, so you give your order to the waiter. Then the waiter takes it to the kitchen. After that, he brings your food back to your table. An API works like that waiter. The letters stand for application programming interface. Your weather app doesn't measure the rain itself. It sends a request to a weather service's API. Then the API sends back the forecast. The app never sees the kitchen, but it still gets its food. Developers love APIs because they don't need to build everything themselves."
  },
  {
   "id": "l2-what-i-build",
@@ -1360,6 +4072,154 @@ export const TEXTS = [
    "web"
   ],
   "text": "I'm an AI engineer in Dhaka, and I work mostly with Python. I have seven years of experience, and I've worked for six companies. I've delivered work for teams in four countries: the UK, the USA, the UAE and Bangladesh. Now I work remotely for a company in London, where I build AI features. What kind of features? Things like AI search, and chatbots that find answers in documents. I also keep servers running and write tests. I've built websites and web apps for clients, too. One was a solar shop's website, with a panel for the owner."
+ },
+ {
+  "id": "l2-what-the-cloud-is",
+  "title": "What the cloud is",
+  "level": 2,
+  "kind": "explainer",
+  "target": "th (think, three, this, they)",
+  "tip": "For th, put your tongue lightly between your teeth. Blow air for think, thousands, through. Add your voice for they, these, them.",
+  "practice": [
+   "think",
+   "thousands",
+   "through",
+   "these",
+   "they",
+   "them",
+   "that's"
+  ],
+  "text": "People often say, \"It's in the cloud.\" But what does that mean? The cloud isn't in the sky at all. It's thousands of powerful computers in huge buildings called data centres. Big companies own them, and they rent them to people and businesses. When you save a photo to the cloud, it travels through the internet to one of these computers. Usually, they keep copies in more than one place. Then you can open your photo from your phone, your laptop or any other device. So think of the cloud as somebody else's computers. That's really all it is."
+ },
+ {
+  "id": "l2-who-made-the-light-bulb",
+  "title": "Who made the light bulb?",
+  "level": 2,
+  "kind": "history",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Each linking word has a job: but shows a contrast, so a result, because a reason, and first and then the order of steps. Pause briefly after them.",
+  "practice": [
+   "but",
+   "so",
+   "because",
+   "first",
+   "then"
+  ],
+  "text": "Long ago, people used candles and oil lamps, but they were smoky. So inventors tried to make an electric light for homes. The hard part was the thin thread inside the bulb, because it burned out fast. In America, Thomas Edison and his team tested thousands of materials. First, a cotton thread, baked into carbon, glowed for more than half a day. Then they tried bamboo, and their bulbs lasted for hundreds of hours. In England, Joseph Swan made a working bulb too. So the light bulb wasn't one man's idea, but the work of many patient people."
+ },
+ {
+  "id": "l2-why-software-needs-tests",
+  "title": "Why software needs tests",
+  "level": 2,
+  "kind": "explainer",
+  "target": "short sentences with energy (suspense)",
+  "tip": "Say each short sentence with energy, then stop fully at the full stop. Don't run into the next one: Nothing happens. She taps again.",
+  "practice": [
+   "nothing happens",
+   "she taps again",
+   "it looked safe",
+   "it wasn't",
+   "a test fails"
+  ],
+  "text": "A user taps Pay. Nothing happens. She taps again. Now she has paid twice. Why did this happen? Yesterday, a developer changed one small line of code. It looked safe. It wasn't. This is why software needs tests. A test is a small piece of code that checks other code. One test says: when a user taps Pay once, take the money once. Every time the code changes, the tests can run again automatically. If something breaks, a test fails. The developer fixes it before real users see it. Tests can't catch every bug, but they catch many."
+ },
+ {
+  "id": "l3-the-night-train-1",
+  "title": "The night train, part one",
+  "level": 3,
+  "kind": "series",
+  "target": "long, flowing sentences",
+  "tip": "Keep your voice moving through each long sentence, chunk by chunk: and in the second carriage, but the train jerked forward. Let it fall only at the full stop.",
+  "practice": [
+   "and in the second carriage",
+   "worn soft from reading",
+   "because six silent years",
+   "but the train jerked forward",
+   "and the choice was made for him"
+  ],
+  "text": "The night train to Chittagong left Dhaka at ten, and in the second carriage, an old man named Rahim sat with a cloth bag on his knees. Inside it lay a pair of tiny silver bangles for a baby he had never seen. In his pocket was a letter from his son, Kamal, worn soft from reading: \"Baba, you have a grandson. Please come.\" He had never replied, because six silent years are a hard wall to climb. At the first station, he stood up to leave, but the train jerked forward, and the choice was made for him.",
+  "series": "The night train",
+  "part": 1
+ },
+ {
+  "id": "l3-the-night-train-2",
+  "title": "The night train, part two",
+  "level": 3,
+  "kind": "series",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at each comma, but say phrases like up and down the swaying carriage or every soft word she knew in one smooth breath.",
+  "practice": [
+   "up and down the swaying carriage",
+   "every soft word she knew",
+   "from the dark berth opposite",
+   "low and slow",
+   "within a minute"
+  ],
+  "text": "In the same carriage, a young mother named Nadia was losing a long battle with her baby, Joy, who had been crying since Dhaka. She rocked him, fed him, walked him up and down the swaying carriage, and whispered every soft word she knew, but nothing worked. Around her, tired passengers sighed. Then, from the dark berth opposite, an old voice began to hum, low and slow, a village lullaby. Within a minute, Joy was asleep. \"Thank you,\" Nadia whispered into the darkness. \"My own son cried just like that,\" the voice answered softly, \"a long time ago.\"",
+  "series": "The night train",
+  "part": 2
+ },
+ {
+  "id": "l3-the-night-train-3",
+  "title": "The night train, part three",
+  "level": 3,
+  "kind": "series",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, touch your top teeth to your bottom lip and blow softly. Ph sounds the same, so photo and phoned start with an f sound, never a p.",
+  "practice": [
+   "software",
+   "final",
+   "forgive",
+   "family",
+   "photo",
+   "found",
+   "focus",
+   "phoned",
+   "father",
+   "five"
+  ],
+  "text": "Imran, a software engineer, was fixing a final bug while the carriage slept. Then the old man came over with his phone. \"Forgive me, son. My family sent a photo, and I can't open it.\" Imran found it in a few seconds: a baby in a yellow blanket, with Joy stitched on it in red. The old man touched the screen as if it might break. Imran went back to his code, but he couldn't focus, because he hadn't phoned his father for five months. He typed, \"Baba, are you awake?\" The reply came at once: \"Always, for you.\"",
+  "series": "The night train",
+  "part": 3
+ },
+ {
+  "id": "l3-the-night-train-4",
+  "title": "The night train, part four",
+  "level": 3,
+  "kind": "series",
+  "target": "short sentences with energy",
+  "tip": "Say each short sentence crisply and stop fully at the full stop. The pauses build the fear: Sara's heart raced. Then she stopped.",
+  "practice": [
+   "something shone in his hand",
+   "Sara's heart raced",
+   "then she stopped",
+   "his hand was shaking",
+   "he whispered one word"
+  ],
+  "text": "Sara, a student going home, woke at three and froze. The old man was standing over the sleeping mother's berth. Something shone in his hand. Sara's heart raced. She reached for the alarm chain. Then she stopped. He wasn't stealing anything. He was holding his phone beside the baby's yellow blanket, looking from the photo to the red stitching and back again. His hand was shaking. He whispered one word: \"Joy.\" Then he sat down, holding a pair of tiny silver bangles, and cried without a sound. Sara let go of the chain and pretended to sleep.",
+  "series": "The night train",
+  "part": 4
+ },
+ {
+  "id": "l3-the-night-train-5",
+  "title": "The night train, part five",
+  "level": 3,
+  "kind": "series",
+  "target": "th (think, three, this, they)",
+  "tip": "Put your tongue lightly between your teeth. Use your voice for the, that, other and these. For through, just push air out, with no voice.",
+  "practice": [
+   "the",
+   "that",
+   "other",
+   "there",
+   "these",
+   "through",
+   "their",
+   "with"
+  ],
+  "text": "Just before dawn, at the last station before Chittagong, Kamal climbed aboard to surprise his wife. He found her laughing with an old man who was rocking their baby and humming a lullaby that Kamal hadn't heard since childhood. He stopped. \"Baba?\" Nadia looked from one man to the other. Rahim opened his hand, and there lay a pair of tiny silver bangles. \"I brought these for my grandson,\" he said, through his tears, \"and he's been right here all night.\" Across the aisle, Imran and Sara started to clap, and soon the whole carriage joined in.",
+  "series": "The night train",
+  "part": 5
  },
  {
   "id": "l3-the-old-bookshop-1",
@@ -1429,14 +4289,14 @@ export const TEXTS = [
   "target": "questions: helper verb first",
   "tip": "Put the helper verb before the person: are you, did you, do you, have we, is this. Let your voice rise at the end of a yes or no question.",
   "practice": [
-   "are",
-   "did",
-   "do",
-   "have",
-   "is",
-   "where"
+   "are you",
+   "did you",
+   "do you",
+   "have we",
+   "is this",
+   "where did you"
   ],
-  "text": "On Friday afternoon, the woman with the green umbrella walked in, as she always did, and went straight to the poetry shelf. \"Excuse me,\" Mitu said, \"are you Sara? Did you go to the girls' school by the river?\" The woman turned, her umbrella still dripping, and looked at them in surprise. \"Yes, I did. Why do you ask? Have we met?\" Mitu held out the faded book. \"Is this what you've been looking for?\" The woman opened the cover, saw her own name in a child's careful pencil, and began to tremble. \"Where did you find this?\" she whispered.",
+  "text": "On Friday afternoon, the woman with the green umbrella walked in, as she always did, and went straight to the poetry shelf. \"Excuse me,\" Mitu said, \"are you Sara? Did you go to the girls' school by the river?\" The woman turned, her umbrella still dripping, and looked at them in surprise. \"Yes, I did. Why do you ask? Have we met?\" Mitu held out the faded book. \"Is this what you've been looking for?\" The woman opened the cover, saw her own name in a child's careful handwriting, and began to tremble. \"Where did you find this?\" she whispered.",
   "series": "The old bookshop",
   "part": 4
  },
@@ -1459,6 +4319,96 @@ export const TEXTS = [
   "part": 5
  },
  {
+  "id": "l3-news-a-birthday-for-a-tree",
+  "title": "A birthday for a tree",
+  "level": 3,
+  "kind": "news",
+  "target": "short and long vowels (ship / sheep, live / leave)",
+  "tip": "Hold long vowels longer: green, leaves, meet, field. Keep short ones quick: sit, filled, still. Live and leave must sound different.",
+  "practice": [
+   "green",
+   "leaves",
+   "sit",
+   "beneath",
+   "meet",
+   "live",
+   "leave",
+   "filled",
+   "field",
+   "still"
+  ],
+  "text": "A village near Sylhet held a birthday party this week for its banyan tree, which people believe is over a hundred years old. Its green leaves keep the whole village cool, so children sit beneath it to read, and farmers meet there to eat and talk. On Sunday, families who live nearby, and some who had to leave long ago, filled the field with sweets and a cake shaped like a leaf. The oldest man there climbed it as a boy. In his speech, he joked that the tree is still in better shape than he is."
+ },
+ {
+  "id": "l3-email-a-gentle-payment-reminder",
+  "title": "A gentle payment reminder",
+  "level": 3,
+  "kind": "email",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Say each polite phrase as one smooth chunk, in a warm voice: would you mind, could you, I'd be happy to. Don't stop between the words.",
+  "practice": [
+   "I hope",
+   "would you mind",
+   "I'd be happy to",
+   "could you",
+   "I'd also love to",
+   "many thanks"
+  ],
+  "text": "Hi Emma, I hope you're well, and that the new website is bringing you more customers. I'm writing about the invoice from the start of the month, which was due last Friday, because the payment hasn't arrived yet. I'm sure it's only a small delay, so would you mind checking with your finance team when you have a moment? If the invoice got lost, I'd be happy to send it again, so could you just let me know? I'd also love to hear your plans for the next stage, because I have some ideas you'll like. Many thanks, Mahadi."
+ },
+ {
+  "id": "l3-news-goat-on-the-train",
+  "title": "A goat on the train",
+  "level": 3,
+  "kind": "news",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at each comma, after words like photos, aisle and biscuits, but say phrases like a sleeping businessman and the ticket checker in one breath.",
+  "practice": [
+   "At first",
+   "photos",
+   "aisle",
+   "bag",
+   "biscuits",
+   "station",
+   "motorbike"
+  ],
+  "text": "Passengers on a morning train to Dhaka had an unusual companion on Wednesday, when a young goat jumped aboard at a small station. At first, people laughed and took photos, but the goat walked calmly down the aisle, sniffed every bag, and lay down beside a sleeping businessman. A student shared her biscuits, and a grandmother offered banana leaves. The ticket checker, unsure what else to do, politely asked the goat for its ticket. At the next station, its owner, a farmer who had followed the train on his motorbike, ran onto the platform and paid for the goat's ticket."
+ },
+ {
+  "id": "l3-a-message-to-the-graduates",
+  "title": "A message to the graduates",
+  "level": 3,
+  "kind": "speech",
+  "target": "long, flowing sentences",
+  "tip": "Read each phrase as one smooth unit and pause only at the commas: smiling for photos, faster than any course can follow, be kind on the way up.",
+  "practice": [
+   "smiling for photos",
+   "exciting for a week",
+   "frightening for a month",
+   "faster than any course can follow",
+   "how you treated them",
+   "be kind on the way up"
+  ],
+  "text": "Dear graduates, today you're wearing gowns and smiling for photos, but tomorrow, nobody will tell you what to study next. That freedom will feel exciting for a week and frightening for a month, and that's completely normal. So stay curious, because the world will keep changing faster than any course can follow, and people who keep learning always find their way. And one last thing: in ten years, nobody will remember your marks, but everyone will remember how you treated them, so be kind on the way up. Congratulations, all of you."
+ },
+ {
+  "id": "l3-a-podcast-with-a-young-founder",
+  "title": "A podcast with a young founder",
+  "level": 3,
+  "kind": "interview",
+  "target": "this morning, last night (time phrases)",
+  "tip": "Say this morning and last night, not today morning or yesterday night. Keep each time phrase together: this afternoon.",
+  "practice": [
+   "last year",
+   "this week",
+   "last night",
+   "this morning",
+   "this afternoon",
+   "tonight"
+  ],
+  "text": "Welcome back to the show, and my guest today is Mitu, who started selling handmade jute bags online last year. Mitu, what has this week been like for you? Honestly, it's been wild. Last night, a famous cook shared one of our bags on her page, and by this morning, we had more orders than we usually get in a month. That's wonderful, so what did you do first? This morning, I called my two tailors, and this afternoon we're buying more jute. And what's the plan for tonight? Tonight, I think, I'll finally sleep."
+ },
+ {
   "id": "l3-a-quiet-afternoon",
   "title": "A quiet afternoon",
   "level": 3,
@@ -1474,6 +4424,153 @@ export const TEXTS = [
    "surprised"
   ],
   "text": "On rainy afternoons, Nadia likes to sit in the old library near her office, where the ceiling fans turn slowly and the only sound is the whisper of pages. She chooses a table by the window, opens a thick book about the sea, and reads without once looking at her phone. Outside, rickshaws splash through the puddles, street sellers cover their fruit with plastic, and the sky turns from grey to silver. Inside, time seems to stop. When the librarian finally rings the little bell, Nadia looks up, surprised, and realises that three hours have passed."
+ },
+ {
+  "id": "l3-email-thank-you-miss-sara",
+  "title": "A thank you to Sumi's teacher",
+  "level": 3,
+  "kind": "email",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "Keep s and sh apart. For s, smile and hiss: since, Sunday, sorry. For sh, push your lips forward: she, shy, sharks. Sure and special have sh too.",
+  "practice": [
+   "special",
+   "sure",
+   "shy",
+   "since",
+   "she",
+   "school",
+   "Sunday",
+   "short",
+   "speech",
+   "sharks",
+   "sorry"
+  ],
+  "text": "Dear Miss Sara, I wanted to say thank you, because something special happened at our house this week, and I'm sure it started with you. As you know, Sumi is very shy, and since she started school, she has hardly said a word to anyone outside the family. But on Sunday, she stood on a kitchen chair and gave us all a short speech about sharks, which she'd practised for your class. Now she simply won't stop talking, so thank you, and sorry in advance. With best wishes, Shanta."
+ },
+ {
+  "id": "l3-a-wedding-in-the-village",
+  "title": "A wedding in the village",
+  "level": 3,
+  "kind": "story",
+  "target": "long, flowing sentences",
+  "tip": "Read each long sentence in one smooth flow. Take a small breath at the commas, keep your voice moving, and let it fall only at the full stop.",
+  "practice": [
+   "the whole place glowed with paper lanterns",
+   "the smell of biryani drifted across the pond",
+   "following an old custom",
+   "when it was time to leave",
+   "opened the bag he had carried all evening"
+  ],
+  "text": "When Mitu's cousin got married in their grandmother's village, the whole place glowed with paper lanterns, and the smell of biryani drifted across the pond. Children ran between the banana trees in bright clothes. Following an old custom, Mitu and her friends hid the groom's shoes under a pile of cushions, hoping he would pay to get them back. When it was time to leave, the groom smiled, opened the bag he had carried all evening, and put on a second pair of shoes. His mother, it turned out, had been to a few village weddings before."
+ },
+ {
+  "id": "l3-ada-lovelace-the-first-programmer",
+  "title": "Ada Lovelace, the first programmer",
+  "level": 3,
+  "kind": "history",
+  "target": "linking words (because, so, but, then, after that)",
+  "tip": "Each linking word shows a connection: because gives a reason, so a result, but and while a contrast, and that's why a conclusion. Keep your voice moving through them.",
+  "practice": [
+   "because",
+   "so",
+   "but",
+   "that's why",
+   "while"
+  ],
+  "text": "Ada Lovelace, the daughter of the poet Lord Byron, never knew her father, because he left when she was a baby. Her mother made her study maths and science, so Ada grew up loving numbers and machines. At seventeen, she met Charles Babbage, an inventor who designed calculating machines. His Analytical Engine was never built, but in her notes on it, Ada showed step by step how it could calculate a series of numbers. That's why she's often called the first computer programmer. While others saw only a calculator, she imagined that such machines might one day make music."
+ },
+ {
+  "id": "l3-review-a-cooking-class",
+  "title": "Ali's review: a cooking class",
+  "level": 3,
+  "kind": "review",
+  "target": "linking words",
+  "tip": "Linking words show how ideas connect: because gives a reason, although and however show a contrast, so shows a result, and as long as sets a condition.",
+  "practice": [
+   "because",
+   "so",
+   "while",
+   "until",
+   "However",
+   "as long as"
+  ],
+  "text": "Auntie Rina's Saturday class promises that anyone can cook perfect biryani in three hours. Although I was doubtful, I signed up because my rice usually turns into glue. The class was small, so she had time for everyone, and while the chicken was cooking, she shared her secrets, like frying the onions slowly until they turn golden. However, the kitchen was so hot that I nearly melted, and the class ran an hour late. Still, my biryani was the best I've ever made, so I'd recommend it, as long as you wear light clothes."
+ },
+ {
+  "id": "l3-asifs-diary-a-frustrating-friday",
+  "title": "Asif's diary: a frustrating Friday",
+  "level": 3,
+  "kind": "diary",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, rest your top teeth on your lower lip and blow softly: five, file, coffee, laugh. Your lips stay open, so it never sounds like p.",
+  "practice": [
+   "Friday",
+   "office",
+   "five",
+   "full",
+   "fighting",
+   "form",
+   "failing",
+   "file",
+   "coffee",
+   "forum",
+   "finally",
+   "friend",
+   "laugh",
+   "funny"
+  ],
+  "text": "It's Friday night, and I've just come home from the office after five full hours of fighting a single bug. The login form kept failing, so I changed file after file, drank four cups of coffee, and read every forum post I could find. Finally, a friend from the next desk looked at my screen for a few seconds and started to laugh. For five hours, I'd been fixing a copy of the file that the app never even used. One day I'll find it funny, but not tonight."
+ },
+ {
+  "id": "l3-the-last-over",
+  "title": "Cricket: the last over",
+  "level": 3,
+  "kind": "commentary",
+  "target": "short sentences with energy",
+  "tip": "Say each short sentence in one quick breath, then stop sharply at the full stop. The tiny pauses build the drama: He bowls. That's four!",
+  "practice": [
+   "he bowls",
+   "that's four",
+   "he takes it",
+   "but wait",
+   "that's six",
+   "one run",
+   "they turn"
+  ],
+  "text": "Here we go, the last over of the final, and Hill Town need twelve runs from six balls, with only one wicket left. Kamal runs in. He bowls. Sami swings hard, and that's four! Then Sami lifts the next ball high toward the boundary, where Jamil is waiting underneath it with safe hands. He takes it! But wait. Jamil is staring at his feet, because his heel is touching the rope. That's six! Two needed now. Kamal bowls. Sami hits it into the gap. One run. They turn. Two! Hill Town win the cup!"
+ },
+ {
+  "id": "l3-dinner-with-the-boss",
+  "title": "Dinner with the boss",
+  "level": 3,
+  "kind": "funny",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Say could you and would you smoothly, almost like \"coodja\" and \"woodja\". After would you mind, use the -ing form: would you mind talking.",
+  "practice": [
+   "would you like",
+   "I'd love",
+   "could you",
+   "excuse me",
+   "would you mind",
+   "I'd really like"
+  ],
+  "text": "When Imran invited his new boss to dinner, the whole family spoke in their most polite voices. \"Would you like some more rice?\" Imran's wife asked. \"Thank you, I'd love some,\" the boss replied. \"Could you pass the fish curry, please?\" Everything went perfectly until little Riya, who was six, put down her spoon and studied the guest with great interest. \"Excuse me, sir,\" she said, \"would you mind talking for two hours without breathing? Daddy says you do it in every meeting, and I'd really like to see it.\""
+ },
+ {
+  "id": "l3-evening-at-the-ferry-ghat",
+  "title": "Evening at the ferry ghat",
+  "level": 3,
+  "kind": "calm",
+  "target": "long, flowing sentences",
+  "tip": "Take a breath before each long sentence, then let it flow. Pause briefly at commas, but keep your voice moving until the full stop.",
+  "practice": [
+   "the way the river itself moves",
+   "while porters carry sacks of rice",
+   "Along the bank",
+   "deep and long",
+   "closes quietly behind it"
+  ],
+  "text": "At the ferry ghat, evening arrives slowly, the way the river itself moves, without any hurry. The last ferry sits low in the water, while porters carry sacks of rice up the plank and passengers settle on the deck. Along the bank, a tea seller lights his small stove, a boatman ties up his boat, and children skip flat stones across the water. When the horn finally sounds, deep and long, the ferry pulls away, and the brown water closes quietly behind it. Soon only the tea seller remains, pouring the first cup of the night for himself."
  },
  {
   "id": "l3-evening-by-the-lake",
@@ -1513,16 +4610,214 @@ export const TEXTS = [
   "level": 3,
   "kind": "about",
   "target": "s at the start (school, speak, start)",
-  "tip": "Start the s sound straight away, with no vowel before it: store, slow, start, spend, stuck. Say store, not istore.",
+  "tip": "Start the s sound straight away, with no vowel before it: slow, slightly, starts, specific, step, store. Say store, not istore.",
   "practice": [
    "store",
    "slow",
    "slightly",
-   "start",
-   "spend",
-   "stuck"
+   "starts",
+   "specific",
+   "step"
   ],
-  "text": "ApplyFuel is an AI product that I designed, built and launched alone, and it's live on the Chrome Web Store. It's a Chrome extension that helps people apply for jobs. Applying can be slow, because every job needs a slightly different CV, a new cover letter, and answers to a long form. With ApplyFuel, you start by opening a job post, and the extension reads it for you. Then it helps you write the CV, the cover letter and the answers for the form, so you spend less time stuck on each application."
+  "text": "ApplyFuel is a Chrome extension that helps people apply for jobs. Applying can be slow, because you often need a slightly different CV for each job, plus a cover letter and answers for an application form. The extension starts by reading the job post for you. Then it helps you write the CV, the cover letter and the answers, all for that specific job. It's an AI product that I designed, built and launched alone, from the first step to the last, and it's live on the Chrome Web Store."
+ },
+ {
+  "id": "l3-fog-on-the-river",
+  "title": "Fog on the river",
+  "level": 3,
+  "kind": "suspense",
+  "target": "he / she + verb with -s",
+  "tip": "With he, she or it, the verb takes -s: stands, sits, lifts, hears. After s, z or sh sounds, the ending adds a syllable: closes, hushes.",
+  "practice": [
+   "closes",
+   "stands",
+   "stares",
+   "hushes",
+   "hears",
+   "slides",
+   "sits",
+   "lifts",
+   "grins",
+   "asks",
+   "stays"
+  ],
+  "text": "Halfway across the river, the ferry slows, the engine coughs twice, and a thick white fog closes around the boat. Nabil stands at the rail and stares into nothing. Below him, a baby cries, and its mother hushes it softly. Then Nabil hears something: the slow splash of oars, coming closer. Nobody moves. A yellow light appears, swinging left and right, and a narrow boat slides out of the fog. An old man sits in it, wrapped in a shawl. He lifts a kettle and grins. \"Hot tea, anyone?\" he asks. \"This fog stays till morning, and so do I.\""
+ },
+ {
+  "id": "l3-gutenbergs-printing-press",
+  "title": "Gutenberg's printing press",
+  "level": 3,
+  "kind": "history",
+  "target": "long, flowing sentences",
+  "tip": "Read each long sentence as one smooth line: take a quick breath at the commas, keep your voice up, and let it fall only at the full stop.",
+  "practice": [
+   "before",
+   "so",
+   "then",
+   "that",
+   "but",
+   "within"
+  ],
+  "text": "Before the printing press, most books in Europe were copied by hand, letter by letter, so they were rare and expensive. In the fourteen hundreds, a German craftsman, Johannes Gutenberg, found a faster way. He made small metal letters that could be arranged into words, inked, pressed onto paper, and then used again. Printers in China and Korea had used this idea, called movable type, centuries earlier, but Gutenberg's system worked so well that print shops soon opened across Europe. Within a few decades, books were cheaper, ideas travelled faster than ever, and more ordinary people learned to read."
+ },
+ {
+  "id": "l3-how-a-chatbot-answers",
+  "title": "How a chatbot answers you",
+  "level": 3,
+  "kind": "explainer",
+  "target": "long, flowing sentences",
+  "tip": "Take a breath before each long sentence, keep your voice up at the commas, and let it fall only at the full stop.",
+  "practice": [
+   "as many people imagine",
+   "small pieces called tokens",
+   "one piece at a time",
+   "until the answer is complete",
+   "rather than looking up facts"
+  ],
+  "text": "When you ask an AI chatbot a question, it doesn't search a giant list of ready answers, as many people imagine. Instead, it uses a language model, trained on a huge amount of text to learn how words usually follow each other. It breaks your question into small pieces called tokens, then predicts a likely next piece, adds it, and repeats, one piece at a time, until the answer is complete. Because it predicts words rather than looking up facts, it can sound perfectly confident and still be wrong. That's why engineers often connect it to real documents."
+ },
+ {
+  "id": "l3-how-a-website-reaches-your-phone",
+  "title": "How a website reaches your phone",
+  "level": 3,
+  "kind": "explainer",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Read each phrase between commas as one smooth unit, and pause only at the commas: through the mobile tower, along cables under streets.",
+  "practice": [
+   "like an address book",
+   "through the mobile tower",
+   "along cables under streets",
+   "also in small packets",
+   "draws the page on your screen"
+  ],
+  "text": "When you type a website's name, a lot happens in a second or two. First, your phone asks a system called DNS, which works like an address book, to turn that name into a number, the server's address. Then your request travels as packets of data, through the mobile tower, along cables under streets, and sometimes under the ocean, until it reaches the server. The server sends the page back, also in small packets. Your phone reassembles them, and the browser reads the code and draws the page on your screen, as if by magic."
+ },
+ {
+  "id": "l3-how-to-give-a-short-presentation",
+  "title": "How to give a short presentation",
+  "level": 3,
+  "kind": "howto",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at each comma, but keep phrases like with a simple plan and in front of an honest friend together, with no stop inside.",
+  "practice": [
+   "with a simple plan",
+   "with big words and simple pictures",
+   "in front of an honest friend",
+   "on the day itself",
+   "arrive early",
+   "test the screen"
+  ],
+  "text": "A short presentation feels scary, but with a simple plan, anyone can give a good one. First, decide the one idea you want people to remember, and build everything around it. Then make a few slides, with big words and simple pictures, because people can't read and listen at once. Next, practise out loud three times, ideally in front of an honest friend. After that, on the day itself, arrive early, test the screen, and breathe slowly before you begin. Finally, when you finish, don't mumble \"so, yeah, that's it\"; simply stop, smile, and ask for questions."
+ },
+ {
+  "id": "l3-how-to-make-a-simple-budget",
+  "title": "How to make a simple budget",
+  "level": 3,
+  "kind": "howto",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Buzz like a bee for z: zero, easy, reason, choose. The s in bills, savings, those and rides also sounds like z.",
+  "practice": [
+   "reason",
+   "easy",
+   "bills",
+   "choose",
+   "savings",
+   "because",
+   "zero",
+   "surprised",
+   "those",
+   "rides"
+  ],
+  "text": "A budget sounds boring, but it's easy, and the reason it works is simple: you stop guessing where your money goes. First, write down your income for the month. Then list the bills you can't avoid, like rent, electricity and internet. Next, choose an amount for savings and put it aside first, because savings left for later usually disappear. After that, split what's left across food, transport and small pleasures. Finally, give every taka a job until the total reaches zero, and don't be surprised when you see what those rickshaw rides really cost."
+ },
+ {
+  "id": "l3-how-to-prepare-for-a-job-interview",
+  "title": "How to prepare for a job interview",
+  "level": 3,
+  "kind": "howto",
+  "target": "time phrases (this week, next Monday, on Sunday night)",
+  "tip": "Don't put on before this, next or every: this week, next Monday, every evening. But use on with a day: on Sunday night.",
+  "practice": [
+   "next Monday",
+   "this week",
+   "every evening",
+   "Sunday afternoon",
+   "Sunday night",
+   "Monday morning"
+  ],
+  "text": "If your interview is next Monday, don't wait until Sunday night, because good preparation takes a few calm days. First, spend this week reading about the company, so you can ask a smart question at the end. Then, every evening, practise your answers out loud, especially \"Tell me about yourself.\" Next, on Sunday afternoon, iron your shirt, pack your bag and plan your route. After that, go to bed early on Sunday night. Finally, on Monday morning, eat a proper breakfast, leave early, and remember: they invited you because they already like what they've seen."
+ },
+ {
+  "id": "l3-joys-diary-my-first-freelance-client",
+  "title": "Joy's diary: my first freelance client",
+  "level": 3,
+  "kind": "diary",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Say could you, would you mind and I'd like smoothly, as one soft unit. After would you mind, use the -ing form: would you mind making.",
+  "practice": [
+   "could you please",
+   "would you mind",
+   "I'd like",
+   "could I",
+   "would you like"
+  ],
+  "text": "Today I finished my first freelance project, a website for a sweet shop in Chittagong, and the owner sent me the most polite messages I've ever received. Every morning brought a request like, \"Could you please make the sweets look more delicious?\" Another day, it was, \"Would you mind making the logo a little bigger?\" Soon I was writing the same way: \"I'd like to show you two options,\" or \"Could I send the final version tonight?\" This evening, he paid in full and asked, \"Would you like to build a website for my son's shop too?\""
+ },
+ {
+  "id": "l3-linas-diary-my-first-talk-in-english",
+  "title": "Lina's diary: my first talk in English",
+  "level": 3,
+  "kind": "diary",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at each comma, then say the next phrase in one smooth piece, like above a coffee shop. Never stop in the middle of a phrase.",
+  "practice": [
+   "tonight",
+   "above a coffee shop",
+   "for the first minute",
+   "slowed down",
+   "took a breath",
+   "smiled shyly"
+  ],
+  "text": "Tonight, in a small room above a coffee shop, I gave my first talk in English to forty developers. My hands were shaking so badly that I could hardly hold the microphone. For the first minute, I spoke too fast, rushing through my words as if someone were chasing me. Then I remembered my teacher's advice, so I slowed down, took a breath at every comma, and let each idea land before moving on. When it was over, a student walked up to me, smiled shyly, and asked how I had learned to speak so calmly."
+ },
+ {
+  "id": "l3-negotiating-a-project-price",
+  "title": "Negotiating a project price",
+  "level": 3,
+  "kind": "real",
+  "target": "polite phrases (could you, would you mind, I'd like)",
+  "tip": "Say each polite phrase as one smooth unit, with no stop inside: would you mind, could you tell me, I'd be happy to. They soften a firm point.",
+  "practice": [
+   "you'd like",
+   "I'd like",
+   "Would you mind",
+   "We could",
+   "Could you tell me",
+   "I'd be happy"
+  ],
+  "text": "Thank you for sharing your budget, and I understand that you'd like to keep costs low. I'd like to be honest, though: the full project, with the online shop, the payments and the admin panel, takes about six weeks of work. Would you mind if I suggested another option? We could start with a smaller first version, just the shop and the payments, which fits your budget, and add the admin panel next month. Could you tell me which features matter most to your customers? If that sounds good, I'd be happy to send a new quote today."
+ },
+ {
+  "id": "l3-omars-diary-back-in-the-village",
+  "title": "Omar's diary: back in the village",
+  "level": 3,
+  "kind": "diary",
+  "target": "short and long vowels (ship / sheep, live / leave, full / fool)",
+  "tip": "Hold the long ee a little longer: leave, feet, sheep, sleep. Keep the short i quick and relaxed: lived, filled, village. Full is short too, not fool.",
+  "practice": [
+   "lived",
+   "leave",
+   "feels",
+   "feet",
+   "filling",
+   "sheep",
+   "eating",
+   "filled",
+   "full",
+   "sleep",
+   "week"
+  ],
+  "text": "I've lived in Dhaka for ten years, but every winter I leave the city for this quiet village, where even the air feels clean. This morning, I sat on the riverbank with my feet in the water. Children were filling buckets, and a few sheep were eating the grass. At lunch, my aunt filled my plate three times, and when I said I was full, she just laughed and filled it again. Tonight I'll sleep deeply, but in a week I'll have to leave, and that's the part I never get used to."
  },
  {
   "id": "l3-on-patience",
@@ -1542,12 +4837,96 @@ export const TEXTS = [
   "text": "Patience isn't the same as waiting. Anyone can wait, but patience is how you behave while you wait. You need it when you're stuck in Dhaka traffic, learning a new skill, or watching a small business grow, month after month. We often want results today, and when they don't come, we give up too early. Yet most good things, like trust, health and fluent English, grow quietly, a little every day, long before anyone notices. So the next time you feel restless, take a breath, keep going, and remember that slow progress is still progress."
  },
  {
+  "id": "l3-pitching-to-the-bakery",
+  "title": "Pitching to the bakery",
+  "level": 3,
+  "kind": "speech",
+  "target": "v and w",
+  "tip": "For v, touch your top teeth to your lower lip: very, view, save. For w, round your lips and keep your teeth away: website, without, work.",
+  "practice": [
+   "wonderful",
+   "waited",
+   "website",
+   "very",
+   "valuable",
+   "view",
+   "without",
+   "waiting",
+   "save",
+   "every",
+   "evening",
+   "whenever",
+   "want",
+   "work"
+  ],
+  "text": "Thank you for having us, and for the wonderful cake you served while we waited. We believe a website will do three very valuable things for your bakery. First, it will let customers view your cakes online and order them without waiting in a queue. Second, it will save your staff from answering the same questions on the phone every evening. Third, we'll give you a simple way to change your prices yourself, whenever you want, without calling us. Yes, you won't need us very often, and honestly, we think that's how a good website should work."
+ },
+ {
+  "id": "l3-practising-in-the-bathroom",
+  "title": "Practising in the bathroom",
+  "level": 3,
+  "kind": "funny",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at each comma, but say each phrase in one breath: for a week before his job interview, a quiet woman with tired eyes.",
+  "practice": [
+   "for a week before his job interview",
+   "every morning",
+   "his biggest mistake",
+   "a quiet woman with tired eyes",
+   "in five years"
+  ],
+  "text": "For a week before his job interview, Karim practised his answers in the bathroom every morning, loudly, because the tiles made him sound confident. He introduced himself, listed his strengths, and described his biggest mistake. On the big day, he walked into the office and smiled at the manager, a quiet woman with tired eyes. Before he could speak, she raised her hand. \"You're a fast learner, your weakness is impatience, and in five years, you'd like to lead a team,\" she said. \"I live upstairs. The job is yours, if you stop practising at six in the morning.\""
+ },
+ {
+  "id": "l3-rahims-rooftop-lemon-tree",
+  "title": "Rahim's rooftop lemon tree",
+  "level": 3,
+  "kind": "twister",
+  "target": "r and l (right, light, road, load)",
+  "tip": "For l, touch the ridge behind your top teeth with your tongue tip. For r, pull your tongue back so it touches nothing, and don't tap it: lemon, roots, roll.",
+  "practice": [
+   "rooftop",
+   "lemon",
+   "tree",
+   "rewarded",
+   "bright",
+   "yellow",
+   "fruit",
+   "curled",
+   "little",
+   "lemons",
+   "fell",
+   "early",
+   "roots",
+   "rot",
+   "read",
+   "article",
+   "tried",
+   "liquid",
+   "relaxing",
+   "roll",
+   "Lily",
+   "solved",
+   "lying",
+   "flat",
+   "floor",
+   "clay",
+   "blocked",
+   "laughed",
+   "cried",
+   "cleared",
+   "rainy",
+   "loaded"
+  ],
+  "text": "For years, Rahim's rooftop lemon tree had rewarded him with bright yellow fruit. But this spring, the leaves curled, the little lemons fell early, and the roots began to rot. He read article after article, tried liquid fertiliser, and even played relaxing music to it, which made his neighbours roll their eyes. In the end, his granddaughter Lily solved the mystery by lying flat on the floor and pointing under its clay pot, where the drainage hole was blocked. Rahim laughed until he cried, cleared the hole, and by the rainy season the tree was loaded with lemons again."
+ },
+ {
   "id": "l3-rain-in-the-city",
   "title": "Rain in the city",
   "level": 3,
   "kind": "calm",
   "target": "long, flowing sentences",
-  "tip": "Let each phrase flow as one unit and pause only at the commas: just after sunset, came down hard, moved slowly through it.",
+  "tip": "Keep each phrase in one smooth breath, like just after sunset or moved slowly through it. Pause briefly at commas and a little longer at full stops.",
   "practice": [
    "just after sunset",
    "came down hard",
@@ -1558,12 +4937,51 @@ export const TEXTS = [
   "text": "The rain started just after sunset, while Mitu was standing at her window. At first it was soft, only a few drops on the glass, and then it came down hard. The streets filled with water, the rickshaws moved slowly through it, and people ran under shop roofs and waited there, laughing and shaking their umbrellas. The smell of wet earth drifted into the room. Mitu made a cup of tea, turned off her laptop, and just listened. Some evenings aren't for work. They're for watching the rain."
  },
  {
+  "id": "l3-review-a-beach-hotel",
+  "title": "Sara's review: a hotel in Cox's Bazar",
+  "level": 3,
+  "kind": "review",
+  "target": "short and long vowels",
+  "tip": "Stretch the long vowels in beach, sea, clean and pool. Keep the short ones quick in sits, ship, fill and full. Ship and sheep are different words.",
+  "practice": [
+   "sits",
+   "beach",
+   "sea",
+   "ship",
+   "clean",
+   "fill",
+   "pool",
+   "full",
+   "needs",
+   "book"
+  ],
+  "text": "The Sleepy Crab Hotel sits right on the beach in Cox's Bazar, and from my window I could see the sea and a big ship far away. The rooms are clean and quiet, the beds are soft, and I slept better there than I do at home. The friendly staff fill your glass with fresh lime juice before you even ask. My only complaint is the pool, which looked full in the photos but was empty all week for repairs. Still, with the sea this close, who really needs a pool? I'd stay again, but check before you book."
+ },
+ {
+  "id": "l3-ship-or-sheep",
+  "title": "Ship or sheep",
+  "level": 3,
+  "kind": "dialogue",
+  "target": "short and long vowels (ship / sheep, live / leave, full / fool)",
+  "tip": "Keep the short i quick and relaxed: ship, still, rich. Stretch the long ee with a small smile: sheep, teams, reach. The difference changes the word.",
+  "practice": [
+   "still",
+   "ship",
+   "quickly",
+   "sheep",
+   "reach",
+   "rich",
+   "teams"
+  ],
+  "text": "We've been here for an hour, Nadia, so let's choose a name for the app. I still like Ship, because it helps small teams ship their work quickly.\nSheep? Why would we name our app after a farm animal?\nNot sheep, ship, with a short sound, the kind that sails.\nSorry. Then what about Reach? It sounds strong and simple.\nRich? That sounds like a banking app.\nReach, with a long sound, as in reaching a goal!\nWe can't even hear each other, so let's call it Sheep, put a cute sheep on the logo, and go to lunch."
+ },
+ {
   "id": "l3-small-steps",
   "title": "Small steps",
   "level": 3,
   "kind": "thought",
   "target": "pausing at commas, not inside phrases",
-  "tip": "Pause only at the commas. Say each chunk as one smooth unit: in small steps, then one day, in the middle of a normal conversation.",
+  "tip": "Pause at commas and full stops, never inside a phrase. Say each chunk as one smooth unit: in small steps, then one day, in the middle of a normal conversation.",
   "practice": [
    "in small steps",
    "you fix it",
@@ -1573,6 +4991,62 @@ export const TEXTS = [
    "every day"
   ],
   "text": "Nobody becomes fluent in one day. It happens slowly, in small steps, and most of those steps feel boring. You read a little out loud, you make the same mistake again, you fix it, and you try once more. Then one day, in the middle of a normal conversation, you notice something: you're not searching for words anymore. They're just there, ready, the way they are in your own language. That moment doesn't come from talent. It comes from showing up every day, even when you don't feel like it."
+ },
+ {
+  "id": "l3-stone-soup",
+  "title": "Stone soup",
+  "level": 3,
+  "kind": "folktale",
+  "target": "s at the start",
+  "tip": "Start straight on the s, with no little vowel before it: stone, not istone. Try stranger, small, stir, spread and street.",
+  "practice": [
+   "stranger",
+   "stopped",
+   "small",
+   "square",
+   "smooth",
+   "stone",
+   "stir",
+   "smiled",
+   "spices",
+   "spread",
+   "street"
+  ],
+  "text": "A hungry stranger stopped in a small village, but every door stayed shut, and people said they had nothing to spare. So he lit a fire in the square, set a pot of water on it, dropped in a smooth stone and began to stir. When a curious boy asked what he was making, the stranger smiled: \"Stone soup, but it tastes better with onions.\" Someone brought onions, someone brought rice, spices and salt, and soon a delicious smell spread down every street. That night, the whole village ate together. Lesson: when everyone shares a little, there's enough for all."
+ },
+ {
+  "id": "l3-sumons-startup-speech",
+  "title": "Sumon's startup speech",
+  "level": 3,
+  "kind": "twister",
+  "target": "s at the start (school, speak, start)",
+  "tip": "Start the hiss at once, tongue just behind your top teeth, and slide straight into the next sound: station, not istation. Never add a vowel before the s.",
+  "practice": [
+   "student",
+   "smart",
+   "small",
+   "street",
+   "station",
+   "stock",
+   "speak",
+   "startup",
+   "stomach",
+   "slides",
+   "strategy",
+   "structure",
+   "scale",
+   "stumbled",
+   "stood",
+   "starting",
+   "slowly",
+   "stepped",
+   "stage",
+   "smiled",
+   "spoke",
+   "smoothly",
+   "strictest"
+  ],
+  "text": "Sumon was a shy student with a smart idea: a small app to help street sellers at the station keep track of their stock. Then he was invited to speak at a startup event, and his stomach sank. His slides were full of words like strategy, structure and scale, the words he always stumbled over. So every evening he stood at the mirror, starting each word slowly with a clean hiss and no extra vowel. On the day, he stepped onto the stage, smiled, and spoke so smoothly that the strictest investor in the room stood up to clap."
  },
  {
   "id": "l3-tea-garden-sunrise",
@@ -1597,7 +5071,7 @@ export const TEXTS = [
   "level": 3,
   "kind": "about",
   "target": "long, flowing sentences",
-  "tip": "Read each long sentence in one steady flow and breathe only at the commas: based in Dhaka, mostly in Python, all on my own.",
+  "tip": "Read each long sentence in one steady flow. Breathe at full stops, or at a comma if you need to, never inside phrases like based in Dhaka or mostly in Python.",
   "practice": [
    "based in Dhaka",
    "working remotely",
@@ -1607,6 +5081,27 @@ export const TEXTS = [
    "all on my own"
   ],
   "text": "I'm an AI engineer based in Dhaka, and right now I build AI features for a company in London, working remotely. I have seven years of experience building backend software, mostly in Python, and I've worked for six companies, with teams in the UK, the USA, the UAE and Bangladesh. At one of those companies, I led a team of seven engineers. My degree is in Computer Science and Engineering, from a university in Dhaka, and I graduated with first class honours. I also designed, built and launched an AI product called ApplyFuel, all on my own."
+ },
+ {
+  "id": "l3-the-tennis-tie-break",
+  "title": "Tennis: the tie break",
+  "level": 3,
+  "kind": "commentary",
+  "target": "th (think, three, this, they)",
+  "tip": "Put the tip of your tongue between your teeth. Blow air for three, third and thousands; add your voice for this, though and then. Never say t or d.",
+  "practice": [
+   "third",
+   "three",
+   "this",
+   "then",
+   "throws",
+   "thundering",
+   "though",
+   "both",
+   "breathing",
+   "thousands"
+  ],
+  "text": "It's a tie break in the third set, and after three long hours in the heat, this is match point for Sara. Her opponent, Emma, bounces the ball three times, then throws it high and hits a thundering serve. Sara gets her racket on it, though, and they're into a long rally, both of them breathing hard. Then Emma tries a drop shot, but the ball clips the net, sits on top for a moment, and falls back on her own side. Sara has done it, and the thousands in the stands are on their feet!"
  },
  {
   "id": "l3-the-angry-customer",
@@ -1641,7 +5136,7 @@ export const TEXTS = [
    "noise",
    "is"
   ],
-  "text": "Admit it, Ali. Dhaka is the best city in Bangladesh. It's busy, it's exciting, and you can find anything at any hour.\n\nBusy? Karim, your roads are so full that people grow old waiting at one signal. Chittagong has hills, a cool sea breeze and air you can actually breathe.\n\nBut we have the best food, the biggest jobs and all my cousins.\n\nYour cousins are the reason I can't sleep when I visit. The noise never stops.\n\nThen why do you visit every winter?\n\nBecause, my friend, Old Dhaka biryani is worth the noise. Don't tell anyone in Chittagong."
+  "text": "Admit it, Ali. Dhaka is the best city in Bangladesh. It's busy, it's exciting, and you can find anything at any hour.\n\nBusy? Karim, your roads are so full that people grow old waiting at one signal. Chittagong has hills, a cool sea breeze and air you can actually breathe.\n\nBut we have the best food, the most jobs and all my cousins.\n\nYour cousins are the reason I can't sleep when I visit. The noise never stops.\n\nThen why do you visit every winter?\n\nBecause, my friend, Old Dhaka biryani is worth the noise. Don't tell anyone in Chittagong."
  },
  {
   "id": "l3-the-cat-in-the-meeting",
@@ -1663,6 +5158,63 @@ export const TEXTS = [
    "laughed"
   ],
   "text": "On Mondays, Sumon hosted his finance team's online meeting, a long, serious hour of figures where nobody ever laughed. This Monday, as the boss was explaining why profits had fallen, a fluffy grey face filled everyone's screen. It was Biscuit, Sumon's cat, looking for the warmest spot in the flat. Sumon pushed him off, but Biscuit came back and walked slowly across the keyboard. The screen went black. Biscuit had ended the meeting for everyone. Then five messages arrived from his team: \"Please buy that cat some fish.\" A sixth came from the boss: \"Make it a big fish.\""
+ },
+ {
+  "id": "l3-the-marathon-finish",
+  "title": "The city marathon finish",
+  "level": 3,
+  "kind": "commentary",
+  "target": "long, flowing sentences",
+  "tip": "Read a long sentence in small groups of words, breathe quickly at the commas, and keep your voice moving forward until the full stop.",
+  "practice": [
+   "past old markets",
+   "busy bridges",
+   "on the left",
+   "who trains before work",
+   "one step",
+   "then two",
+   "with every stride"
+  ],
+  "text": "After two hours on the streets of Dhaka, past old markets, busy bridges and cheering crowds, the two leaders are turning into the final straight together. On the left is Kabir, a bus conductor who trains before work, and on the right is Tom, last year's champion, who suddenly looks tired. Kabir is pulling ahead now, one step, then two, and the noise from the crowd grows louder with every stride he takes. He crosses the line and falls to his knees. The first hand that reaches down to help him up is Tom's."
+ },
+ {
+  "id": "l3-the-code-review",
+  "title": "The code review",
+  "level": 3,
+  "kind": "dialogue",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, your top teeth touch your lower lip: very, value, version, variable. For w, round your lips and keep your teeth out of it: would, walk, where, works.",
+  "practice": [
+   "would",
+   "walk",
+   "version",
+   "warning",
+   "very",
+   "where",
+   "value",
+   "variable",
+   "waffle",
+   "works"
+  ],
+  "text": "Before I approve this, Rafi, would you walk me through your new version of the login code?\nSure. After five wrong passwords, we lock the account for twenty minutes and send a warning email.\nVery good, but where do you store the count, and what happens to that value when the server restarts?\nIt's saved in the database, so it survives a restart.\nWise choice. One last question: why is this variable called waffle?\nHonestly, it was very late, and I was very hungry.\nWell, it works, so I'll approve it, but waffle won't survive the next review."
+ },
+ {
+  "id": "l3-the-day-before-launch",
+  "title": "The day before launch",
+  "level": 3,
+  "kind": "dialogue",
+  "target": "questions: helper verb first (Where are you going? What do you want?)",
+  "tip": "In a question, put the helper verb before the person: could we, should we, will you, does he. Let your voice rise at the end of yes or no questions.",
+  "practice": [
+   "could we",
+   "do you mean",
+   "is that",
+   "should we",
+   "have you got",
+   "will you",
+   "does he"
+  ],
+  "text": "Nadia, I know we launch tomorrow, but my nephew thinks the blue looks old fashioned, so could we make the whole website orange?\nThe whole website? Do you mean the logo too?\nYes, everything. Is that a lot of work?\nIt's a day of design and testing, so should we postpone the launch?\nNo, that's impossible. Have you got a better solution?\nWhy don't we launch in blue and test orange with real customers next week?\nThat's a sensible compromise. Will you explain it to my nephew?\nOf course. Does he work in design?\nNot exactly. He's nine."
  },
  {
   "id": "l3-the-delivery-business",
@@ -1703,6 +5255,78 @@ export const TEXTS = [
   "text": "On the night of the big storm, Lucky, the brown dog who always slept by Mitu's gate, ran off into the rain and disappeared. Mitu and her brother searched every lane, put up posters, and asked the tea stall owners, but nobody had seen her. Days became weeks, and slowly they gave up hope. Then, one bright morning, Mitu heard a soft bark outside. She ran to the gate and froze. Lucky stood there, thin and muddy, wagging her tail, and behind her, tumbling over each other in the dust, came four tiny puppies."
  },
  {
+  "id": "l3-the-faded-photograph",
+  "title": "The faded photograph",
+  "level": 3,
+  "kind": "story",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at each comma, never in the middle of a phrase. Say chunks like with her hair flying and to everyone's surprise in one smooth breath.",
+  "practice": [
+   "while cleaning her grandmother's cupboard",
+   "with her hair flying",
+   "took off her glasses",
+   "the next morning",
+   "to everyone's surprise",
+   "wobbled twice around the yard"
+  ],
+  "text": "While cleaning her grandmother's cupboard, Nadia found a faded photograph at the bottom of an old tin box. It showed a young girl on a bicycle, laughing, with her hair flying, while serious old men stared at her from a tea stall. \"Who is this brave girl?\" Nadia asked. Her grandmother smiled, took off her glasses, and said softly, \"That was me, the first girl in our village to ride to school.\" The next morning, to everyone's surprise, she borrowed Nadia's bicycle, wobbled twice around the yard, and laughed exactly like the girl in the photo."
+ },
+ {
+  "id": "l3-news-the-floating-library",
+  "title": "The floating library",
+  "level": 3,
+  "kind": "news",
+  "target": "long, flowing sentences",
+  "tip": "Read each long sentence in one smooth flow and breathe only at the commas: carrying hundreds of books, across the water, down to the bank.",
+  "practice": [
+   "carrying hundreds of books",
+   "a retired teacher",
+   "across the water",
+   "down to the bank",
+   "smelling of turmeric"
+  ],
+  "text": "Every Tuesday, a small blue boat leaves a river town in the south, carrying hundreds of books to villages with no library of their own. It belongs to Sumon, a retired teacher. He turned an old fishing boat into a library, building shelves along both sides and asking friends in Dhaka for books. When its horn sounds across the water, children run down to the bank, return last week's books and climb aboard to choose new ones. Young readers love books about space, animals and football, Sumon says, but the grandmothers prefer cookbooks, which always come back smelling of turmeric."
+ },
+ {
+  "id": "l3-the-jester-and-the-king",
+  "title": "The jester and the clay pot",
+  "level": 3,
+  "kind": "folktale",
+  "target": "th",
+  "tip": "Put the tip of your tongue between your teeth. Just blow air for thought and through; add your voice for the, this, that, there and then.",
+  "practice": [
+   "that",
+   "thought",
+   "this",
+   "the",
+   "there",
+   "through",
+   "then"
+  ],
+  "text": "The king was in a terrible mood that morning, and when his jester, Gopal, made one joke too many, the king roared, \"Never show me your face again!\" The whole court thought this was the end of Gopal. But the next day, there he was, walking through the doors with a clay pot over his head. \"Your Majesty,\" he said from inside the pot, \"you told me not to show my face, so I've hidden it.\" The king tried to stay angry, then laughed until tears ran down his cheeks. Lesson: a gentle joke can soften even the hardest heart."
+ },
+ {
+  "id": "l3-the-language-movement",
+  "title": "The Language Movement",
+  "level": 3,
+  "kind": "history",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause only at the commas and keep each phrase whole: on the twenty first of February, pause, nineteen fifty two, pause, students in Dhaka marched.",
+  "practice": [
+   "seven",
+   "part",
+   "today",
+   "language",
+   "February",
+   "two",
+   "Bangla",
+   "fire",
+   "later",
+   "memory"
+  ],
+  "text": "When Pakistan was created in nineteen forty seven, most people in its eastern part, which is Bangladesh today, spoke Bangla. Yet the country's leaders declared that Urdu alone would be the state language, so students, teachers and writers began to protest. On the twenty first of February, nineteen fifty two, students in Dhaka marched for Bangla, and when the police opened fire, several young people lost their lives. Four years later, Bangla became one of the state languages. Today, the Shaheed Minar stands in their memory, and people around the world mark the day as International Mother Language Day."
+ },
+ {
   "id": "l3-the-locked-room",
   "title": "The locked room",
   "level": 3,
@@ -1721,7 +5345,7 @@ export const TEXTS = [
    "father",
    "these"
   ],
-  "text": "Every summer, Ali stayed at his grandfather's old house in Sylhet, and every summer, the third door on the upstairs landing stayed locked. \"There's nothing in there,\" his grandfather always said, though late at night, Ali sometimes heard soft footsteps behind it. This year, without a word, the old man handed him a thin brass key. Ali's heart thumped as the lock turned. The door creaked open. Through the dusty light, he saw three shelves filled with paper boats, kites and wooden toys, and a note in his grandfather's handwriting: \"Your father made these. Now they're yours.\""
+  "text": "Every summer, Ali stayed at his grandfather's old house in Sylhet, and every summer, the third door on the upstairs landing stayed locked. \"There's nothing in there,\" his grandfather always said, though he never let the key out of his sight. This year, without a word, the old man handed him the thin brass key. Ali's heart thumped as the lock turned. The door creaked open. Through the dusty light, he saw three shelves filled with paper boats, kites and wooden toys, and a note in his grandfather's handwriting: \"Your father made these. Now they're yours.\""
  },
  {
   "id": "l3-the-night-bus",
@@ -1779,6 +5403,100 @@ export const TEXTS = [
   "text": "Rahim is seventy, and he has lived on the same street in Chittagong for forty years. Since last winter, when his doctor warned him about his heart, he has gone to the park almost every morning. At first, he only walked, slowly, holding his back. Now he runs. The young men who have played cricket there since they were boys always cheer as he passes. He hasn't missed a single morning for six months, and he's slept better since he began. This Friday, he's running his first race, and those young men have promised to run beside him."
  },
  {
+  "id": "l3-the-online-exam",
+  "title": "The online exam",
+  "level": 3,
+  "kind": "story",
+  "target": "short sentences with energy (suspense)",
+  "tip": "Read the short sentences fast, with a quick breath at each full stop. Let the tension build, then slow down for the long last sentence.",
+  "practice": [
+   "the fan slowed",
+   "the lights died",
+   "she grabbed her phone",
+   "no signal",
+   "she ran to the balcony",
+   "one bar"
+  ],
+  "text": "Ten minutes into her final online exam, with forty questions still waiting, Tania heard the fridge go silent. The fan slowed. The lights died. Her laptop kept going, but the wifi was gone. She grabbed her phone. No signal. She ran to the balcony. One bar. She turned on her hotspot, typed with shaking fingers, and watched the timer race. Battery at seven percent. Then five. She clicked submit with three seconds left and sank to the floor. Just then, an email arrived: because of the citywide power cut, everyone would take the exam again next week."
+ },
+ {
+  "id": "l3-the-power-of-listening",
+  "title": "The power of listening",
+  "level": 3,
+  "kind": "thought",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, your top teeth touch your bottom lip: very, voice, advice. For w, round your lips and keep your teeth out of the way: words, wait, worry.",
+  "practice": [
+   "We",
+   "waiting",
+   "words",
+   "worry",
+   "voice",
+   "very",
+   "wait",
+   "wonderful",
+   "without",
+   "advice",
+   "away"
+  ],
+  "text": "We often think we're listening, when really we're just waiting for our turn to talk, with an answer already forming in our heads. Real listening is very different. It means you stay with the other person's words, notice the worry in their voice, and wait a moment before you reply. When people feel truly heard, something wonderful happens: they relax, they trust you, and they often find their own answer, without any advice from you. So the next time someone speaks to you, put your phone away, look at them, and give them your full attention."
+ },
+ {
+  "id": "l3-news-the-repair-cafe",
+  "title": "The repair cafe",
+  "level": 3,
+  "kind": "news",
+  "target": "z (zero, busy, easy, reason)",
+  "tip": "Make z buzz, with your voice on: zero, Zara, busy, music, noisy. Words spelled with s, like visitors, phones and toys, often end in a z sound.",
+  "practice": [
+   "busy",
+   "zero",
+   "visitors",
+   "toys",
+   "phones",
+   "reason",
+   "music",
+   "Zara",
+   "noisy"
+  ],
+  "text": "On the first Saturday of every month, a community hall in Chittagong becomes a busy repair cafe, where volunteers fix broken things at zero cost. Visitors bring fans, radios, toys and phones, and they sit beside the volunteers, because the real reason for the cafe is teaching, not just fixing. Last month, an old man brought a radio that hadn't worked for years, and when it played music again, the whole room cheered. But Zara, the organiser, says her favourite visitor so far was a boy with a noisy alarm clock. He asked them, very politely, to break it."
+ },
+ {
+  "id": "l3-the-rickshaw-painter",
+  "title": "The rickshaw painter",
+  "level": 3,
+  "kind": "interview",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, touch your top teeth to your lower lip: village, rivers, voice. For w, round your lips and keep your teeth away: work, walked, wings.",
+  "practice": [
+   "work",
+   "walked",
+   "watched",
+   "village",
+   "rivers",
+   "wondered",
+   "voice",
+   "wings"
+  ],
+  "text": "Karim, you've painted rickshaws in Dhaka for over twenty years, so what first drew you to this work? When I was a boy, I walked past a small workshop every day and watched an old man paint peacocks, rivers and village scenes on rickshaws. I always wondered how his hands moved so fast. Why do you still paint everything by hand? Well, a printed sticker is cheaper and quicker, but it looks flat, while a painting has a voice of its own. And what about the future? As long as rickshaws carry people, I'll keep giving them wings."
+ },
+ {
+  "id": "l3-the-stonecutter",
+  "title": "The stonecutter's wishes",
+  "level": 3,
+  "kind": "folktale",
+  "target": "long, flowing sentences",
+  "tip": "Read each long sentence as one smooth line: breathe quickly at the commas, let until and so carry you forward, and drop your voice only at the full stop.",
+  "practice": [
+   "suddenly",
+   "until",
+   "so",
+   "Proudly",
+   "then"
+  ],
+  "text": "Once, a tired stonecutter wished to be a rich merchant, and suddenly he was, until a prince rode by and he wished to be him instead. As a prince, he sweated under the sun, so he became the sun, until a cloud covered him and he became the cloud. The wind pushed him around the sky, so he became the wind, until he hit a mountain that would not move. Proudly, he became the mountain, but then he felt a tapping at his feet, where a small stonecutter was chipping away. Lesson: be happy with who you are."
+ },
+ {
   "id": "l3-the-storm-at-sea",
   "title": "The storm at sea",
   "level": 3,
@@ -1793,7 +5511,7 @@ export const TEXTS = [
    "nothing",
    "pointed"
   ],
-  "text": "The sky over the Bay of Bengal turned black in minutes, and soon Jamal couldn't see the shore at all. His younger brother Sumon, on only his third trip, gripped the side of the boat as the first wave lifted them high and dropped them down again. Then the wind came. Rain hit like stones. The engine coughed. It died. Jamal pulled the cord again and again, shouting into the dark. Nothing. Then Sumon pointed. Along the beach, a long line of fires was burning. The whole village had come out to light their way home."
+  "text": "The sky over the Bay of Bengal turned black in minutes, and soon Jamal couldn't see the shore at all. His younger brother Sumon, on only his third trip, gripped the side of the boat as the first wave lifted them high and dropped them down again. Then the wind came. Rain hit like stones. The engine coughed. It died. Jamal pulled the cord again and again, shouting into the dark. Nothing. Then Sumon pointed. Along the beach, a long line of fires was burning. The whole village was there, and a boat was already coming for them."
  },
  {
   "id": "l3-the-stubborn-map",
@@ -1815,6 +5533,54 @@ export const TEXTS = [
   "text": "Sumon trusted the map app on his phone, so when the calm voice told him to turn west, he turned west, even though the office was clearly east. Twenty minutes later, the same voice sent him over a very narrow bridge, through a quiet village, and down a muddy track to the edge of a wide river. \"Continue straight,\" it said. Sumon waited, staring at the water, while three fishermen in a small boat waved at him. Then the voice spoke again, warm and proud. \"You have arrived. Would you like to save this as your favourite place?\""
  },
  {
+  "id": "l3-the-team-that-always-lost",
+  "title": "The team that always lost",
+  "level": 3,
+  "kind": "inspiring",
+  "target": "present perfect with for and since",
+  "tip": "Use for with a length of time, like for three years, and since with a starting point, like since last spring. Put has or have before the verb: has lost.",
+  "practice": [
+   "has lost",
+   "for",
+   "since",
+   "has come",
+   "has trained",
+   "they've practised",
+   "hasn't stopped",
+   "hasn't let"
+  ],
+  "text": "The girls' football team at Sara's school has lost every match for three years, and since last spring, nobody has come to watch. Their coach, a retired postman, has trained them every afternoon since the first day, on a muddy field behind the market. They've practised passing so often that they could do it with their eyes closed. This morning, they played the best team in the district, and with one minute left, nobody had scored. Then Sara saw a gap and didn't miss. Since then, the old postman hasn't stopped smiling, and he hasn't let go of the ball."
+ },
+ {
+  "id": "l3-the-theatre-brothers",
+  "title": "The theatre brothers",
+  "level": 3,
+  "kind": "twister",
+  "target": "th (think, three, this, they)",
+  "tip": "Rest your tongue tip lightly between your teeth and let the air slide out; never tap it like t or d. Three and thought just blow, while this and mother buzz.",
+  "practice": [
+   "third",
+   "Thursday",
+   "three",
+   "brothers",
+   "theatre",
+   "north",
+   "think",
+   "their",
+   "thrilling",
+   "thunder",
+   "thieves",
+   "throne",
+   "thought",
+   "thoughtful",
+   "through",
+   "mother",
+   "threw",
+   "thriller"
+  ],
+  "text": "On the third Thursday of every month, the three brothers who run the theatre in the north of town meet to think about their next show. Last month, the eldest brother wanted something thrilling, with thunder, thieves and a stolen throne. The other two thought that audiences were tired of that, and they wanted a thoughtful story instead. They argued through the afternoon and through the evening, until their mother, who had heard everything, threw open the door. \"Then write a thriller that makes people think,\" she said, and their next show was the biggest hit in the theatre's history."
+ },
+ {
   "id": "l3-the-village-teacher",
   "title": "The village teacher",
   "level": 3,
@@ -1834,6 +5600,68 @@ export const TEXTS = [
   "text": "When Nadia arrived in the village as the new teacher, the school was one room with a leaking roof, a few broken benches and no water. Most parents wanted their children working in the fields, not wasting time on books. Nadia never argued. Every evening, she walked from house to house, listened to every worry, and offered to teach the mothers too. Slowly, the room filled with voices. Twelve years later, a young woman came back from university and asked to teach beside her. She was the very first girl Nadia had ever taught to write her name."
  },
  {
+  "id": "l3-the-villain-in-walis-videos",
+  "title": "The villain in Wali's videos",
+  "level": 3,
+  "kind": "twister",
+  "target": "v and w (very, voice, wait, water)",
+  "tip": "For v, rest your top teeth on your bottom lip and buzz; the lips never close. For w, round your lips with no teeth touching: very, video, window, welcome.",
+  "practice": [
+   "Wednesday",
+   "Wali",
+   "web",
+   "warm",
+   "lively",
+   "voice",
+   "video",
+   "viewers",
+   "villain",
+   "very",
+   "valuable",
+   "version",
+   "view",
+   "viewer",
+   "vibrate",
+   "while",
+   "watching",
+   "window",
+   "welcome"
+  ],
+  "text": "Every Wednesday, Wali, a web developer with a warm, lively voice, recorded a video for his viewers, and every week the same villain spoiled it. The villain was the letter v, which turned into a w or a b whenever he said very, valuable, version or view. One viewer shared a simple trick: rest your top teeth on your bottom lip, and let the sound vibrate. Wali tried it while watching his lips in the window, slowly at first, then with confidence. Now every video opens with the same words: \"Welcome back, everyone, to a very valuable video.\""
+ },
+ {
+  "id": "l3-the-voice-behind-the-door",
+  "title": "The voice behind the door",
+  "level": 3,
+  "kind": "suspense",
+  "target": "short sentences with energy",
+  "tip": "Say each short sentence with energy and stop fully at the full stop: Her phone was inside. Then she heard it. Let the pauses build the fear.",
+  "practice": [
+   "her laptop was inside",
+   "her phone was inside",
+   "then she heard it",
+   "she froze",
+   "the door swung open"
+  ],
+  "text": "Just before midnight, Farah was alone on the ninth floor, deep in a long video call with a difficult client. He asked for a short break, so she went to make tea. When she came back, her office door was locked. Her laptop was inside. Her phone was inside. Then she heard it. A man's voice, low and slow, behind the door. \"Farah? Are you there?\" She froze. She ran for the guard. The old key turned. The door swung open. On her laptop screen, the client was smiling. \"Good, you're back,\" he said. \"I have twenty more changes.\""
+ },
+ {
+  "id": "l3-the-voice-on-the-radio",
+  "title": "The voice on the radio",
+  "level": 3,
+  "kind": "inspiring",
+  "target": "long, flowing sentences",
+  "tip": "Read each long sentence as one smooth wave. Breathe at full stops, keep your voice up at commas, and glide through joining words like until and while.",
+  "practice": [
+   "so badly that",
+   "whose eyes had grown weak",
+   "one slow line at a time",
+   "until one night",
+   "the calm voice reading the news"
+  ],
+  "text": "As a boy, Asif stammered so badly that he stopped raising his hand in class, even when he knew every answer. His grandmother, whose eyes had grown weak, asked him to read her the newspaper every evening, one slow line at a time, while she shelled peas. The words stuck, and his face burned, but she never once finished a sentence for him. Month by month, the pauses grew shorter, until one night he read a whole page without stopping. Today, if you turn on the morning radio in Dhaka, the calm voice reading the news is his."
+ },
+ {
   "id": "l3-the-wedding-speech",
   "title": "The wedding speech",
   "level": 3,
@@ -1849,6 +5677,43 @@ export const TEXTS = [
    "thank"
   ],
   "text": "Rafi had practised his speech thirty times, but when he stood up at Jamal's wedding and three hundred faces turned towards him, every word vanished. His hands were shaking. He looked at the paper, then at his oldest friend, and put it away. \"I don't remember what I wrote,\" he said, \"but I remember this. When my father was ill, Jamal sat with me at the hospital every night for three weeks, and he never let me thank him. So tonight, I'll say it: thank you.\" The room went silent. Then Jamal, the toughest man Rafi knew, started to cry."
+ },
+ {
+  "id": "l3-the-window-seat",
+  "title": "The window seat",
+  "level": 3,
+  "kind": "calm",
+  "target": "th (think, three, this, they)",
+  "tip": "For th, rest your tongue lightly between your teeth. Through, three and thinks use only air; the, then and smooth add your voice.",
+  "practice": [
+   "the",
+   "then",
+   "there's",
+   "three",
+   "through",
+   "thinks",
+   "thoughts",
+   "smooth"
+  ],
+  "text": "On the morning train to Sylhet, Sumon gets the window seat and leaves his phone in his bag. The city fades slowly, tin roofs replace tall buildings, and then there's nothing but green rice fields stretching to the sky. Outside, three boys wash a buffalo in a pond, a girl pushes her bicycle through the mud, and nobody gets off at a tiny station. Sumon thinks about nothing in particular. By the time the first tea gardens appear, his thoughts are as slow and smooth as the hills outside."
+ },
+ {
+  "id": "l3-the-wise-judge",
+  "title": "The wise judge",
+  "level": 3,
+  "kind": "folktale",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause briefly at each comma and full stop, after morning, quietly, sides and patiently, but keep phrases like a bowl of hot water together.",
+  "practice": [
+   "morning",
+   "quietly",
+   "sides",
+   "slowly",
+   "thin",
+   "patiently",
+   "closely"
+  ],
+  "text": "One morning, an oil seller and a cloth seller rushed into court, both gripping the same purse, both shouting that it was theirs. The old judge listened quietly, without taking sides, and asked for a bowl of hot water. He dropped the coins in, one by one, while the whole room watched, and slowly, a thin, shiny layer of oil rose to the top. \"These coins,\" he said, \"belong to a man who sells oil.\" The cloth seller turned pale, and the purse went home with its owner. Lesson: listen patiently, look closely, and the truth will show itself."
  },
  {
   "id": "l3-what-i-do",
@@ -1868,6 +5733,71 @@ export const TEXTS = [
   "text": "What do I do? I'm an AI engineer, and the easiest way to explain that is to think about your phone. Most apps on your phone have two parts: the part you see and touch, and the part that runs on a server, far away. That second part is the thing I've worked on for seven years. I make sure those servers keep running, I make the software faster, and I write tests that catch problems early. These days, I work for a company in London, and I build AI features, like chatbots that answer questions from documents."
  },
  {
+  "id": "l3-when-you-make-a-mistake",
+  "title": "When you make a mistake",
+  "level": 3,
+  "kind": "thought",
+  "target": "f (phone, coffee, office, life)",
+  "tip": "For f, touch your top teeth to your bottom lip and blow: first, fear, fix. The gh in laugh is an f sound too.",
+  "practice": [
+   "first",
+   "feeling",
+   "fear",
+   "followed",
+   "finds",
+   "often",
+   "face",
+   "fast",
+   "affects",
+   "offer",
+   "fix",
+   "focus",
+   "from",
+   "forgive",
+   "far",
+   "laugh"
+  ],
+  "text": "When you make a mistake at work, the first feeling is usually fear, followed by a strong wish to hide it before anyone finds out. That's natural, but hiding a mistake often turns a small problem into a big one. A better habit is to face it fast: tell the people it affects, offer a fix, and focus on what you can learn from it. Most people forgive an honest mistake far more easily than a secret one. Later, when the stress has gone, you might even laugh about it, because every mistake you fix makes you a little wiser."
+ },
+ {
+  "id": "l3-where-to-eat-lunch",
+  "title": "Where to eat lunch",
+  "level": 3,
+  "kind": "dialogue",
+  "target": "short and long vowels (ship / sheep, live / leave, full / fool)",
+  "tip": "Stretch the long ee in eat, cheap, seats, feel and sheep. Keep the short i quick in little, fish, still and big. Sheep and ship are different words!",
+  "practice": [
+   "eat",
+   "need",
+   "little",
+   "fish",
+   "cheap",
+   "seats",
+   "still",
+   "feel",
+   "green",
+   "sheep",
+   "big"
+  ],
+  "text": "I need to eat something soon, or I'll fall asleep in the meeting, so where shall we go for lunch?\nWhat about the little fish place by the bridge, where it's cheap and we always find seats?\nWe ate there twice last week, and I still feel full.\nThen let's try the new place upstairs, with big bowls of rice and fresh green beans.\nGreen beans? Do I look like a sheep?\nFine, you choose, then.\nActually, my mother packed too much biryani, and there's easily enough for two.\nYou've had lunch in your bag the whole time?"
+ },
+ {
+  "id": "l3-why-slow-sounds-confident",
+  "title": "Why slow sounds confident",
+  "level": 3,
+  "kind": "thought",
+  "target": "pausing at commas, not inside phrases",
+  "tip": "Pause at each comma, then say the next chunk in one breath: they slow down, they pause between ideas. Don't stop in the middle of a chunk.",
+  "practice": [
+   "as if we want the moment to end",
+   "They slow down",
+   "they pause between ideas",
+   "in a meeting or an interview",
+   "a little more slowly"
+  ],
+  "text": "When we're nervous, we tend to speak faster, as if we want the moment to end, and the faster we go, the more we stumble. Confident speakers usually do the opposite. They slow down, they pause between ideas, and they let a short silence do some of the work. Listeners don't hear that silence as weakness; they hear calm, control and someone who has thought about what to say. Next time you explain your work, in a meeting or an interview, try speaking a little more slowly than feels natural. Then notice how people lean in to listen."
+ },
+ {
   "id": "l3-small-talk",
   "title": "Why small talk matters",
   "level": 3,
@@ -1882,6 +5812,65 @@ export const TEXTS = [
    "Have you"
   ],
   "text": "Many of us think small talk is a waste of time, but those tiny conversations quietly build trust, and that trust makes bigger conversations easier later. The questions don't need to be clever. How was your weekend? Did you find the office easily? Do you live nearby? Are you busy these days? Have you tried the new tea stall downstairs? Each one says, in a gentle way, that you notice the other person and you're glad they're there. After that, the most important part is simple: listen carefully, because the answer usually tells you what to ask next."
+ },
+ {
+  "id": "l3-why-tests-matter",
+  "title": "Why tests matter",
+  "level": 3,
+  "kind": "speech",
+  "target": "th",
+  "tip": "For th in three, thoughts, thing and Thursday, put your tongue between your teeth and blow. For they, that and them, add your voice.",
+  "practice": [
+   "three",
+   "thoughts",
+   "thing",
+   "something",
+   "Thursday",
+   "third",
+   "they",
+   "that",
+   "them"
+  ],
+  "text": "Good morning. I'd like to share three thoughts about tests, the thing we all skip when a deadline is close. First, tests are a safety net: with them, you can rewrite something ugly on a Thursday evening and still sleep that night. Second, they're the clearest notes you'll ever leave, because they show exactly what the code is supposed to do. And third, tests aren't really for you today; they're for the person who opens this code a year from now, and that person is usually you. So, let's start this Thursday. Thank you."
+ },
+ {
+  "id": "l3-why-the-moon-changes-shape",
+  "title": "Why the moon changes shape",
+  "level": 3,
+  "kind": "explainer",
+  "target": "short and long vowels (ship / sheep, live / leave, full / fool)",
+  "tip": "Keep short vowels quick: lit, thin, think, full. Stretch long ones: moon, see, these. In full moon, say a short full and a long moon.",
+  "practice": [
+   "moon",
+   "lit",
+   "see",
+   "between",
+   "thin",
+   "full",
+   "think",
+   "these"
+  ],
+  "text": "The moon makes no light of its own; it reflects sunlight, and the sun always lights one half of it. As the moon travels around the Earth, which takes about a month, we see different amounts of that lit half. When the moon is roughly between us and the sun, its bright side faces away, so we see almost nothing. Then, night by night, a thin silver curve grows into a full moon. After that, it slowly shrinks again. Many people think the Earth's shadow causes these changes, but it only falls on the moon during an eclipse."
+ },
+ {
+  "id": "l3-why-the-sky-is-blue",
+  "title": "Why the sky is blue",
+  "level": 3,
+  "kind": "explainer",
+  "target": "s and sh (see, she, sit, ship)",
+  "tip": "For s, smile a little and let the air hiss: see, sky, sunset. For sh, push your lips forward and round them: short, shines, shades.",
+  "practice": [
+   "sunlight",
+   "seems",
+   "scatter",
+   "short",
+   "sky",
+   "see",
+   "sunset",
+   "shines",
+   "shades"
+  ],
+  "text": "Sunlight seems white, but it's really a mixture of every colour, and each colour has its own wavelength. As sunlight passes through the air, it strikes countless tiny gas molecules. These scatter the short blue waves much more strongly than the longer red ones. This scattered blue light reaches your eyes from every direction, so you see blue across the whole sky. At sunset, however, the light travels through far more air before it reaches you. Most of the blue is scattered away, so the sky shines in warm shades of orange and red."
  },
  {
   "id": "l3-why-we-fear-speaking",

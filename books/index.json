@@ -1,0 +1,44 @@
+[
+ {
+  "id": "aesop",
+  "title": "Aesop's Fables",
+  "author": "Aesop, translated by V. S. Vernon Jones",
+  "level": 2,
+  "count": 344
+ },
+ {
+  "id": "oz",
+  "title": "The Wonderful Wizard of Oz",
+  "author": "L. Frank Baum",
+  "level": 2,
+  "count": 381
+ },
+ {
+  "id": "black-beauty",
+  "title": "Black Beauty",
+  "author": "Anna Sewell",
+  "level": 2,
+  "count": 522
+ },
+ {
+  "id": "eighty-days",
+  "title": "Around the World in Eighty Days",
+  "author": "Jules Verne",
+  "level": 3,
+  "count": 587
+ },
+ {
+  "id": "sherlock",
+  "title": "The Adventures of Sherlock Holmes",
+  "author": "Arthur Conan Doyle",
+  "level": 3,
+  "count": 934
+ },
+ {
+  "id": "anne",
+  "title": "Anne of Green Gables",
+  "author": "L. M. Montgomery",
+  "level": 3,
+  "count": 913
+ }
+]
